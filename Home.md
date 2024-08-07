@@ -6,11 +6,18 @@ This cli is an open source and freeware. Do make sure you see licensing policy.
 Use the README file for a quick project start.
 
 ## Contents
-- [Examples](#examples)
-- [Useful links with tips & tricks](#useful-links-with-tips--tricks)
+- [License](#license)
+- [Versions](#versions)
+- [Useful links with tips & tricks1](#useful-links-with-tips--tricks1)
 - [Useful Stack Overflow questions & answers](#useful-stack-overflow-questions--answers)
 
-## Examples
+## License
+[License](https://github.com/Netflix/Hystrix/wiki)
+
+## Versions
+Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich 
+
+## Getting started
 Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich possibilities of Markdown in Wiki formatting. Wiki doesn't fully repeat information which is already presented at README. The following list of examples represents mentioned good practices:    
 - [Netflix/Hystrix](https://github.com/Netflix/Hystrix/wiki)
 - [aws/aws-parallelcluster](https://github.com/aws/aws-parallelcluster/wiki)
@@ -25,7 +32,7 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 - [uber/NullAway](https://github.com/uber/NullAway/wiki)
 - [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary/wiki)
 
-## Useful links with tips & tricks
+## Useful links with tips & tricks1
 - [Learning GitHub - Making Wikis](https://www.youtube.com/watch?v=bnMl0d-RcPQ)
 - [Creating a GitHub Wiki documentation for your repository](https://carldesouza.com/creating-a-github-wiki-documentation-for-your-repository/)
 - [Git Tutorial - 24 - GitHub Wiki](https://www.youtube.com/watch?v=4B0XNThjO0E)
