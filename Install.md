@@ -45,8 +45,6 @@ _Encryption policy:_
 * **Installation path** (-f, -install_path)\
 Left empty in interactive mode will implicitly select the user default home directory.
 
-<br/><br/>
-
 ## Examples
 ### Full interactive mode installation
 `$ python3 ./install.py`\
