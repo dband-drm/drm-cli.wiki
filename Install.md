@@ -19,7 +19,9 @@ The drm-cli installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the drm-cli installer host.
 
 ## Install
+To rub the installer, run script install.py
 
+> install parameters options
 
 ## Next steps
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
