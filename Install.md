@@ -14,6 +14,7 @@ No compilation is required.
 To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)\
 `$ git clone https://github.com/dband-drm/drm-cli.git`
 
+
 ## Prerequisites
 The drm-cli installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the drm-cli installer host.
@@ -56,6 +57,7 @@ The directory, where the drm-cli is going to be installed in.\
 Left empty in interactive mode will implicitly select the user default home directory.
 In interactive mode, a request message is prompted:
 > Enter path to install the DRM on:
+
 
 ## Examples
 ### Full interactive mode installation
