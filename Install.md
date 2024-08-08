@@ -29,10 +29,10 @@ For instance, inline options are used in pipeline executions.
 To see all options, use the "-help" options\
 `$ python3 ./install.py -help`
 
-* Installation type (-d, -install_type)
+* **Installation type** (-d, -install_type)
 The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive)
 
-* Encryption key (-p, -encryption_key)
+* **Encryption key** (-p, -encryption_key)
 Left empty in interactive mode or _"none"_ in parameter option means not encrypted.
 
 
