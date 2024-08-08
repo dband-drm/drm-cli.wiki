@@ -23,22 +23,26 @@ To run the installer, run script **install.py**\
 The installer is 100% interactive guiding you step by step how & where to install it.\
 Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
 This provides you the ability to automate the installation, if it's desired.\
-For instance, inline options are used in pipeline executions.\
+For instance, inline options are used in pipeline executions.
 
 ### install parameters options
 To see all options, use the "-help" options\
-`$ python3 ./install.py -help`\
+`$ python3 ./install.py -help`
 
 * Installation type (-d, -install_type)
 The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive)
 
+* Encryption key (-p, -encryption_key)
+Left empty in interactive mode or _"none"_ in parameter option means not encrypted.
+
+
 ## Examples
 #### Full interactive mode installation
-`$ python3 ./install.py`\
+`$ python3 ./install.py`
 In the following example, no optional parameter option is provided.
 
 #### Inline JSON installation type, not secured, installed in the user default home directory
-`$ python3 ./install.py -d json -p none`\
+`$ python3 ./install.py -d json -p none`
 In the following example, a JSON installation type is selected, while "none" encryption key represents not encrypted.\
 Since installation directory (-f) is not provided, implicitly the user default home directory is selected.
 
