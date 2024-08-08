@@ -34,4 +34,4 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 - [drm-crypto](https://www.youtube.com/watch?v=bnMl0d-RcPQ)
 
 ## Next steps
-- [Installation](https://github.com/dband-drm/drm-cli/wiki/installation)
+- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/installation)
