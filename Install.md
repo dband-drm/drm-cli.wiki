@@ -33,7 +33,14 @@ To see all options, use the _**-help**_ options\
 The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive)
 
 * **Encryption key** (-p, -encryption_key)\
-Left empty in interactive mode or _"none"_ in parameter option means not encrypted.
+Left empty in interactive mode or _"none"_ in parameter option means not encrypted.\
+**Encryption policy:**\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Minimum 8 characters.\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The alphabet must be between [a-z].\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; At least one alphabet should be of Upper Case [A-Z].\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; At least 1 number or digit between [0-9].\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Minimum 8 characters.\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; At least 1 special character such as !@#...\
 <br/><br/>
 
 ## Examples
