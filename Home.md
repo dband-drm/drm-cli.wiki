@@ -19,8 +19,8 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 
 ## Getting started
 Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich possibilities of Markdown in Wiki formatting. Wiki doesn't fully repeat information which is already presented at README. The following list of examples represents mentioned good practices:    
-- [Installation](https://github.com/dband-drm/drm-cli/wiki/installation)
-- [aws/aws-parallelcluster](https://github.com/aws/aws-parallelcluster/wiki)
+- [Install](https://github.com/dband-drm/drm-cli/wiki/install)
+- [Uninstall](https://github.com/dband-drm/drm-cli/wiki/unstall)
 - [facebook/hhvm](https://github.com/facebook/hhvm/wiki)
 - [thinkaurelius/titan](https://github.com/thinkaurelius/titan/wiki)
 - [guard/guard](https://github.com/guard/guard/wiki/Guard-2.10.3-exits-when-Guardfile-is-changed)
@@ -67,5 +67,5 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 - [How to style a JSON block in GitHub Wiki?](https://stackoverflow.com/questions/14901245/how-to-style-a-json-block-in-github-wiki)
 - [Render package documentation into GitHub wiki](https://stackoverflow.com/questions/27451937/render-package-documentation-into-github-wiki)
 
-## Contributing
-Contributions are very welcome! Please read the [contribution guideline](contributing.md) first.
+## Next steps
+- [Installation](https://github.com/dband-drm/drm-cli/wiki/installation)
