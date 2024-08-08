@@ -33,14 +33,18 @@ To see all options, use the _**-help**_ options\
 The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive)
 
 * **Encryption key** (-p, -encryption_key)\
-Left empty in interactive mode or _"none"_ in parameter option means not encrypted.\
-<br/><br/>
-**Encryption policy:**\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. Minimum 8 characters.\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. The alphabet must be between [a-z].\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. At least one alphabet should be of Upper Case [A-Z].\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4. At least 1 number or digit between [0-9].\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5. At least 1 special character such as !@#...\
+Left empty in interactive mode or _"none"_ in parameter option means not encrypted.
+
+_Encryption policy:_
+- [x] Minimum 8 characters.
+- [x] The alphabet must be between [a-z].
+- [x] At least one alphabet should be of Upper Case [A-Z].
+- [x] At least 1 number or digit between [0-9].
+- [x] At least 1 special character such as !@#...
+
+* **Installation path** (-f, -install_path)\
+Left empty in interactive mode will implicitly select the user default home directory.
+
 <br/><br/>
 
 ## Examples
