@@ -15,7 +15,9 @@ To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cl
 ## Install
 Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich 
 
-## Uninstall
-Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich 
+## Next steps
+- [drm-deploy](https://github.com/dband-drm/drm-cli/wiki/drm-deploy)
+- [drm-crypto](https://github.com/dband-drm/drm-cli/wiki/drm-crypto)
+- [uninstall](https://github.com/dband-drm/drm-cli/wiki/uninstall)
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
