@@ -21,7 +21,9 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the dr
 ## Install
 To rub the installer, run script install.py
 
-> install parameters options
+* install parameters options
+To see all options, use the "-help" options
+```$python3 ./install.py -help```
 
 ## Next steps
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
