@@ -19,10 +19,10 @@ The drm-cli installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the drm-cli installer host.
 
 ## Install
-To rub the installer, run script install.py
+To run the installer, run script install.py
 
 * install parameters options
-To see all options, use the "-help" options
+To see all options, use the "-help" options\
 ```$python3 ./install.py -help```
 
 ## Next steps
