@@ -6,18 +6,17 @@ The drm-cli is very simple to install by cloning it and run.\
 No compilation is required.
 
 ## Content
-- [Download](#download)
 - [Prerequisites](#prerequisites)
+- [Download](#download)
 - [install](#install)
-
-## Download
-To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)\
-`$ git clone https://github.com/dband-drm/drm-cli.git`
-
 
 ## Prerequisites
 The drm-cli installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the drm-cli installer host.
+
+## Download
+To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)\
+`$ git clone https://github.com/dband-drm/drm-cli.git`
 
 ## Install
 To run the installer, run script _**install.py**_\
