@@ -19,7 +19,7 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 
 ## Getting started
 Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich possibilities of Markdown in Wiki formatting. Wiki doesn't fully repeat information which is already presented at README. The following list of examples represents mentioned good practices:    
-- [Netflix/Hystrix](https://github.com/Netflix/Hystrix/wiki)
+- [Installation](https://github.com/dband-drm/drm-cli/wiki/installation)
 - [aws/aws-parallelcluster](https://github.com/aws/aws-parallelcluster/wiki)
 - [facebook/hhvm](https://github.com/facebook/hhvm/wiki)
 - [thinkaurelius/titan](https://github.com/thinkaurelius/titan/wiki)
