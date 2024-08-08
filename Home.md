@@ -2,11 +2,10 @@
 
 This [Data Release Manager repository](https://github.com/dband-drm/drm-cli/) was developed by [d-band](https://dbanddrm.wixsite.com/d-band).\
 The [repository](https://github.com/dband-drm/drm-cli/) allows you to manage and control your data releases that are held and managed on a variety of source controls.\
-The repository is a python project & supports a variety of operation systems (e.g. Windows. Linux, etc.)\
+The repository is a python project & supports a variety of operation systems (e.g. Windows. Linux, etc.)
 
-This cli is an open source and freeware. Do make sure you see licensing policy.\
-
-Use the README file for a quick project start.\
+This cli is an open source and freeware. Do make sure you see [licensing policy](#license).
+Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick project start.
 
 ## Contents
 - [License](#license)
