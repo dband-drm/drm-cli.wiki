@@ -19,22 +19,22 @@ The drm-cli installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the drm-cli installer host.
 
 ## Install
-To run the installer, run script **install.py**\
+To run the installer, run script _**install.py**_\
 The installer supports a full interactive mode, guiding you step by step how & where to install it.\
 Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
 This provides you the ability to automate the installation, if it's desired.\
 For instance, inline options are used in pipeline executions.
 
 ### install parameters options
-To see all options, use the "-help" options\
+To see all options, use the _**-help**_ options\
 `$ python3 ./install.py -help`
-
+<br/><br/>
 * **Installation type** (-d, -install_type)\
 The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive)
 
 * **Encryption key** (-p, -encryption_key)\
 Left empty in interactive mode or _"none"_ in parameter option means not encrypted.
-
+<br/><br/>
 
 ## Examples
 ### Full interactive mode installation
