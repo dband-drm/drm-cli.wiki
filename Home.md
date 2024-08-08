@@ -29,11 +29,11 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 - [Securing sensitive data](https://github.com/dband-drm/drm-cli/wiki/secure)
 
 ## Videos
-- [d-band introduction](https://www.youtube.com/watch?v=bnMl0d-RcPQ)
-- [drm-cli install](https://www.youtube.com/watch?v=bnMl0d-RcPQ)
-- [drm-cli uninstall](https://www.youtube.com/watch?v=bnMl0d-RcPQ)
-- [drm-deploy](https://www.youtube.com/watch?v=bnMl0d-RcPQ)
-- [drm-crypto](https://www.youtube.com/watch?v=bnMl0d-RcPQ)
+- [d-band introduction](https://youtu.be/D8rE5XIIblw)
+- [drm-cli install](https://youtu.be/D8rE5XIIblw)
+- [drm-cli uninstall](https://youtu.be/D8rE5XIIblw)
+- [drm-deploy](https://youtu.be/D8rE5XIIblw)
+- [drm-crypto](https://youtu.be/D8rE5XIIblw)
 
 ## Next steps
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/installation)
