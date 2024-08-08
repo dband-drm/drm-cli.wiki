@@ -8,8 +8,8 @@ Use the README file for a quick project start.
 ## Contents
 - [License](#license)
 - [Versions](#versions)
-- [Useful links with tips & tricks1](#useful-links-with-tips--tricks1)
-- [Useful Stack Overflow questions & answers](#useful-stack-overflow-questions--answers)
+- [Getting started](#getting-started)
+- [Videos](#videos)
 
 ## License
 [License](https://github.com/Netflix/Hystrix/wiki)
@@ -32,7 +32,7 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 - [uber/NullAway](https://github.com/uber/NullAway/wiki)
 - [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary/wiki)
 
-## Useful links with tips & tricks1
+## Videos
 - [Learning GitHub - Making Wikis](https://www.youtube.com/watch?v=bnMl0d-RcPQ)
 - [Creating a GitHub Wiki documentation for your repository](https://carldesouza.com/creating-a-github-wiki-documentation-for-your-repository/)
 - [Git Tutorial - 24 - GitHub Wiki](https://www.youtube.com/watch?v=4B0XNThjO0E)
