@@ -30,10 +30,19 @@ To see all options, use the _**-help**_ options\
 `$ python3 ./install.py -help`
 <br/><br/>
 * **Installation type** (-d, -install_type)\
-The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive)
+The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
+In interactive mode, a request message is prompted:
+> Enter DRM installation type([JSON]/SQLite):
 
 * **Encryption key** (-p, -encryption_key)\
-Left empty in interactive mode or _"none"_ in parameter option means not encrypted.
+Sensitive data, such as connection strings can be securely encrypted.\
+Left empty in interactive mode or _"none"_ in parameter option means not encrypted.\
+In interactive mode, a request message is prompted:
+> Enter encryption key (Default, empty is not encrypted):
+
+**Note!!!** Not encrypted installation will require verification as it exposes security risks of sensitive data.\
+In interactive mode, a request message is prompted:
+> Are you sure you want to keep sensitive Data as clear text? Enter [Y]/N to keep unsecured Data:
 
 _Encryption policy:_
 - [x] Minimum 8 characters.
@@ -43,7 +52,10 @@ _Encryption policy:_
 - [x] At least 1 special character such as !@#...
 
 * **Installation path** (-f, -install_path)\
+The directory, where the drm-cli is going to be installed in.\
 Left empty in interactive mode will implicitly select the user default home directory.
+In interactive mode, a request message is prompted:
+> Enter path to install the DRM on:
 
 ## Examples
 ### Full interactive mode installation
@@ -54,7 +66,6 @@ In the following example, no optional parameter option is provided.
 `$ python3 ./install.py -d json -p none`\
 In the following example, a JSON installation type is selected, while "none" encryption key represents not encrypted.\
 Since installation directory (-f) is not provided, implicitly the user default home directory is selected.
-
 
 
 ## Next steps
