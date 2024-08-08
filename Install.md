@@ -20,7 +20,7 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the dr
 
 ## Install
 To run the installer, run script **install.py**\
-The installer is 100% interactive guiding you step by step how & where to install it.\
+The installer supports a full interactive mode, guiding you step by step how & where to install it.\
 Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
 This provides you the ability to automate the installation, if it's desired.\
 For instance, inline options are used in pipeline executions.
