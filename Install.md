@@ -21,13 +21,16 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the dr
 ## Install
 To run the installer, run script **install.py**\
 The installer is 100% interactive guiding you step by step how & where to install it.\
-Nevertheless, The installer has parameters option, allowing you to avoid interactive mode and run as a single command.\
-This provides you the ability to automate the installation if it's desired.\
+Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
+This provides you the ability to automate the installation, if it's desired.\
 For instance, inline options are used in pipeline executions.\
 
 * install parameters options
 To see all options, use the "-help" options\
-`$python3 ./install.py -help`
+`$ python3 ./install.py -help`\
+
+** Installation type (-d, -install_type)
+The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive)
 
 ## Next steps
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
