@@ -1,6 +1,6 @@
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
 
-# drm-cli [![d-band](https://awesome.re/badge.svg)](https://dbanddrm.wixsite.com/d-band)
+# Install drm-cli
 
 The drm-cli is very simple to install by cloning it and run.\
 No compilation is required.
@@ -8,7 +8,6 @@ No compilation is required.
 ## Content
 - [Download](#download)
 - [install](#install)
-- [Uninstall](#uninstall)
 
 ## Download
 To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)
