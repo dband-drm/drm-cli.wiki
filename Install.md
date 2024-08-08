@@ -10,7 +10,8 @@ No compilation is required.
 - [install](#install)
 
 ## Download
-To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)
+To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)\
+```$ git clone https://github.com/dband-drm/drm-cli.git```
 
 ## Install
 Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich 
