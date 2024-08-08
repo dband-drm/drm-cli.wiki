@@ -38,11 +38,11 @@ Left empty in interactive mode or _"none"_ in parameter option means not encrypt
 
 ## Examples
 #### Full interactive mode installation
-`$ python3 ./install.py`
+`$ python3 ./install.py`\
 In the following example, no optional parameter option is provided.
 
 #### Inline JSON installation type, not secured, installed in the user default home directory
-`$ python3 ./install.py -d json -p none`
+`$ python3 ./install.py -d json -p none`\
 In the following example, a JSON installation type is selected, while "none" encryption key represents not encrypted.\
 Since installation directory (-f) is not provided, implicitly the user default home directory is selected.
 
