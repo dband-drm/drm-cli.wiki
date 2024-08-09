@@ -15,7 +15,7 @@ Each existing version control system comes with basic tools for specific actions
 Those tools are very basic & limited to very specific basic operations, release from source to a specific target.
 
 The drm-cli provides sophisticated management abilities that allow you to extend those basic operations.
-To get full features list, see [Releases versions](#releases-versions).
+To get full features list, see features list in [releases versions](#releases-versions).
 
 
 ## Contents
