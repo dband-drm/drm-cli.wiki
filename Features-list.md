@@ -92,6 +92,18 @@
       <td>✅</td>
     </tr>
     <tr>
+      <td><strong>Performance</strong></td>
+      <td>Multi-Threading parallelism</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Parallelism suggestion, based on existing resources</td>
+      <td>❌</td>
+      <td>N/A</td>
+    </tr>
+    <tr>
       <td><strong>Deployment</strong></td>
       <td>Multiple solutions in a single release</td>
       <td>✅</td>
@@ -144,6 +156,18 @@
       <td>Parallel targets alignment</td>
       <td>✅</td>
       <td>✅</td>
+    </tr>
+    <tr>
+      <td><strong>Notifications & Alerts</strong></td>
+      <td>Notification configuration</td>
+      <td>❌</td>
+      <td>N/A</td>
+    <tr>
+      <td></td>
+      <td>Exception notifications</td>
+      <td>❌</td>
+      <td>N/A</td>
+    </tr>
     </tr>
   </tbody>
 </table>
