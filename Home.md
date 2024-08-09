@@ -7,6 +7,14 @@ The repository is a python project & supports a variety of operation systems (e.
 This drm-cli is an open source and freeware. Do make sure you see [licensing policy](#license).\
 Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick project start.
 
+## Contents
+- [Whats is drm-cli](#what-is-drm-cli)
+- [License](#license)
+- [Releases versions](#releases-versions)
+- [Getting started](#getting-started)
+- [Support](#support)
+- [Videos](#videos)
+
 ## What is drm-cli
 The drm-cli is a Data Released Management system that integrates with your existing version control systems.\
 By that, no additional licensing is required to be purchased, other than your existing ones.
@@ -14,16 +22,14 @@ By that, no additional licensing is required to be purchased, other than your ex
 Each existing version control system comes with basic tools for specific actions, such as releases Data changes (e.g. schema changes & Data into your Data storages)\
 Those tools are very basic & limited to very specific basic operations, release from source to a specific target.
 
-The drm-cli provides sophisticated management abilities that allow you to extend those basic operations.
+The drm-cli provides sophisticated management abilities that allow you to extend those basic operations.\
+For instance:
+- [x] Releases history save.
+- [x] Detailed release flow status.
+- [x] Multiple solutions releases under a single release.
+- [x] Automated exception handling mechanism.
+
 To get full features list, see features list in [releases versions](#releases-versions).
-
-
-## Contents
-- [License](#license)
-- [Releases versions](#releases-versions)
-- [Getting started](#getting-started)
-- [Support](#support)
-- [Videos](#videos)
 
 ## License
 [License](https://github.com/dband-drm/drm-cli/wiki/license)
