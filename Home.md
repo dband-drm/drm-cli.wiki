@@ -29,9 +29,12 @@ Use this quick start guide for mastering skill the drm-cli
 - [Configure release](https://github.com/dband-drm/drm-cli/wiki/configure)
 - [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
 - [Securing sensitive data](https://github.com/dband-drm/drm-cli/wiki/secure)
+- [Tracing info](https://github.com/dband-drm/drm-cli/wiki/trace)
 
 ## Support
-use the [issue]() 
+use the [Issues](https://github.com/dband-drm/drm-cli/issues) to open tickets or suggestions.\
+Any suggestion will be investigated & considered by d-band.\
+In some cases the support team will request dipper technical information about your issue using the drm-cli [tracing](https://github.com/dband-drm/drm-cli/wiki/trace).
 
 ## Videos
 - [d-band introduction](https://youtu.be/D8rE5XIIblw)
