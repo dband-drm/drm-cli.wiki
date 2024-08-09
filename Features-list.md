@@ -75,7 +75,13 @@
   <tbody>
     <tr>
       <td><strong>Authentication & Security</strong></td>
-      <td>User Authentication</td>
+      <td>User authentication</td>
+      <td>❌</td>
+      <td>N/A</td>
+    </tr>
+    <tr>
+      <td><strong></strong></td>
+      <td>User access management</td>
       <td>❌</td>
       <td>N/A</td>
     </tr>
@@ -126,6 +132,12 @@
       <td>Parallel deployment</td>
       <td>✅</td>
       <td>✅</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Scheduled deployments</td>
+      <td>❌</td>
+      <td>N/A</td>
     </tr>
     <tr>
       <td><strong>Deployment exception handling</strong></td>
