@@ -32,7 +32,8 @@ Use this quick start guide for mastering skill the drm-cli
 - [Tracing info](https://github.com/dband-drm/drm-cli/wiki/trace)
 
 ## Support
-use the [Issues](https://github.com/dband-drm/drm-cli/issues) to open tickets or suggestions.\
+Help us improve the drm-cli!!!\
+Use the [Issues](https://github.com/dband-drm/drm-cli/issues) to open tickets or suggestions.\
 Any suggestion will be investigated & considered by d-band.\
 In some cases the support team will request dipper technical information about your issue using the drm-cli [tracing](https://github.com/dband-drm/drm-cli/wiki/trace).
 
