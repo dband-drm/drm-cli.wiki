@@ -18,7 +18,8 @@ Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick p
 [License](https://github.com/dband-drm/drm-cli/wiki/license)
 
 ## Releases versions
-- [drm-cli-1.0 (release date: Sep 2024](https://github.com/dband-drm/drm-cli/wiki/drm-cli-1.0)
+- [drm-cli-1.0](https://github.com/dband-drm/drm-cli/wiki/drm-cli-1.0) (_release date: Sep 2024_)
+- drm-cli-1.1(_release date: N/A_)
 
 ## Getting started
 Use this quick start guide for mastering skill the drm-cli  
