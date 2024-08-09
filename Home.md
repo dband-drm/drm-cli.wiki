@@ -29,7 +29,7 @@ Use this quick start guide for mastering skill the drm-cli
 - [Configure release](https://github.com/dband-drm/drm-cli/wiki/configure)
 - [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
 - [Securing sensitive data](https://github.com/dband-drm/drm-cli/wiki/secure)
-- [Tracing info](https://github.com/dband-drm/drm-cli/wiki/trace)
+- [Tracing drm-cli](https://github.com/dband-drm/drm-cli/wiki/trace)
 
 ## Support
 Help us improve the drm-cli :)\
