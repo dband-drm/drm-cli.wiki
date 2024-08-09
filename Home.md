@@ -40,7 +40,7 @@ To get full features list, see features list in [releases versions](#releases-ve
 - drm-cli-1.1(_release date: N/A_)
 
 ## Getting started
-Use this quick start guide to master your skills in drm-cli  
+Use this quick start guide to master your skills in drm-cli. 
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
 - [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/unstall)
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
