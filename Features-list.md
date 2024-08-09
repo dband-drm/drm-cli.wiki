@@ -116,8 +116,32 @@
       <td>✅</td>
     </tr>
     <tr>
-      <td>Deployment exception handling</td>
-      <td>Automated exception handling</td>
+      <td><strong>Deployment exception handling</strong></td>
+      <td>Exception logging</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Automated retries</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Release failure recovery</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td><strong>Targets alignment mode</strong></td>
+      <td>Align each of the listed targets</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Parallel targets alignment</td>
       <td>✅</td>
       <td>✅</td>
     </tr>
