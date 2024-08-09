@@ -4,12 +4,19 @@ This [Data Release Manager repository](https://github.com/dband-drm/drm-cli/) wa
 The [repository](https://github.com/dband-drm/drm-cli/) allows you to manage and control your data releases that are held and managed on a variety of source controls.\
 The repository is a python project & supports a variety of operation systems (e.g. Windows. Linux, etc.)
 
-The drm-cli is a system that manages your Data releases, which are code managed by existing variety of version control systems.]
-The drm-cli uses each version control tools to release Data changes.\
-But more than that, it manages you releases.
-
 This drm-cli is an open source and freeware. Do make sure you see [licensing policy](#license).\
 Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick project start.
+
+## What is drm-cli
+The drm-cli is a Data Released Management system that integrates with your existing version control systems.\
+By that, no additional licensing is required to be purchased, other than your existing ones.
+ 
+Each existing version control system comes with basic tools for specific actions, such as releases Data changes (e.g. schema changes & Data into your Data storages)\
+Those tools are very basic & limited to very specific basic operations, release from source to a specific target.
+
+The drm-cli provides sophisticated management abilities that allow you to extend those basic operations.
+To get full features list, see [Releases versions](#releases-versions).
+
 
 ## Contents
 - [License](#license)
@@ -22,6 +29,7 @@ Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick p
 [License](https://github.com/dband-drm/drm-cli/wiki/license)
 
 ## Releases versions
+[Features list](https://github.com/dband-drm/drm-cli/wiki/features-list)
 - [drm-cli-1.0](https://github.com/dband-drm/drm-cli/wiki/drm-cli-1.0) (_release date: Sep 2024_)
 - drm-cli-1.1(_release date: N/A_)
 
