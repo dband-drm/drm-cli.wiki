@@ -57,6 +57,21 @@ Left empty in interactive mode will implicitly select the user default home dire
 In interactive mode, a request message is prompted:
 > Enter path to install the DRM on:
 
+<br/><br/>
+**Installation verification**
+> INFO - ==================================\
+> INFO - Installing DRM...\
+> INFO - Copying DRM content...\
+> INFO - Content copied successfully!!!\
+> INFO - Creating DRM database...\
+> INFO - DRM database created successfully!!!\
+> INFO - Creating drm.config...\
+> INFO - drm.config created successfully!!!\
+> INFO - DRM installation finished successfully!!!\
+> INFO - ==================================
+
+That's it! it's simple as that :)
+
 
 ## Examples
 ### Full interactive mode installation
