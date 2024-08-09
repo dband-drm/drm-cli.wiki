@@ -117,6 +117,30 @@
     </tr>
     <tr>
       <td></td>
+      <td>Configured constant runtime variables</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Configured dynamic runtime variables</td>
+      <td>❌</td>
+      <td>N/A</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>drm-cli external one-time scripts</td>
+      <td>❌</td>
+      <td>N/A</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>drm-cli external repeatable scripts</td>
+      <td>❌</td>
+      <td>N/A</td>
+    </tr>
+    <tr>
+      <td></td>
       <td>Deploy single project to a list of multiple targets (Specified list)</td>
       <td>✅</td>
       <td>✅</td>
