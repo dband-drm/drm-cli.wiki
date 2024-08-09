@@ -9,18 +9,19 @@ Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick p
 
 ## Contents
 - [License](#license)
-- [Versions](#versions)
+- [Releases versions](#releases-versions)
 - [Getting started](#getting-started)
+- [Support](#support)
 - [Videos](#videos)
 
 ## License
-[License](https://github.com/Netflix/Hystrix/wiki)
+[License](https://github.com/dband-drm/drm-cli/wiki/license)
 
-## Versions
-Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich 
+## Releases versions
+- [drm-cli-1.0](https://github.com/dband-drm/drm-cli/wiki/drm-cli-1.0)
 
 ## Getting started
-Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich possibilities of Markdown in Wiki formatting. Wiki doesn't fully repeat information which is already presented at README. The following list of examples represents mentioned good practices:    
+Use this quick start guide for mastering skill the drm-cli  
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
 - [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/unstall)
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
