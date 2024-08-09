@@ -1,3 +1,5 @@
+[Home](https://github.com/dband-drm/drm-cli/wiki/home)
+
 # Open Source Freeware Software License Agreement
 
 **Version**: 1.0  
@@ -65,3 +67,4 @@ September 1, 2024
 **Licensee:**  
 By using the drm-cli Software, you agree to the terms of this License Agreement.
 
+[Home](https://github.com/dband-drm/drm-cli/wiki/home)
