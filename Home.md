@@ -51,7 +51,7 @@ Use this quick start guide to master your skills in drm-cli.
 
 ## Support
 Help us improve the drm-cli :)\
-Use the [Issues](https://github.com/dband-drm/drm-cli/issues) tab to open new issues or suggestions or tracking active issues progress.\
+Use the [Issues](https://github.com/dband-drm/drm-cli/issues) tab to open new issues/suggestions or keep tracking active issues progress.\
 Any suggestion will be investigated & considered by d-band.\
 In some cases the support team will request dipper technical information about your issue using the drm-cli [tracing](https://github.com/dband-drm/drm-cli/wiki/trace).
 
