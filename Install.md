@@ -15,8 +15,10 @@ The drm-cli installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the drm-cli installer host.
 
 ## Download
-To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)\
-`$ git clone https://github.com/dband-drm/drm-cli.git`
+To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)
+```bash
+git clone https://github.com/dband-drm/drm-cli.git
+```
 
 ## Install
 To run the installer, run script _**install.py**_\
@@ -27,8 +29,9 @@ For instance, inline options are used in pipeline executions.
 
 ### install parameters options
 To see all options, use the _**-help**_ options\
-`$ python3 ./install.py -help`
-<br/><br/>
+```bash
+$ python3 ./install.py -help
+```
 * **Installation type** (-d, -install_type)\
 The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
 In interactive mode, a request message is prompted:
@@ -75,11 +78,15 @@ That's it! it's simple as that :)
 
 ## Examples
 ### Full interactive mode installation
-`$ python3 ./install.py`\
+```bash
+python3 ./install.py`\
+```
 In the following example, no optional parameter option is provided.
 
 ### Inline JSON installation type, not secured, installed in the user default home directory
-`$ python3 ./install.py -d json -p none`\
+```bash
+python3 ./install.py -d json -p none
+```
 In the following example, a JSON installation type is selected, while "none" encryption key represents not encrypted.\
 Since installation directory (-f) is not provided, implicitly the user default home directory is selected.
 
