@@ -1,3 +1,5 @@
+[Home](https://github.com/dband-drm/drm-cli/wiki/home)
+
 # drm-cli v1.0.0
 
 ## Release Date
@@ -27,3 +29,5 @@ To get started with `drm-cli`, follow these steps:
    Download and install `drm-cli` using the following command:
    ```bash
    npm install drm-cli
+
+[Home](https://github.com/dband-drm/drm-cli/wiki/home)
