@@ -15,7 +15,7 @@ The `drm-cli` installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
 
 ## Download
-To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)
+To download, clone the latest version of the [drm-cli repository](https://github.com/dband-drm/drm-cli/)
 ```bash
 git clone https://github.com/dband-drm/drm-cli.git
 ```
