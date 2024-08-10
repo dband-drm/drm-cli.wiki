@@ -79,7 +79,7 @@ That's it! it's simple as that :)
 ## Examples
 ### Full interactive mode installation
 ```bash
-python3 ./install.py`\
+python3 ./install.py
 ```
 In the following example, no optional parameter option is provided.
 
