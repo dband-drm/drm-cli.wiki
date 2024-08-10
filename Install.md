@@ -23,7 +23,7 @@ git clone https://github.com/dband-drm/drm-cli.git
 ## Install
 To run the installer, run script `install.py`
 ```bash
-$ python3 ./install.py
+python3 ./install.py
 ```
 The installer supports a full interactive mode, guiding you step by step how & where to install it.\
 Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
@@ -33,7 +33,7 @@ For instance, inline options are used in pipeline executions.
 ### install parameters options
 To see all optional parameters, use the `-help` option.
 ```bash
-$ python3 ./install.py -help
+python3 ./install.py -help
 ```
 * **Installation type** (-d, -install_type)\
 The `drm-cli` supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
