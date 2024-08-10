@@ -16,11 +16,11 @@ Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick p
 - [Videos](#videos)
 
 ## What is drm-cli
-The drm-cli is a Data Released Management system that integrates with your existing version control systems.\
-By that, no additional licensing is required to be purchased, other than your existing ones.
- 
-Each existing version control system comes with basic tools for specific actions, such as releases Data changes (e.g. schema changes & Data into your Data storages).\
-Those tools are very basic & limited to very specific basic operations, release from source to a specific target.
+The drm-cli is a Data Release Management system that seamlessly integrates with your current version control systems.\
+This means you won't need to purchase any additional licenses beyond those you already have.
+
+Each version control system typically includes basic tools for specific tasks, such as managing data releases (e.g., schema changes and data updates to your data storage systems).\
+However, these tools are often limited, offering only fundamental operations like releasing data from a source to a specific target.
 
 The drm-cli provides sophisticated management abilities that allow you to extend those basic operations.\
 For instance:
