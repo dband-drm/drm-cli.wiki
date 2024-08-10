@@ -36,8 +36,8 @@ To get full features list, see features list in [releases versions](#releases-ve
 
 ## Releases versions
 [Features list](https://github.com/dband-drm/drm-cli/wiki/features-list)
-- [drm-cli-1.0](https://github.com/dband-drm/drm-cli/wiki/drm-cli-1.0) (_release date: Sep 2024_)
-- drm-cli-1.1(_release date: N/A_)
+- [drm-cli v1.0](https://github.com/dband-drm/drm-cli/wiki/drm-cli-v1.0) (_release date: Sep 2024_)
+- drm-cli v1.1(_release date: N/A_)
 
 ## Getting started
 Use this quick start guide to master your skills in drm-cli. 
