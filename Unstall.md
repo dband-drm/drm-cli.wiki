@@ -5,6 +5,7 @@
 As the `drm-cli` installing, uninstall is very simple to run.\
 
 ## Content
+- [Prerequisites](#prerequisites)
 - [Uninstall](#install)
 - [Examples](#examples)
 - [Next steps](#next-steps)
