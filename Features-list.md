@@ -5,8 +5,8 @@
   <thead>
     <tr>
       <th>Feature</th>
-      <th>drm-cli 1.0</th>
-      <th>drm-cli 1.1</th>
+      <th>drm-cli v1.0</th>
+      <th>drm-cli v1.1</th>
     </tr>
   </thead>
   <tbody>
@@ -29,8 +29,8 @@
   <thead>
     <tr>
       <th>Feature</th>
-      <th>drm-cli 1.0</th>
-      <th>drm-cli 1.1</th>
+      <th>drm-cli v1.0</th>
+      <th>drm-cli v1.1</th>
     </tr>
   </thead>
   <tbody>
@@ -68,8 +68,8 @@
     <tr>
       <th>Category</th>
       <th>Feature</th>
-      <th>drm-cli 1.0</th>
-      <th>drm-cli 1.1</th>
+      <th>drm-cli v1.0</th>
+      <th>drm-cli v1.1</th>
     </tr>
   </thead>
   <tbody>
