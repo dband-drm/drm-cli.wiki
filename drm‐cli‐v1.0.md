@@ -1,6 +1,6 @@
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
 
-# drm-cli v1.0.0
+# drm-cli v1.0
 
 ## Release Date
 September 1, 2024
