@@ -8,35 +8,50 @@ This is usually done by explicitly defining an encryption key at installation ti
 The encryption key is very important factor in the `drm-cli` as it is used as an authenticator.\
 This means that without the encryption key, the `drm_deploy.py` will not work.
 
-The `drm-crypto` is the `drm-cli` cryptographic utility that allows you to do the following actions:
+The `drm_crypto` is the `drm-cli` cryptographic utility that allows you to do the following actions:
 - [x] Encrypt not encrypted `drm-cli`.
 - [x] Decrypt an encrypted `drm-cli`.
 - [x] Change `drm-cli` encryption key.
 - [x] Encrypt text using the encryption key.
 
-**Note!!!** The `drm-crypto` is an individual utility, located in the `drm-cli` directory.\
-This means that if multiple instances of the `drm-cli` are installed, each will have its own `drm-crypto`.
+**Note!!!** The `drm_crypto` is an individual utility, located in the `drm-cli` directory.\
+This means that if multiple instances of the `drm-cli` are installed, each will have its own `drm_crypto`.
 
 ## Content
-- [drm-crypto](#drm-crypto)
+- [drm_crypto](#drm_crypto)
 - [Encrypt not encrypted `drm-cli`](#encrypt-not-encrypted-drm-cli)
 
-## drm-crypto
-To run the `drm-crypto`, run script `drm_crypto.py` within the installed `drm-cli`.
+## drm_crypto
+To run the `drm_crypto`, run script `drm_crypto.py` within the installed `drm-cli`.
 ```bash
-python3 ./drm-crypto.py
+python3 ./drm_crypto.py
 ```
-The installer supports a full interactive mode, guiding you step by step how & where to install it.\
-Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
-This provides you the ability to automate the installation, if it's desired.\
+The `drm_crypto` is an inline parameters options utility.\
+This provides you the ability to automate your actions, if it's desired.\
 For instance, inline options are used in pipeline executions.
 
-### install parameters options
+### drm_crypto parameters options
 To see all optional parameters, use the `-help` option.
 ```bash
-python3 ./install.py -help
+python3 ./drm_crypto.py -help
 ```
-* **Installation type** (-d, -install_type)\
+* **Encrypt** (--e, --encrypt)\
+This flag is one of the two optional operations of the `drm_crypto`.\
+It means we want to encrypt a clear text using the `drm-cli` current encryption key.
+
+Common use case:\
+We want to change the connection string to a target, while the `drm-cli` is encrypted.\
+This way, we can encrypt a clear texted connection string & overwrite the existing in the `drm-cli` manually.
+
+
+* **Change encryption key** (--c, --changepassword)\
+This flag is one of the two optional operations of the `drm_crypto`.
+It means we want to change the installed `drm-cli` encryption key.
+
+* **Text** (--t, -text)\
+This parameter is used only when flag `Encrypt` is is turned on.
+It will contain the clear text we want to encrypt using the `drm-cli` current encryption key.
+
 The `drm-cli` supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
 In interactive mode, a request message is prompted:
 > Enter DRM installation type([JSON]/SQLite):
