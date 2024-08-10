@@ -28,7 +28,7 @@ This provides you the ability to automate the installation, if it's desired.\
 For instance, inline options are used in pipeline executions.
 
 ### install parameters options
-To see all options, use the _**-help**_ options\
+To see all options, use the `-help` options\
 ```bash
 $ python3 ./install.py -help
 ```
@@ -39,7 +39,7 @@ In interactive mode, a request message is prompted:
 
 * **Encryption key** (-p, -encryption_key)\
 Sensitive data, such as connection strings can be securely encrypted.\
-Left empty in interactive mode or _"none"_ in parameter option means not encrypted.\
+Left empty in interactive mode or `none` in parameter option means not encrypted.\
 In interactive mode, a request message is prompted:
 > Enter encryption key (Default, empty is not encrypted):
 
