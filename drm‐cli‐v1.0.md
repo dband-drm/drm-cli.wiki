@@ -42,7 +42,14 @@ We are excited to announce the first official release of `drm-cli`, a powerful D
 - The target databases can be aligned in parallel (limited up to 5 target databases in parallel).
 
 ## Getting Started
-To get started with `drm-cli`, follow instructions in [Install](https://github.com/dband-drm/drm-cli/wiki/Install) or read the instructions provided in the `README.md`.
+1. **Clone the Repository**:  
+   Clone the latest version of `drm-cli` from the official GitHub repository using the following command:
+
+   ```bash
+   git clone -b v1.0 https://github.com/dband-drm/drm-cli.git
+   ```
+2. **Install the `drm-cli`**:
+   Read the instructions provided in the `README.md` or follow the [install](https://github.com/dband-drm/drm-cli/wiki/Install#install).
 
 Documentation
 Comprehensive documentation for drm-cli can be found [here](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli%E2%80%90v1.0/_edit#).
