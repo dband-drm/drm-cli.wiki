@@ -14,6 +14,7 @@ Use the [README.md](https://github.com/dband-drm/drm-cli/readme.md) file for a q
 - [Getting started](#getting-started)
 - [Support](#support)
 - [Videos](#videos)
+- [Next steps](#next-steps)
 
 ## What is drm-cli
 The `drm-cli` is a Data Release Management system that seamlessly integrates with your current version control systems.\
