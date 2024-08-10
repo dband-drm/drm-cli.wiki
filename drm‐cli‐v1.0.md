@@ -10,6 +10,8 @@ We are excited to announce the first official release of `drm-cli`, a powerful D
 
 ## Features
 
+`drm-cli` version features list compare can be found [here](
+
 ### 1. Seamless Integration
 - Integrates with existing version control systems.
 - No additional licensing required beyond your current version control licenses.
@@ -23,25 +25,8 @@ We are excited to announce the first official release of `drm-cli`, a powerful D
 - Handles basic operations such as deploying data changes to target environments.
 
 ## Getting Started
-To get started with `drm-cli`, follow these steps:
+To get started with `drm-cli`, follow instructions in [Install](https://github.com/dband-drm/drm-cli/wiki/Install) or read the instructions provided in the `README.md`.
 
-1. **Clone the Repository**:  
-   Clone the latest version of `drm-cli` from the official GitHub repository using the following command:
-   ```bash
-   git clone -b v1.0 https://github.com/dband-drm/drm-cli.git
-
-2. **Installation**: 
-   Navigate to the cloned directory and follow the installation instructions provided in the `README.md` or in getting .
-
-2. **Configuration**:
-Configure drm-cli to integrate with your version control system by editing the config.json file.
-
-Usage:
-Begin managing data releases with simple commands like:
-
-bash
-Copy code
-drm-cli release --source <source_environment> --target <target_environment>
 Documentation
 Comprehensive documentation for drm-cli can be found [here](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli%E2%80%90v1.0/_edit#).
 
