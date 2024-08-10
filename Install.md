@@ -31,7 +31,7 @@ This provides you the ability to automate the installation, if it's desired.\
 For instance, inline options are used in pipeline executions.
 
 ### install parameters options
-To see all options, use the `-help` options
+To see all optional parameters, use the `-help` option.
 ```bash
 $ python3 ./install.py -help
 ```
