@@ -13,7 +13,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>Microsoft SQL Server</td>
+      <td>Visual Studio (Microsoft SQL Server projects)</td>
       <td>✅</td>
       <td>✅</td>
     </tr>
