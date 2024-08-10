@@ -6,7 +6,7 @@ The `drm-cli` provides you a built-in sensitive data encryption, such as encrypt
 This is usually done by explicitly defining an encryption key at installation time, using [install.py](https://github.com/dband-drm/drm-cli/wiki/Install).
 
 The encryption key is very important factor in the `drm-cli` as it is used as an authenticator.\
-This means that without the encryption key, the `drm-deploy` will not work.
+This means that without the encryption key, the `drm_deploy.py` will not work.
 
 The `drm-crypto` is the `drm-cli` cryptographic utility that allows you to do the following actions:
 - [x] Encrypt not encrypted `drm-cli`.
