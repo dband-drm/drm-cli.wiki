@@ -18,24 +18,13 @@ The `drm-crypto` is the `drm-cli` cryptographic utility that allows you to do th
 This means that if multiple instances of the `drm-cli` are installed, each will have its own `drm-crypto`.
 
 ## Content
-- [Prerequisites](#prerequisites)
-- [Download](#download)
-- [Install](#install)
+- [drm-crypto](#drm-crypto)
+- [Encrypt not encrypted `drm-cli`](#encrypt-not-encrypted-drm-cli)
 
-## Prerequisites
-The `drm-cli` installer is a python script project.\
-Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
-
-## Download
-To download, clone the latest version of the [drm-cli repository](https://github.com/dband-drm/drm-cli/)
+## drm-crypto
+To run the `drm-crypto`, run script `drm_crypto.py` within the installed `drm-cli`.
 ```bash
-git clone https://github.com/dband-drm/drm-cli.git
-```
-
-## Install
-To run the installer, run script `install.py`
-```bash
-python3 ./install.py
+python3 ./drm-crypto.py
 ```
 The installer supports a full interactive mode, guiding you step by step how & where to install it.\
 Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
@@ -89,6 +78,28 @@ In interactive mode, a request message is prompted:
 > INFO - ==================================
 
 That's it! it's simple as that :)
+
+
+## Encrypt not encrypted `drm-cli`
+In case your installed `drm-cli` is not yet encrypted, no problem!
+To encrypt your `drm-cli`, do the following actions:
+ Just follow 
+The `drm-cli` installer is a python script project.\
+Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
+
+
+
+
+
+
+
+
+## Download
+To download, clone the latest version of the [drm-cli repository](https://github.com/dband-drm/drm-cli/)
+```bash
+git clone https://github.com/dband-drm/drm-cli.git
+```
+
 
 
 ## Examples
