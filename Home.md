@@ -59,8 +59,8 @@ In some cases the support team will request dipper technical information about y
 - [d-band introduction](https://youtu.be/D8rE5XIIblw)
 - [drm-cli install](https://youtu.be/D8rE5XIIblw)
 - [drm-cli uninstall](https://youtu.be/D8rE5XIIblw)
-- [drm-deploy](https://youtu.be/D8rE5XIIblw)
-- [drm-crypto](https://youtu.be/D8rE5XIIblw)
+- [drm_deploy](https://youtu.be/D8rE5XIIblw)
+- [drm_crypto](https://youtu.be/D8rE5XIIblw)
 
 ## Next steps
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
