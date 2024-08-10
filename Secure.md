@@ -12,6 +12,7 @@ This means that without the encryption key, the `drm_deploy.py` will not work.
 This means that if multiple instances of the `drm-cli` are installed, each will have its own `drm_crypto`.
 
 ## Content
+- [Prerequisites](#prerequisites)
 - [drm_crypto](#drm_crypto)
 - [Common usage](#common-usage)
 - [Examples](#examples)
