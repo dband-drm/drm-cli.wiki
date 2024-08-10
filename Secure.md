@@ -20,6 +20,8 @@ This means that if multiple instances of the `drm-cli` are installed, each will 
 ## Content
 - [drm_crypto](#drm_crypto)
 - [Encrypt not encrypted `drm-cli`](#encrypt-not-encrypted-drm-cli)
+- [Examples](#examples)
+- [Next steps](#next-steps)
 
 ## drm_crypto
 To run the `drm_crypto`, run script `drm_crypto.py` within the installed `drm-cli`.
