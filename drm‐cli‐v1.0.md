@@ -10,7 +10,7 @@ We are excited to announce the first official release of `drm-cli`, a powerful D
 
 ## Features
 
-`drm-cli` version features list compare can be found [here](
+`drm-cli` version features list compare can be found [here](https://github.com/dband-drm/drm-cli/wiki/Features-list)
 
 ### 1. Seamless Integration
 - Integrates with existing version control systems.
