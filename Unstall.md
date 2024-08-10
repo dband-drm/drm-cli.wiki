@@ -37,8 +37,8 @@ This is the only interactive action.
 
 <br/><br/>
 **Uninstall verification**
-> INFO - EXECUTION: Uninstall
-> INFO - install dir: C:\temp\drm
+> INFO - EXECUTION: Uninstall\
+> INFO - install dir: C:\temp\drm\
 > INFO - Successfully uninstalled the application from C:\temp\drm
 
 That's it! it's simple as that :)
