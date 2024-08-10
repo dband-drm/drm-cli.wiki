@@ -51,10 +51,7 @@ We are excited to announce the first official release of `drm-cli`, a powerful D
 2. **Install the `drm-cli`**:
    Read the instructions provided in the `README.md` or follow the [install](https://github.com/dband-drm/drm-cli/wiki/Install#install).
 
-Documentation
-Comprehensive documentation for drm-cli can be found [here](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli%E2%80%90v1.0/_edit#).
-
-Known Issues
+## Known Issues
 Limited support for advanced operations; future releases will expand these capabilities.
 Compatibility testing has been completed for major version control systems, but some edge cases may exist.
 Feedback and Support
