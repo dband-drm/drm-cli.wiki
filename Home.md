@@ -5,7 +5,7 @@ The [repository](https://github.com/dband-drm/drm-cli/) allows you to manage and
 The repository is a python project & supports a variety of operation systems (e.g. Windows. Linux, etc.)
 
 This `drm-cli` is an open source and freeware. Do make sure you see [licensing policy](#license).\
-Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick project start.
+Use the [README.md](https://github.com/dband-drm/drm-cli/readme.md) file for a quick project start.
 
 ## Contents
 - [Whats is drm-cli](#what-is-drm-cli)
