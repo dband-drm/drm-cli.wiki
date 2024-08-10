@@ -18,6 +18,11 @@ This means that if multiple instances of the `drm-cli` are installed, each will 
 - [Examples](#examples)
 - [Next steps](#next-steps)
 
+
+## Prerequisites
+The `drm-cli` installer is a python script project.\
+Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
+
 ## drm_crypto
 To run the `drm_crypto`, run script `drm_crypto.py` within the installed `drm-cli`.
 ```bash
