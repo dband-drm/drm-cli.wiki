@@ -8,18 +8,12 @@ This is usually done by explicitly defining an encryption key at installation ti
 The encryption key is very important factor in the `drm-cli` as it is used as an authenticator.\
 This means that without the encryption key, the `drm_deploy.py` will not work.
 
-The `drm_crypto` is the `drm-cli` cryptographic utility that allows you to do the following actions:
-- [x] Encrypt not encrypted `drm-cli`.
-- [x] Decrypt an encrypted `drm-cli`.
-- [x] Change `drm-cli` encryption key.
-- [x] Encrypt text using the encryption key.
-
 **Note!!!** The `drm_crypto` is an individual utility, located in the `drm-cli` directory.\
 This means that if multiple instances of the `drm-cli` are installed, each will have its own `drm_crypto`.
 
 ## Content
 - [drm_crypto](#drm_crypto)
-- [Encrypt not encrypted `drm-cli`](#encrypt-not-encrypted-drm-cli)
+- [Common usage](#common-usage)
 - [Examples](#examples)
 - [Next steps](#next-steps)
 
@@ -79,6 +73,21 @@ NEED TO ADD!!!
 
 That's it! it's simple as that :)
 
+## Common usage
+The `drm_crypto` is the `drm-cli` cryptographic utility that allows you to do the following actions:
+- [x] Encrypt not encrypted `drm-cli`.
+- [x] Decrypt an encrypted `drm-cli`.
+- [x] Change `drm-cli` encryption key.
+- [x] Encrypt text using the encryption key.
+
+
+## Examples
+### Encrypt not encrypted `drm-cli`
+```bash
+python3 ./drm_crypto.py -
+```
+In the following example, no optional parameter option is provided.
+
 
 ## Encrypt not encrypted `drm-cli`
 In case your installed `drm-cli` is not yet encrypted, no problem!
@@ -87,27 +96,6 @@ To encrypt your `drm-cli`, do the following actions:
 The `drm-cli` installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
 
-
-
-
-
-
-
-
-## Download
-To download, clone the latest version of the [drm-cli repository](https://github.com/dband-drm/drm-cli/)
-```bash
-git clone https://github.com/dband-drm/drm-cli.git
-```
-
-
-
-## Examples
-### Full interactive mode installation
-```bash
-python3 ./install.py
-```
-In the following example, no optional parameter option is provided.
 
 ### Inline JSON installation type, not secured, installed in the user default home directory
 ```bash
