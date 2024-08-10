@@ -18,17 +18,28 @@ We are excited to announce the first official release of `drm-cli`, a powerful D
 ### 2. Data storage platforms supported
 - Microsoft SQL Server.
 
-### 3. (Authentication & Security) Sensitive data encryption
+### 3. Authentication & Security
 - Sensitive Data, such as connection strings can be encrypted.
-
-### 4. (Authentication & Security) Secured deployment
 - Encryption the `drm-cli` secures the `drm-deploy` and can only triggered when given the encryption key.
 
-### 5. (Performance) Multi-Threading parallelism
+### 4. Performance
 - Parallel execution is done using multi-threading instead of multi-processing.
 
-### 6. (Deployment) Multiple solutions in a single release
-- Multiple MSSQL solution can ve 
+### 5. Deployment
+- Multiple MSSQL solutions can configured under the same `release` and be deployed as a single `deployment`.
+- SQLCMD variables can be defined in the `drm-cli` `release`, which can be used in run-time within the `solutions` SQL scripts.
+- Multiple target database can be deployed from the same `project`.
+- List of target databases can be specified in a list within the `drm-cli`.
+- List of target databases can be specified in a SQL query executed on the target instance and the returns a list of target database to deploy into.
+
+### 6. Deployment exception handling
+- The `drm-cli` provides a detailed exception log, so the user can know which specific target database deployment failed, in which solution.
+- The `deployment` can automatically trigger retries on failures when configured in the `release`. 
+- In case a `deployment` failed after retries, the `drm-cli` detects this failure in the next `deployment` and recover from the failure point, avoiding re-deploying to already succeeded deployed target databases.
+
+### 7. Targets alignment mode
+- The `drm-cli` come with a built-in alignment mechanism that allows you to align each of the target databases with the `project`.
+- The target databases can be aligned in parallel (limited up to 5 target databases in parallel).
 
 ## Getting Started
 To get started with `drm-cli`, follow instructions in [Install](https://github.com/dband-drm/drm-cli/wiki/Install) or read the instructions provided in the `README.md`.
