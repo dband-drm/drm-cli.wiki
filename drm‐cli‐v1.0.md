@@ -55,7 +55,7 @@ We are excited to announce the first official release of `drm-cli`, a powerful D
 Limited support for advanced operations; future releases will expand these capabilities.
 Compatibility testing has been completed for major version control systems, but some edge cases may exist.
 Feedback and Support
-We welcome your feedback and encourage you to report any issues or suggestions through our [issue tracker](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli%E2%80%90v1.0/_edit#).
+We welcome your feedback and encourage you to report any issues or suggestions through our [issue tracker](https://github.com/dband-drm/drm-cli/issues).
 
 What’s Next?
 We are already working on additional features for future releases, including:
