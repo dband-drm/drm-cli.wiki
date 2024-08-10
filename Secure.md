@@ -88,32 +88,33 @@ The `drm_crypto` is the `drm-cli` cryptographic utility that allows you to do th
 
 
 ## Examples
+### Encrypt clear text connection string
+```bash
+python3 ./drm_crypto.py --encrypt -t "Server=.;User Id=drm;Password=drm;Encrypt=False;" -p "my-encryption-key"
+```
+In the following example, we want to encrypt the following connection string using the current encryption key.\
+The returned encrypted value can overwrites the existing connection string within the `drm-cli` manually.
+
 ### Encrypt not encrypted `drm-cli`
 ```bash
-python3 ./drm_crypto.py -
+python3 ./drm_crypto.py --changepassword -p none -n "my-new-encryption-key"
 ```
-In the following example, no optional parameter option is provided.
+In the following example, we use `none` as the current encryption key, as it was not encrypted and set a new encryption key.
 
-
-## Encrypt not encrypted `drm-cli`
-In case your installed `drm-cli` is not yet encrypted, no problem!
-To encrypt your `drm-cli`, do the following actions:
- Just follow 
-The `drm-cli` installer is a python script project.\
-Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
-
-
-### Inline JSON installation type, not secured, installed in the user default home directory
+### Decrypt an encrypted `drm-cli`
 ```bash
-python3 ./install.py -d json -p none
+python3 ./drm_crypto.py --changepassword -p "my-encryption-key" -n none
 ```
-In the following example, a JSON installation type is selected, while "none" encryption key represents not encrypted.\
-Since installation directory (-f) is not provided, implicitly the user default home directory is selected.
+In the following example, we use `none` as the new encryption key, while providing the current encryption key for decryption.
+
+### Change the `drm-cli` encryption key
+```bash
+python3 ./drm_crypto.py --changepassword -p "my-old-encryption-key" -n "my-new-encryption-key"
+```
+In the following example, we use the old encryption key for decryption the `drm-cli`, while using the new one to re-encrypt it.
 
 
 ## Next steps
-- [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
-- [Configure release](https://github.com/dband-drm/drm-cli/wiki/configure)
 - [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
-- [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/unstall)
+
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
