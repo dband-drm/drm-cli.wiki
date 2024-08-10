@@ -9,6 +9,9 @@ No compilation is required.
 - [Prerequisites](#prerequisites)
 - [Download](#download)
 - [Install](#install)
+- [Examples](#examples)
+- [Next steps](#next-steps)
+
 
 ## Prerequisites
 The `drm-cli` installer is a python script project.\
