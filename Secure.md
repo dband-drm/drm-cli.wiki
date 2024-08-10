@@ -1,1 +1,1 @@
-# Securing sensitive data]
+# Securing sensitive data
