@@ -20,7 +20,7 @@ We are excited to announce the first official release of `drm-cli`, a powerful D
 
 ### 3. Authentication & Security
 - Sensitive Data, such as connection strings can be encrypted.
-- Encryption the `drm-cli` secures the `drm-deploy` and can only triggered when given the encryption key.
+- Encryption the `drm-cli` secures the `drm_deploy` and can only triggered when given the encryption key.
 
 ### 4. Performance
 - Parallel execution is done using multi-threading instead of multi-processing.
