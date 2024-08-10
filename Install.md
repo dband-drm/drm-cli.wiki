@@ -63,6 +63,11 @@ Left empty in interactive mode will implicitly select the user default home dire
 In interactive mode, a request message is prompted:
 > Enter path to install the DRM on:
 
+**Note!!!** The `drm-cli` itself is not encrypted, except sensitive data.\
+Hence, if multiple user account can access the `drm-cli` host, it's best advise not to install it in a shared location.
+
+
+
 <br/><br/>
 **Installation verification**
 > INFO - ==================================\
