@@ -9,6 +9,11 @@ As the `drm-cli` installing, uninstall is very simple to run.\
 - [Examples](#examples)
 - [Next steps](#next-steps)
 
+
+## Prerequisites
+The `drm-cli` installer is a python script project.\
+Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
+
 ## Uninstall
 To run the uninstall, run script `uninstall.py`.
 ```bash
