@@ -63,4 +63,4 @@ In some cases the support team will request dipper technical information about y
 - [drm-crypto](https://youtu.be/D8rE5XIIblw)
 
 ## Next steps
-- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/installation)
+- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
