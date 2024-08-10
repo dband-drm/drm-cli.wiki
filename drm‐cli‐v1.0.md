@@ -57,12 +57,8 @@ Compatibility testing has been completed for major version control systems, but 
 Feedback and Support
 We welcome your feedback and encourage you to report any issues or suggestions through our [issue tracker](https://github.com/dband-drm/drm-cli/issues).
 
-What’s Next?
-We are already working on additional features for future releases, including:
-
-Advanced release strategies.
-Enhanced reporting and logging features.
-Support for a wider range of environments and data storage systems.
+## What’s Next?
+We are already working on additional features for future releases.\
 Stay tuned for updates!
 
 
