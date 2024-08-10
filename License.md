@@ -9,7 +9,7 @@
 
 **"Software"**: The `drm-cli` software provided under this Agreement, including any updates, modifications, and any associated documentation.
 
-**"Licensor"**: d-band, the entity that owns the Software and is granting the license under this Agreement.
+**"Licensor"**: [d-band](https://dbanddrm.wixsite.com/d-band), the entity that owns the Software and is granting the license under this Agreement.
 
 **"Licensee"**: Any individual or entity who uses the Software under the terms of this Agreement.
 
@@ -19,7 +19,7 @@
 
 ## 2. Grant of License
 
-d-band grants the Licensee a worldwide, royalty-free, non-exclusive, perpetual, and irrevocable license to:
+[d-band](https://dbanddrm.wixsite.com/d-band) grants the Licensee a worldwide, royalty-free, non-exclusive, perpetual, and irrevocable license to:
 
 - Use, copy, modify, and distribute the `drm-cli` Software, either in binary or source code form.
 - Create derivative works of the `drm-cli` Software.
@@ -31,8 +31,8 @@ Redistribution of the `drm-cli` Software, in either source or binary form, must 
 - The original copyright notice, this license agreement, and the disclaimer of warranties must be included in all copies or substantial portions of the Software.
 - If the `drm-cli` Software is modified, the resulting work must be marked as modified to avoid any confusion with the original Software.
 - If the `drm-cli` Software is modified and redistributed, the modified version must include the following statement:  
-  "This software has been modified by d-band or its contributors."
-- The Licensee must give appropriate credit to d-band, provide a link to the original `drm-cli` Software, and indicate if changes were made.
+  "This software has been modified by [d-band](https://dbanddrm.wixsite.com/d-band) or its contributors."
+- The Licensee must give appropriate credit to [d-band](https://dbanddrm.wixsite.com/d-band), provide a link to the original `drm-cli` Software, and indicate if changes were made.
 
 ## 4. Disclaimer of Warranties
 
@@ -40,11 +40,11 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## 5. Limitation of Liability
 
-To the maximum extent permitted by law, in no event will d-band be liable for any damages arising out of the use or inability to use the `drm-cli` Software, even if d-band has been advised of the possibility of such damages.
+To the maximum extent permitted by law, in no event will [d-band](https://dbanddrm.wixsite.com/d-band) be liable for any damages arising out of the use or inability to use the `drm-cli` Software, even if [d-band](https://dbanddrm.wixsite.com/d-band) has been advised of the possibility of such damages.
 
 ## 6. Termination
 
-This license is effective until terminated. The Licensee's rights under this license will terminate automatically without notice from d-band if the Licensee fails to comply with any term of this Agreement. Upon termination, the Licensee must destroy all copies of the `drm-cli` Software.
+This license is effective until terminated. The Licensee's rights under this license will terminate automatically without notice from [d-band](https://dbanddrm.wixsite.com/d-band) if the Licensee fails to comply with any term of this Agreement. Upon termination, the Licensee must destroy all copies of the `drm-cli` Software.
 
 ## 7. Governing Law
 
@@ -57,7 +57,7 @@ This Agreement constitutes the entire agreement between the parties with respect
 ---
 
 **Licensor:**  
-d-band
+[d-band](https://dbanddrm.wixsite.com/d-band)
 
 **Date:**  
 September 1, 2024
