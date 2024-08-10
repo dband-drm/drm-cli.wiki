@@ -39,15 +39,15 @@ python3 ./drm_crypto.py -help
 This flag is one of the two optional operations of the `drm_crypto`.\
 It means we want to encrypt a clear text using the `drm-cli` current encryption key.
 
-Common use case:\
-We want to change the connection string to a target, while the `drm-cli` is encrypted.\
+Common use case:
+- [x] We want to change the connection string to a target, while the `drm-cli` is encrypted.\
 This way, we can encrypt a clear texted connection string & overwrite the existing in the `drm-cli` manually.
 
 * **Change encryption key** (--c, --changepassword)\
 This flag is one of the two optional operations of the `drm_crypto`.\
 It means we want to change the installed `drm-cli` encryption key.
 
-Common use cases:\
+Common use cases:
 - [x] We want to change the `drm-cli` encryption key.
 - [x] We want to encrypt the not encrypted `drm-cli`.
 - [x] We want to decrypt an encrypted `drm-cli`.
