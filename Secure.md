@@ -43,10 +43,15 @@ Common use case:\
 We want to change the connection string to a target, while the `drm-cli` is encrypted.\
 This way, we can encrypt a clear texted connection string & overwrite the existing in the `drm-cli` manually.
 
-
 * **Change encryption key** (--c, --changepassword)\
-This flag is one of the two optional operations of the `drm_crypto`.
+This flag is one of the two optional operations of the `drm_crypto`.\
 It means we want to change the installed `drm-cli` encryption key.
+
+Common use cases:\
+- [x] We want to change the `drm-cli` encryption key.
+- [x] We want to encrypt the not encrypted `drm-cli`.
+- [x] We want to decrypt an encrypted `drm-cli`.
+
 
 * **Text** (--t, -text)\
 This parameter is used only when flag `Encrypt` is is turned on.
