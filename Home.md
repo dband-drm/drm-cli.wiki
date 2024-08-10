@@ -4,7 +4,7 @@ This [Data Release Manager repository](https://github.com/dband-drm/drm-cli/) wa
 The [repository](https://github.com/dband-drm/drm-cli/) allows you to manage and control your data releases that are held and managed on a variety of source controls.\
 The repository is a python project & supports a variety of operation systems (e.g. Windows. Linux, etc.)
 
-This drm-cli is an open source and freeware. Do make sure you see [licensing policy](#license).\
+This `drm-cli` is an open source and freeware. Do make sure you see [licensing policy](#license).\
 Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick project start.
 
 ## Contents
@@ -16,13 +16,13 @@ Use the [README](https://github.com/dband-drm/drm-cli/readme) file for a quick p
 - [Videos](#videos)
 
 ## What is drm-cli
-The drm-cli is a Data Release Management system that seamlessly integrates with your current version control systems.\
+The `drm-cli` is a Data Release Management system that seamlessly integrates with your current version control systems.\
 This means you won't need to purchase any additional licenses beyond those you already have.
 
 Each version control system typically includes basic tools for specific tasks, such as managing data releases (e.g., schema changes and data updates to your data storage systems).\
 However, these tools are often limited, offering only fundamental operations like releasing data from a source to a specific target.
 
-The drm-cli provides sophisticated management abilities that allow you to extend those basic operations.\
+The `drm-cli` provides sophisticated management abilities that allow you to extend those basic operations.\
 For instance:
 - [x] Releases history save.
 - [x] Detailed release flow status.
@@ -50,10 +50,10 @@ Use this quick start guide to master your skills in drm-cli.
 - [Tracing drm-cli](https://github.com/dband-drm/drm-cli/wiki/trace)
 
 ## Support
-Help us improve the drm-cli :)\
+Help us improve the `drm-cli` :)\
 Use the [Issues](https://github.com/dband-drm/drm-cli/issues) tab to open new issues/suggestions or keep tracking active issues progress.\
-Any suggestion will be investigated & considered by d-band.\
-In some cases the support team will request dipper technical information about your issue using the drm-cli [tracing](https://github.com/dband-drm/drm-cli/wiki/trace).
+Any suggestion will be investigated & considered by `d-band`.\
+In some cases the support team will request dipper technical information about your issue using the `drm-cli` [tracing](https://github.com/dband-drm/drm-cli/wiki/trace).
 
 ## Videos
 - [d-band introduction](https://youtu.be/D8rE5XIIblw)
