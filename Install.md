@@ -2,7 +2,7 @@
 
 # Install drm-cli
 
-The drm-cli is very simple to install by cloning it and run.\
+The `drm-cli` is very simple to install by cloning it and run.\
 No compilation is required.
 
 ## Content
@@ -11,8 +11,8 @@ No compilation is required.
 - [install](#install)
 
 ## Prerequisites
-The drm-cli installer is a python script project.\
-Hence, [python](https://www.python.org/) must be installed in advanced on the drm-cli installer host.
+The `drm-cli` installer is a python script project.\
+Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
 
 ## Download
 To download, clone this [drm-cli repository](https://github.com/dband-drm/drm-cli/)
@@ -33,7 +33,7 @@ To see all options, use the _**-help**_ options\
 $ python3 ./install.py -help
 ```
 * **Installation type** (-d, -install_type)\
-The drm-cli supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
+The `drm-cli` supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
 In interactive mode, a request message is prompted:
 > Enter DRM installation type([JSON]/SQLite):
 
@@ -55,7 +55,7 @@ _Encryption policy:_
 - [x] At least 1 special character such as !@#...
 
 * **Installation path** (-f, -install_path)\
-The directory, where the drm-cli is going to be installed in.\
+The directory, where the `drm-cli` is going to be installed in.\
 Left empty in interactive mode will implicitly select the user default home directory.
 In interactive mode, a request message is prompted:
 > Enter path to install the DRM on:
