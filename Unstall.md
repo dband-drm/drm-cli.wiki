@@ -8,84 +8,58 @@ As the `drm-cli` installing, uninstall is very simple to run.\
 - [Uninstall](#install)
 
 ## Uninstall
-To run the installer, run script `install.py`
+To run the uninstall, run script `uninstall.py`.
 ```bash
-python3 ./install.py
+python3 ./uninstall.py
 ```
-The installer supports a full interactive mode, guiding you step by step how & where to install it.\
-Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
-This provides you the ability to automate the installation, if it's desired.\
+Unlike the installer, the uninstall does not support an interactive mode.\
+To uninstall, you must run using inline parameters option. This allows you also the ability to automate the uninstall, if it's desired.\
 For instance, inline options are used in pipeline executions.
 
-### install parameters options
+### uninstall parameters options
 To see all optional parameters, use the `-help` option.
 ```bash
-python3 ./install.py -help
+python3 ./uninstall.py -help
 ```
-* **Installation type** (-d, -install_type)\
-The `drm-cli` supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
-In interactive mode, a request message is prompted:
-> Enter DRM installation type([JSON]/SQLite):
+* **Path** (-f, -path)\
+The directory where the `drm-cli` is installed.
 
 * **Encryption key** (-p, -encryption_key)\
-Sensitive data, such as connection strings can be securely encrypted.\
-Left empty in interactive mode or `none` in parameter option means not encrypted.\
-In interactive mode, a request message is prompted:
-> Enter encryption key (Default, empty is not encrypted):
+In case the `drm-cli` is encrypted, an encryption key must be provided on uninstall.\
+If the  `drm-cli` is not encrypted, use `none` in the encryption parameter option or do not specify it at all.
 
-**Note!!!** Not encrypted installation will require verification as it exposes security risks of sensitive data.\
-In interactive mode, a request message is prompted:
-> Are you sure you want to keep sensitive Data as clear text? Enter [Y]/N to keep unsecured Data:
+* **Force** (-F, --Force)\
+This flag prevent confirmation verification from the user before actual uninstall is executed.
 
-_Encryption policy:_
-- [x] Minimum 8 characters.
-- [x] The alphabet must be between [a-z].
-- [x] At least one alphabet should be of Upper Case [A-Z].
-- [x] At least 1 number or digit between [0-9].
-- [x] At least 1 special character such as !@#...
-
-* **Installation path** (-f, -install_path)\
-The directory, where the `drm-cli` is going to be installed in.\
-Left empty in interactive mode will implicitly select the user default home directory.
-In interactive mode, a request message is prompted:
-> Enter path to install the DRM on:
+**Note!!!** If this flag is not explicitly used, a confirmation verification message will be prompted.\
+> Are you sure you want to uninstall DRM? Enter [Y]/N :
+This is the only interactive action.
 
 <br/><br/>
-**Installation verification**
-> INFO - ==================================\
-> INFO - Installing DRM...\
-> INFO - Copying DRM content...\
-> INFO - Content copied successfully!!!\
-> INFO - Creating DRM database...\
-> INFO - DRM database created successfully!!!\
-> INFO - Creating drm.config...\
-> INFO - drm.config created successfully!!!\
-> INFO - DRM installation finished successfully!!!\
-> INFO - ==================================
+**Uninstall verification**
+> INFO - EXECUTION: Uninstall
+> INFO - install dir: C:\temp\drm
+> INFO - Successfully uninstalled the application from C:\temp\drm
 
 That's it! it's simple as that :)
 
 
 ## Examples
-### Full interactive mode installation
+### Uninstall not encrypted `drm-cli` which will prompt confirmation verification message.
 ```bash
-python3 ./install.py
+python3 ./uninstall.py -f "C:\Temp\drm"
 ```
-In the following example, no optional parameter option is provided.
+In the following example, the encryption key option is not use (implicitly handled as not encrypted).
 
-### Inline JSON installation type, not secured, installed in the user default home directory
+### Full inline uninstall encrypted `drm-cli`.
 ```bash
-python3 ./install.py -d json -p none
+python3 ./uninstall.py -f "C:\Temp\drm" -p "my-secret" --Force
 ```
-In the following example, a JSON installation type is selected, while "none" encryption key represents not encrypted.\
-Since installation directory (-f) is not provided, implicitly the user default home directory is selected.
+In the following example, we explicitly use the encryption key `my-secret`, preventing verification message from being prompted, using the `--Force` flag.
 
 
 ## Next steps
-- [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
-- [Configure release](https://github.com/dband-drm/drm-cli/wiki/configure)
-- [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
-- [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/unstall)
+- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
 
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
