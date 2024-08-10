@@ -21,7 +21,10 @@ git clone https://github.com/dband-drm/drm-cli.git
 ```
 
 ## Install
-To run the installer, run script _**install.py**_\
+To run the installer, run script `install.py`\
+```bash
+$ python3 ./install.py
+```
 The installer supports a full interactive mode, guiding you step by step how & where to install it.\
 Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
 This provides you the ability to automate the installation, if it's desired.\
