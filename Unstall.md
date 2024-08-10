@@ -6,6 +6,8 @@ As the `drm-cli` installing, uninstall is very simple to run.\
 
 ## Content
 - [Uninstall](#install)
+- [Examples](#examples)
+- [Next steps](#next-steps)
 
 ## Uninstall
 To run the uninstall, run script `uninstall.py`.
