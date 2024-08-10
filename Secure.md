@@ -52,24 +52,17 @@ Common use cases:
 - [x] We want to encrypt the not encrypted `drm-cli`.
 - [x] We want to decrypt an encrypted `drm-cli`.
 
-
 * **Text** (--t, -text)\
 This parameter is used only when flag `Encrypt` is is turned on.
 It will contain the clear text we want to encrypt using the `drm-cli` current encryption key.
 
-The `drm-cli` supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
-In interactive mode, a request message is prompted:
-> Enter DRM installation type([JSON]/SQLite):
-
 * **Encryption key** (-p, -encryption_key)\
-Sensitive data, such as connection strings can be securely encrypted.\
-Left empty in interactive mode or `none` in parameter option means not encrypted.\
-In interactive mode, a request message is prompted:
-> Enter encryption key (Default, empty is not encrypted):
+This parameter represents the current `drm-cli` encryption key.
 
-**Note!!!** Not encrypted installation will require verification as it exposes security risks of sensitive data.\
-In interactive mode, a request message is prompted:
-> Are you sure you want to keep sensitive Data as clear text? Enter [Y]/N to keep unsecured Data:
+* **New encryption key** (-n, -new_encryption_key)\
+This parameter is used only if flag `changepassword` is used and represents the new `drm-cli` encryption key.
+
+**Note!!!** The new encryption key must meet with the encryption key policy.
 
 _Encryption policy:_
 - [x] Minimum 8 characters.
