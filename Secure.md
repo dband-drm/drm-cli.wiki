@@ -71,24 +71,9 @@ _Encryption policy:_
 - [x] At least 1 number or digit between [0-9].
 - [x] At least 1 special character such as !@#...
 
-* **Installation path** (-f, -install_path)\
-The directory, where the `drm-cli` is going to be installed in.\
-Left empty in interactive mode will implicitly select the user default home directory.
-In interactive mode, a request message is prompted:
-> Enter path to install the DRM on:
-
 <br/><br/>
-**Installation verification**
-> INFO - ==================================\
-> INFO - Installing DRM...\
-> INFO - Copying DRM content...\
-> INFO - Content copied successfully!!!\
-> INFO - Creating DRM database...\
-> INFO - DRM database created successfully!!!\
-> INFO - Creating drm.config...\
-> INFO - drm.config created successfully!!!\
-> INFO - DRM installation finished successfully!!!\
-> INFO - ==================================
+**drm_crypto verification**
+NEED TO ADD!!!
 
 That's it! it's simple as that :)
 
