@@ -21,7 +21,7 @@ git clone https://github.com/dband-drm/drm-cli.git
 ```
 
 ## Install
-To run the installer, run script `install.py`\
+To run the installer, run script `install.py`
 ```bash
 $ python3 ./install.py
 ```
