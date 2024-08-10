@@ -12,17 +12,23 @@ We are excited to announce the first official release of `drm-cli`, a powerful D
 
 `drm-cli` version features list compare can be found [here](https://github.com/dband-drm/drm-cli/wiki/Features-list)
 
-### 1. Seamless Integration
-- Integrates with existing version control systems.
-- No additional licensing required beyond your current version control licenses.
+### 1. Version controls supported
+- Visual Studio (Microsoft SQL Server project).
 
-### 2. Data Release Management
-- Manage and automate data releases, including schema changes and data updates.
-- Supports releases from source environments to specified targets.
+### 2. Data storage platforms supported
+- Microsoft SQL Server.
 
-### 3. Basic Operation Tools
-- Includes fundamental tools for data management tasks.
-- Handles basic operations such as deploying data changes to target environments.
+### 3. (Authentication & Security) Sensitive data encryption
+- Sensitive Data, such as connection strings can be encrypted.
+
+### 4. (Authentication & Security) Secured deployment
+- Encryption the `drm-cli` secures the `drm-deploy` and can only triggered when given the encryption key.
+
+### 5. (Performance) Multi-Threading parallelism
+- Parallel execution is done using multi-threading instead of multi-processing.
+
+### 6. (Deployment) Multiple solutions in a single release
+- Multiple MSSQL solution can ve 
 
 ## Getting Started
 To get started with `drm-cli`, follow instructions in [Install](https://github.com/dband-drm/drm-cli/wiki/Install) or read the instructions provided in the `README.md`.
