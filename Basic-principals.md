@@ -37,7 +37,10 @@ The `drm-cli` has several dictionary entities that the user can use & configure 
 
 `Target types` represent types of how to extract the list of the `Target` databases (e.g. by list or by a SQL query).
 
-`Deployment types` represent types of deployments (e.g. Dryrun or Publish).
+`Deployment types` represent types of deployments (e.g. Dryrun or Publish).\
+**Note!!!** Dryrun generates upgrade scripts but does not run them against any `Target` database.\
+Unlike Publish, which also runs the generated upgrade scripts.
+
 
 ## Deployment entity
 `Deployment` is a `Release` execution.\
