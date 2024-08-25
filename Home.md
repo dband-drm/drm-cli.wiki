@@ -11,7 +11,7 @@ Use the [README.md](https://github.com/dband-drm/drm-cli/readme.md) file for a q
 - [Whats is drm-cli](#what-is-drm-cli)
 - [License](#license)
 - [Releases versions](#releases-versions)
-- [Basic principals & terminology](#getting-started)
+- [Basic principals & terminology](#basic-principals--terminology)
 - [Getting started](#getting-started)
 - [Support](#support)
 - [Videos](#videos)
