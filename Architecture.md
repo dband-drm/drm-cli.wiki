@@ -10,7 +10,7 @@ In this page, we'll describe the `drm-cli` database structure & the product's fo
 
 ## drm-cli ERDs
 ### Release ERD
-![drm-cli ERD](https://github.com/dband-drm/drm-cli/blob/main/Images/drm-cli%20db%20ERD.PNG)
+![Release ERD](https://github.com/dband-drm/drm-cli/blob/main/Images/Release%20ERD.PNG)
 
 ### Deployment ERD
 
