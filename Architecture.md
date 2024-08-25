@@ -46,7 +46,7 @@ This folder is created when the drm_deploy.py is executed and contains deploymen
 This folder is created when the drm_deploy.py or drm_crypto.py are executed and contains deployment history files.
 
 ### (Folder) modules
-This folder contains modules used by the drm-cli utilities.
+This folder contains Python modules used by the drm-cli utilities.
 
 ## Next steps
 - [drm-cli tables structure](https://github.com/dband-drm/drm-cli/wiki/tables)
