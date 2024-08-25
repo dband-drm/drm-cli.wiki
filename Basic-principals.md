@@ -27,9 +27,7 @@ Depends on the `Solution` `Source control` platform, the `Target` databases/sche
 
 ## Next steps
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
-- [Configure release](https://github.com/dband-drm/drm-cli/wiki/configure)
-- [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
-- [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/unstall)
+- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
 
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
