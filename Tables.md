@@ -282,7 +282,23 @@ This page, describes the drm-cli tables structure
       <td></td>
       <td>✅</td>
       <td></td>
-      <td>Release id</td>
+      <td>Ordinal</td>
+    </tr>
+    <tr>
+      <td>solution_type_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Solution type id</td>
+    </tr>
+    <tr>
+      <td>path</td>
+      <td>string</td>
+      <td>500</td>
+      <td></td>
+      <td></td>
+      <td>Solution path</td>
     </tr>
     <tr>
       <td>is_active</td>
