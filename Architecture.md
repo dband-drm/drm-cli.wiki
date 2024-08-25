@@ -6,7 +6,7 @@ In this page, we'll describe the `drm-cli` database structure & the product's fo
 
 ## Content
 - [drm-cli ERD](#drm-cli-erd)
-- [drm-cli folder architecture](#dictionary-entities)
+- [drm-cli folder architecture](#drm-cli-folder-architecture)
 
 ## drm-cli ERD
 `Release` is the basic container that defines how & where it is going to be deployed.
