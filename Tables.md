@@ -366,22 +366,6 @@ This page, describes the drm-cli tables structure
       <td>Connection type id</td>
     </tr>
     <tr>
-      <td>connection_type_id</td>
-      <td>integer</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Connection type id</td>
-    </tr>
-    <tr>
-      <td>solution_type_id</td>
-      <td>integer</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Solution type id</td>
-    </tr>
-    <tr>
       <td>connection_string</td>
       <td>string</td>
       <td>500</td>
