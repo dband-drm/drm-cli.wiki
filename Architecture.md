@@ -19,9 +19,7 @@ To get more details on drm-cli tables structure, see [drm-cli tables structure](
 ![Deployment ERD](https://github.com/dband-drm/drm-cli/blob/main/Images/Deployment%20ERD.PNG)
 
 ## drm-cli folder architecture
-![Folder architecture](https://github.com/dband-drm/drm-cli/blob/main/Images/drm-cli%20folder%20architecture.png)
-
-<img src="https://github.com/dband-drm/drm-cli/blob/main/Images/drm-cli%20folder%20architecture.png" width="300" height="992" />
+<img src="https://github.com/dband-drm/drm-cli/blob/main/Images/drm-cli%20folder%20architecture.png" width="200" height="662" />
 
 ## Next steps
 - [drm-cli tables structure](https://github.com/dband-drm/drm-cli/wiki/tables)
