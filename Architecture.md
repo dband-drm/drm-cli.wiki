@@ -5,12 +5,14 @@
 In this page, we'll describe the `drm-cli` database structure & the product's folder architecture.
 
 ## Content
-- [drm-cli ERD](#drm-cli-erd)
+- [drm-cli ERDs](#drm-cli-erds)
 - [drm-cli folder architecture](#drm-cli-folder-architecture)
 
-## drm-cli ERD
+## drm-cli ERDs
+### Release ERD
 ![drm-cli ERD](https://github.com/dband-drm/drm-cli/blob/main/Images/drm-cli%20db%20ERD.PNG)
 
+### Deployment ERD
 
 ## drm-cli folder architecture
 `Release` is the basic container that defines how & where it is going to be deployed.
