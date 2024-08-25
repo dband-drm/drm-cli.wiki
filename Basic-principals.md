@@ -58,6 +58,9 @@ Unlike Publish, which also runs the generated upgrade scripts.
 Each Deployment represents full flow between the `Release` entities to the `Target` databases.\
 `Retry` can be configured for a `Release` that allows automatic overcome runtime failures.
 
+![Deployment example](https://github.com/dband-drm/drm-cli/blob/main/Images/DeploymentFlow.png)
+
+
 
 ## Security entities
 This feature is not released in this version.\
