@@ -312,8 +312,13 @@ This page, describes the drm-cli tables structure
 </table>
 
 **Indices**
-* pk_releases- Primary Key (id)
-* uq_releases__name - Unique (name)
+* pk_solutions - Primary Key (id)
+* uq_solutions__name- Unique (release_id, name)
+* uq_solutions__ordinal- Unique (release_id, ordinal)
+
+**Constraints**
+* fk_solutions__release_id- Foreign Key (release_id) references releases(id)
+* fk_solutions__solution_type_id- Foreign Key (solution_type_id) references solution_types(id)
 
 ## Next steps
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
