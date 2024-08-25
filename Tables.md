@@ -657,7 +657,7 @@ This page, describes the drm-cli tables structure
   <tbody>
     <tr>
       <td>id</td>
-      <td>integer</td>
+      <td>guid</td>
       <td></td>
       <td></td>
       <td></td>
@@ -715,7 +715,7 @@ This page, describes the drm-cli tables structure
       <td>error_message</td>
       <td>string</td>
       <td>200</td>
-      <td></td>
+      <td>✅</td>
       <td></td>
       <td>Error description</td>
     </tr>
@@ -738,6 +738,252 @@ This page, describes the drm-cli tables structure
 * fk_deployments__deployment_type_id - Foreign Key (deployment_type_id) references deployment_types(id)
 * fk_deployments__deployment_status_id - Foreign Key (deployment_status_id) references deployment_statuses(id)
 
+### deployments_tries
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>guid</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>deployment_id</td>
+      <td>guid</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Deployment id</td>
+    </tr>
+    <tr>
+      <td>try_num</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Try number</td>
+    </tr>
+    <tr>
+      <td>start_time</td>
+      <td>datetime</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Start time</td>
+    </tr>
+    <tr>
+      <td>end_time</td>
+      <td>datetime</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Start time</td>
+    </tr>
+    <tr>
+      <td>error_message</td>
+      <td>string</td>
+      <td>200</td>
+      <td>✅</td>
+      <td></td>
+      <td>Error description</td>
+    </tr>
+    <tr>
+      <td>deployment_status_id</td>
+      <td>integer</td>
+      <td>200</td>
+      <td></td>
+      <td>0</td>
+      <td>Deployment status id</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_deployments_tries - Primary Key (id)
+
+**Constraints**
+* fk_deployments_tries__deployment_id - Foreign Key (deployment_id) references deployments(id)
+* fk_deployments_tries__deployment_status_id - Foreign Key (deployment_status_id) references deployment_statuses(id)
+
+### deployments_solutions
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>guid</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>deployment_try_id</td>
+      <td>guid</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Deployment try id</td>
+    </tr>
+    <tr>
+      <td>solution_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Solution id</td>
+    </tr>
+    <tr>
+      <td>start_time</td>
+      <td>datetime</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Start time</td>
+    </tr>
+    <tr>
+      <td>end_time</td>
+      <td>datetime</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Start time</td>
+    </tr>
+    <tr>
+      <td>error_message</td>
+      <td>string</td>
+      <td>200</td>
+      <td>✅</td>
+      <td></td>
+      <td>Error description</td>
+    </tr>
+    <tr>
+      <td>deployment_status_id</td>
+      <td>integer</td>
+      <td>200</td>
+      <td></td>
+      <td>0</td>
+      <td>Deployment status id</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_deployments_solutions - Primary Key (id)
+
+**Constraints**
+* fk_deployments_solutions__deployment_try_id - Foreign Key (deployment_try_id) references deployments_tries(id)
+* fk_deployments_solutions__solution_id - Foreign Key (solution_id) references solutions(id)
+* fk_deployments_solutions__deployment_status_id - Foreign Key (deployment_status_id) references deployment_statuses(id)
+
+### deployments_projects
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>guid</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>deployment_solution_id</td>
+      <td>guid</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Deployment solution id</td>
+    </tr>
+    <tr>
+      <td>project_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Project id</td>
+    </tr>
+    <tr>
+      <td>target_database_name</td>
+      <td>string</td>
+      <td>255</td>
+      <td></td>
+      <td></td>
+      <td>Target database name</td>
+    </tr>
+    <tr>
+      <td>start_time</td>
+      <td>datetime</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Start time</td>
+    </tr>
+    <tr>
+      <td>end_time</td>
+      <td>datetime</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Start time</td>
+    </tr>
+    <tr>
+      <td>error_message</td>
+      <td>string</td>
+      <td>200</td>
+      <td>✅</td>
+      <td></td>
+      <td>Error description</td>
+    </tr>
+    <tr>
+      <td>deployment_status_id</td>
+      <td>integer</td>
+      <td>200</td>
+      <td></td>
+      <td>0</td>
+      <td>Deployment status id</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_deployments_projects - Primary Key (id)
+
+**Constraints**
+* fk_deployments_projects__deployment_solution_id - Foreign Key (solution_id) references deployment_solutions(id)
+* fk_deployments_projects__project_id - Foreign Key (project_id) references projects(id)
+* fk_deployments_projects__deployment_status_id - Foreign Key (deployment_status_id) references deployment_statuses(id)
 
 
 ## Next steps
