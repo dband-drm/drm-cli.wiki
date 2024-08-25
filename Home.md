@@ -44,7 +44,6 @@ To get full features list, see features list in [releases versions](#releases-ve
 ## Basic principals & architecture
 Learn the basic principals and architecture of the drm-cli. 
 - [Basic principals](https://github.com/dband-drm/drm-cli/wiki/basic-principals)
-- [Dictonaries](https://github.com/dband-drm/drm-cli/wiki/dictionaries)
 - [drm-cli-architecture](https://github.com/dband-drm/drm-cli/wiki/drm-cli-architecture)
 
 ## Getting started
