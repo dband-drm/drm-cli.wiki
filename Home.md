@@ -49,7 +49,7 @@ Learn the basic principals and architecture of the drm-cli.
 ## Getting started
 Use this quick start guide to master your skills in drm-cli. 
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
-- [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/unstall)
+- [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/uninstall)
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
 - [Configure release](https://github.com/dband-drm/drm-cli/wiki/configure)
 - [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
