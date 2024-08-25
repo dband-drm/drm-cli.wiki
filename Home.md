@@ -11,6 +11,7 @@ Use the [README.md](https://github.com/dband-drm/drm-cli/readme.md) file for a q
 - [Whats is drm-cli](#what-is-drm-cli)
 - [License](#license)
 - [Releases versions](#releases-versions)
+- [Basic principals & terminology](#getting-started)
 - [Getting started](#getting-started)
 - [Support](#support)
 - [Videos](#videos)
@@ -39,6 +40,11 @@ To get full features list, see features list in [releases versions](#releases-ve
 [Features list](https://github.com/dband-drm/drm-cli/wiki/features-list)
 - [drm-cli v1.0](https://github.com/dband-drm/drm-cli/wiki/drm-cli-v1.0) (_release date: Sep 2024_)
 - drm-cli v1.1(_release date: N/A_)
+
+## Basic principals & terminology
+Learn the basic principals and terminology of the drm-cli. 
+- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/entities)
+- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/dictionaries)
 
 ## Getting started
 Use this quick start guide to master your skills in drm-cli. 
