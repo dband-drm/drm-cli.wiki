@@ -114,7 +114,7 @@ This page, describes the drm-cli tables structure
 </table>
 
 **Indices**
-* pk_target_types- Primary Key (id)
+* pk_target_types - Primary Key (id)
 
 ### deployment_types
 <table>
@@ -149,7 +149,7 @@ This page, describes the drm-cli tables structure
 </table>
 
 **Indices**
-* pk_deployment_types- Primary Key (id)
+* pk_deployment_types - Primary Key (id)
 
 ### deployment_statuses
 <table>
@@ -184,7 +184,7 @@ This page, describes the drm-cli tables structure
 </table>
 
 **Indices**
-* pk_deployment_statuses- Primary Key (id)
+* pk_deployment_statuses - Primary Key (id)
 
 ## Release tables
 ### releases
@@ -236,7 +236,7 @@ This page, describes the drm-cli tables structure
 </table>
 
 **Indices**
-* pk_releases- Primary Key (id)
+* pk_releases - Primary Key (id)
 * uq_releases__name - Unique (name)
 
 ### solutions
@@ -313,12 +313,12 @@ This page, describes the drm-cli tables structure
 
 **Indices**
 * pk_solutions - Primary Key (id)
-* uq_solutions__name- Unique (release_id, name)
-* uq_solutions__ordinal- Unique (release_id, ordinal)
+* uq_solutions__name - Unique (release_id, name)
+* uq_solutions__ordinal - Unique (release_id, ordinal)
 
 **Constraints**
-* fk_solutions__release_id- Foreign Key (release_id) references releases(id)
-* fk_solutions__solution_type_id- Foreign Key (solution_type_id) references solution_types(id)
+* fk_solutions__release_id - Foreign Key (release_id) references releases(id)
+* fk_solutions__solution_type_id - Foreign Key (solution_type_id) references solution_types(id)
 
 ### connections
 <table>
@@ -350,20 +350,28 @@ This page, describes the drm-cli tables structure
       <td>Name</td>
     </tr>
     <tr>
-      <td>release_id</td>
+      <td>solution_id</td>
       <td>integer</td>
       <td></td>
       <td></td>
       <td></td>
-      <td>Release id</td>
+      <td>Solution id</td>
     </tr>
     <tr>
-      <td>ordinal</td>
+      <td>connection_type_id</td>
       <td>integer</td>
       <td></td>
-      <td>✅</td>
       <td></td>
-      <td>Ordinal</td>
+      <td></td>
+      <td>Connection type id</td>
+    </tr>
+    <tr>
+      <td>connection_type_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Connection type id</td>
     </tr>
     <tr>
       <td>solution_type_id</td>
@@ -374,7 +382,7 @@ This page, describes the drm-cli tables structure
       <td>Solution type id</td>
     </tr>
     <tr>
-      <td>path</td>
+      <td>connection_string</td>
       <td>string</td>
       <td>500</td>
       <td></td>
@@ -393,13 +401,67 @@ This page, describes the drm-cli tables structure
 </table>
 
 **Indices**
-* pk_solutions - Primary Key (id)
-* uq_solutions__name- Unique (release_id, name)
-* uq_solutions__ordinal- Unique (release_id, ordinal)
+* pk_connections - Primary Key (id)
+* uq_connections__name - Unique (solution_id, name)
 
 **Constraints**
-* fk_solutions__release_id- Foreign Key (release_id) references releases(id)
-* fk_solutions__solution_type_id- Foreign Key (solution_type_id) references solution_types(id)
+* fk_connections__solution_id - Foreign Key (solution_id) references solutions(id)
+* fk_connections__connection_type_id - Foreign Key (connection_type_id) references connection_types(id)
+
+### sql_scripts_variables
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>100</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+    <tr>
+      <td>solution_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Solution id</td>
+    </tr>
+    <tr>
+      <td>value</td>
+      <td>string</td>
+      <td>500</td>
+      <td></td>
+      <td></td>
+      <td>Solution path</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_sql_scripts_variables - Primary Key (id)
+* uq_sql_scripts_variables - Unique (solution_id, name)
+
+**Constraints**
+* fk_sql_scripts_variables__solution_id - Foreign Key (solution_id) references solutions(id)
 
 ## Next steps
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
