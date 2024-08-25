@@ -6,6 +6,7 @@ The `drm-cli` is built on a variety of entities types
 
 ## Content
 - [Release entities](#release-entities)
+- [Additional entities](#additional-entities)
 - [Dictionary entities](#dictionary-entities)
 - [Deployment entity](#deployment-entity)
 - [Security entities](#security-entities)
@@ -27,6 +28,14 @@ Depends on the `Solution` `Source control` platform, the `Target` databases can 
 Each `Connection string` redirects to a `Target` instance and can be used by several `Projects`.
 
 ![Basic principals diagram](https://github.com/dband-drm/drm-cli/blob/main/Images/ReleaseEntitiesRelationship.png)
+
+## Additional entities
+The `drm-cli` has also some additional entities, related to the `Release`.
+
+`SQL script variable` represents key value variable which can be used within the `Project` SQL scripts.
+The values are set at runtime.
+
+`SQL scripts` represents SQL script that return a list of `Target` databases to deploy a `Project`.
 
 ## Dictionary entities
 The `drm-cli` has several dictionary entities that the user can use & configure the `Release` with.
