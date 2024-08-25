@@ -640,6 +640,61 @@ This page, describes the drm-cli tables structure
 * fk_projects__targets_type_id - Foreign Key (targets_type_id) references target_types(id)
 * fk_projects__targets_sql_script_id - Foreign Key (targets_sql_script_id) references sql_scripts(id)
 
+
+## Deployment tables
+### deployments
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>release_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Release id</td>
+    </tr>
+    <tr>
+      <td>max_retries</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td>0</td>
+      <td>Max number of retries</td>
+    </tr>
+    <tr>
+      <td>is_active</td>
+      <td>boolean</td>
+      <td></td>
+      <td></td>
+      <td>true</td>
+      <td>Is active?</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_releases - Primary Key (id)
+* uq_releases__name - Unique (name)
+
+
 ## Next steps
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
 
