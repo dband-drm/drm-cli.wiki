@@ -672,27 +672,72 @@ This page, describes the drm-cli tables structure
       <td>Release id</td>
     </tr>
     <tr>
-      <td>max_retries</td>
+      <td>connection_id</td>
       <td>integer</td>
       <td></td>
       <td></td>
-      <td>0</td>
-      <td>Max number of retries</td>
+      <td></td>
+      <td>Connection id</td>
     </tr>
     <tr>
-      <td>is_active</td>
-      <td>boolean</td>
+      <td>user_id</td>
+      <td>integer</td>
       <td></td>
       <td></td>
-      <td>true</td>
-      <td>Is active?</td>
+      <td>1</td>
+      <td>User id</td>
+    </tr>
+    <tr>
+      <td>deployment_type_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Deployment type id</td>
+    </tr>
+    <tr>
+      <td>start_time</td>
+      <td>datetime</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Start time</td>
+    </tr>
+    <tr>
+      <td>end_time</td>
+      <td>datetime</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Start time</td>
+    </tr>
+    <tr>
+      <td>error_message</td>
+      <td>string</td>
+      <td>200</td>
+      <td></td>
+      <td></td>
+      <td>Error description</td>
+    </tr>
+    <tr>
+      <td>deployment_status_id</td>
+      <td>integer</td>
+      <td>200</td>
+      <td></td>
+      <td>0</td>
+      <td>Deployment status id</td>
     </tr>
   </tbody>
 </table>
 
 **Indices**
-* pk_releases - Primary Key (id)
-* uq_releases__name - Unique (name)
+* pk_deployments - Primary Key (id)
+
+**Constraints**
+* fk_deployments__release_id - Foreign Key (release_id) references releases(id)
+* fk_deployments__deployment_type_id - Foreign Key (deployment_type_id) references deployment_types(id)
+* fk_deployments__deployment_status_id - Foreign Key (deployment_status_id) references deployment_statuses(id)
+
 
 
 ## Next steps
