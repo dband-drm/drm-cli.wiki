@@ -55,7 +55,7 @@ Unlike Publish, which also runs the generated upgrade scripts.
 
 ## Deployment entity
 `Deployment` is a `Release` execution.\
-Each Deployment represents full flow between the `Release` entities to the `Target` databases.
+Each Deployment represents full flow between the `Release` entities to the `Target` databases.\
 `Retry` can be configured for a `Release` that allows automatic overcome runtime failures.
 
 
