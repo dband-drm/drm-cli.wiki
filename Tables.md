@@ -447,6 +447,62 @@ This page, describes the drm-cli tables structure
 **Constraints**
 * fk_sql_scripts_variables__solution_id - Foreign Key (solution_id) references solutions(id)
 
+
+### sql_scripts
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>100</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+    <tr>
+      <td>solution_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Solution id</td>
+    </tr>
+    <tr>
+      <td>sql_text</td>
+      <td>string</td>
+      <td>2000</td>
+      <td></td>
+      <td></td>
+      <td>Variable value</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_sql_scripts - Primary Key (id)
+* uq_sql_scripts__name - Unique (solution_id, name)
+
+**Constraints**
+* fk_sql_scripts__solution_id - Foreign Key (solution_id) references solutions(id)
+
 ### projects
 <table>
   <thead>
@@ -576,11 +632,13 @@ This page, describes the drm-cli tables structure
 </table>
 
 **Indices**
-* pk_sql_scripts_variables - Primary Key (id)
-* uq_sql_scripts_variables - Unique (solution_id, name)
+* pk_projects - Primary Key (id)
+* uq_projects__ordinal - Unique (solution_id, ordinal)
 
 **Constraints**
-* fk_sql_scripts_variables__solution_id - Foreign Key (solution_id) references solutions(id)
+* fk_projects__solution_id - Foreign Key (solution_id) references solutions(id)
+* fk_projects__targets_type_id - Foreign Key (targets_type_id) references target_types(id)
+* fk_projects__targets_sql_script_id - Foreign Key (targets_sql_script_id) references sql_scripts(id)
 
 ## Next steps
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
