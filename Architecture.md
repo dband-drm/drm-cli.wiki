@@ -5,11 +5,9 @@
 In this page, we'll describe the `drm-cli` database structure & the product's folder architecture.
 
 ## Content
-- [drm-cli tables structure](#drm-cli-tables-structure)
 - [drm-cli ERDs](#drm-cli-erds)
 - [drm-cli folder architecture](#drm-cli-folder-architecture)
 
-## drm-cli-tables-structure
 ### connection_types
 <table>
   <thead>
@@ -298,6 +296,8 @@ In this page, we'll describe the `drm-cli` database structure & the product's fo
 * uq_releases__name - Unique (name)
 
 ## drm-cli ERDs
+To get more details on drm-cli tables structure, see [drm-cli tables structure](https://github.com/dband-drm/drm-cli/wiki/tables)
+
 ### Release ERD
 ![Release ERD](https://github.com/dband-drm/drm-cli/blob/main/Images/Release%20ERD.PNG)
 
