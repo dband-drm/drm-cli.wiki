@@ -278,7 +278,7 @@ In this page, we'll describe the `drm-cli` database structure & the product's fo
       <td>ordinal</td>
       <td>integer</td>
       <td></td>
-      <td></td>
+      <td>✅</td>
       <td></td>
       <td>Release id</td>
     </tr>
