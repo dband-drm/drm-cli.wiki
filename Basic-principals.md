@@ -47,6 +47,10 @@ Unlike Publish, which also runs the generated upgrade scripts.
 Each Deployment represents full flow between the `Release` entities to the `Target` databases.
 
 
+## Security entities
+This feature is not released in this version.\
+In this version, all is executed, hard coded, by the superuser.
+
 ## Next steps
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
