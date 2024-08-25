@@ -23,6 +23,9 @@ The `Project` usually contains database level objects (e.g. Tables, Functions, S
 Single `Project` can be mapped to one or more `Target` database/s or schema/s.\
 Depends on the `Solution` `Source control` platform, the `Target` databases/schemas can differ from the other solutions `Targets`.
 
+`Deployment` is a `Release` execution.\
+Each Deployment represents full flow between the `Release` entities to the `Target` databases/schemas.
+
 ![Basic principals diagram](https://github.com/dband-drm/drm-cli/blob/main/Images/ReleaseEntitiesRelationship.png)
 
 ## Next steps
