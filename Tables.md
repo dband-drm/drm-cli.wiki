@@ -371,7 +371,7 @@ This page, describes the drm-cli tables structure
       <td>500</td>
       <td></td>
       <td></td>
-      <td>Solution path</td>
+      <td>Connection string</td>
     </tr>
     <tr>
       <td>is_active</td>
@@ -435,7 +435,142 @@ This page, describes the drm-cli tables structure
       <td>500</td>
       <td></td>
       <td></td>
-      <td>Solution path</td>
+      <td>Variable value</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_sql_scripts_variables - Primary Key (id)
+* uq_sql_scripts_variables - Unique (solution_id, name)
+
+**Constraints**
+* fk_sql_scripts_variables__solution_id - Foreign Key (solution_id) references solutions(id)
+
+### projects
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>100</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+    <tr>
+      <td>solution_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Solution id</td>
+    </tr>
+    <tr>
+      <td>ordinal</td>
+      <td>integer</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Ordinal</td>
+    </tr>
+    <tr>
+      <td>targets_compare_db</td>
+      <td>string</td>
+      <td>255</td>
+      <td></td>
+      <td></td>
+      <td>Name of target database to compare the project with</td>
+    </tr>
+    <tr>
+      <td>targets_type_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Targets type ID</td>
+    </tr>
+    <tr>
+      <td>targets_list</td>
+      <td>string</td>
+      <td>2000</td>
+      <td>✅</td>
+      <td></td>
+      <td>JSON array, contains list of target databases</td>
+    </tr>
+    <tr>
+      <td>targets_sql_script_id</td>
+      <td>ineteger</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Targets SQL script is</td>
+    </tr>
+    <tr>
+      <td>max_degree_in_parallel</td>
+      <td>ineteger</td>
+      <td></td>
+      <td></td>
+      <td>1</td>
+      <td>Max degree of target databases deployments in parallel</td>
+    </tr>
+    <tr>
+      <td>timeout_in_min</td>
+      <td>ineteger</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Maximum time in minutes to wait for all target database to finish deployment</td>
+    </tr>
+    <tr>
+      <td>sleep_time_in_sec</td>
+      <td>ineteger</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Sleep time in second between deployment check status</td>
+    </tr>
+    <tr>
+      <td>deployment_properties</td>
+      <td>text</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Deployment properties</td>
+    </tr>
+    <tr>
+      <td>fail_on_error</td>
+      <td>boolean</td>
+      <td></td>
+      <td></td>
+      <td>true</td>
+      <td>Fail on error?</td>
+    </tr>
+    <tr>
+      <td>is_active</td>
+      <td>boolean</td>
+      <td></td>
+      <td></td>
+      <td>true</td>
+      <td>Is active?</td>
     </tr>
   </tbody>
 </table>
