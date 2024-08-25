@@ -1,6 +1,6 @@
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
 
-# Basic principals
+# drm-cli architecture
 
 The `drm-cli` is built on a variety of entities types 
 
