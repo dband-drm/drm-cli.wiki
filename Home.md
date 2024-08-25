@@ -1,4 +1,4 @@
-# drm-cli [![d-band](https://awesome.re/badge.svg)](https://dbanddrm.wixsite.com/d-band)
+# drm-cli [![d-band](https://github.com/dband-drm/drm-cli/blob/main/Images/dband_logo.jpg)](https://dbanddrm.wixsite.com/d-band)
 
 This [Data Release Manager repository](https://github.com/dband-drm/drm-cli/) was developed by [d-band](https://dbanddrm.wixsite.com/d-band).\
 The [repository](https://github.com/dband-drm/drm-cli/) allows you to manage and control your data releases that are held and managed on a variety of source controls.\
