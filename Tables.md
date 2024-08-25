@@ -1,0 +1,306 @@
+[Home](https://github.com/dband-drm/drm-cli/wiki/home)
+
+# drm-cli tables structure
+
+This page, describes the drm-cli tables structure
+
+## Content
+- [Dictionary tables](#dictinary-tables)
+- [Release tables](#release-tables)
+- [Deployment tables](#deployment-tables)
+- [Next steps](#next-steps)
+
+## Dictionary tables
+### connection_types
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>50</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_connection_types - Primary Key (id)
+
+### solution_types
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>50</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_solution_types - Primary Key (id)
+
+### target_types
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>50</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_target_types- Primary Key (id)
+
+### deployment_types
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>50</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_deployment_types- Primary Key (id)
+
+### deployment_statuses
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>50</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_deployment_statuses- Primary Key (id)
+
+## Release tables
+### releases
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>50</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+    <tr>
+      <td>max_retries</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td>0</td>
+      <td>Max number of retries</td>
+    </tr>
+    <tr>
+      <td>is_active</td>
+      <td>boolean</td>
+      <td></td>
+      <td></td>
+      <td>true</td>
+      <td>Is active?</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_releases- Primary Key (id)
+* uq_releases__name - Unique (name)
+
+### solutions
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>50</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+    <tr>
+      <td>release_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Release id</td>
+    </tr>
+    <tr>
+      <td>ordinal</td>
+      <td>integer</td>
+      <td></td>
+      <td>✅</td>
+      <td></td>
+      <td>Release id</td>
+    </tr>
+    <tr>
+      <td>is_active</td>
+      <td>boolean</td>
+      <td></td>
+      <td></td>
+      <td>true</td>
+      <td>Is active?</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_releases- Primary Key (id)
+* uq_releases__name - Unique (name)
+
+## Next steps
+- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
+
+
+[Home](https://github.com/dband-drm/drm-cli/wiki/home)
