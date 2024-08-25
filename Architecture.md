@@ -21,7 +21,7 @@ To get more details on drm-cli tables structure, see [drm-cli tables structure](
 ## drm-cli folder architecture
 ![Folder architecture](https://github.com/dband-drm/drm-cli/blob/main/Images/drm-cli%20folder%20architecture.png)
 
-<img src="[drawing.jpg](https://github.com/dband-drm/drm-cli/blob/main/Images/drm-cli%20folder%20architecture.png)" alt="drawing" width="200"/>
+<img src="[drawing.jpg](https://github.com/dband-drm/drm-cli/blob/main/Images/drm-cli%20folder%20architecture.png)" alt="drawing" width="400"/>
 
 
 ## Next steps
