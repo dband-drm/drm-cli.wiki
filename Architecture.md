@@ -5,7 +5,7 @@
 In this page, we'll describe the `drm-cli` database structure & the product's folder architecture.
 
 ## Content
-- [drm-cli ERD](#release-entities)
+- [drm-cli ERD](#drm-cli-erd)
 - [drm-cli folder architecture](#dictionary-entities)
 
 ## drm-cli ERD
