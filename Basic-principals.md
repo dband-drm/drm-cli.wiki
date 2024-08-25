@@ -55,8 +55,13 @@ Unlike Publish, which also runs the generated upgrade scripts.
 
 ## Deployment entity
 `Deployment` is a `Release` execution.\
-Each Deployment represents full flow between the `Release` entities to the `Target` databases.\
-`Retry` can be configured for a `Release` that allows automatic overcome runtime failures.
+Each Deployment represents full flow between the `Release` entities to the `Target` databases.
+
+`Deployment try` can be configured for a `Release` that allows automatic overcome runtime failures.
+
+`Deployment solution` represents an execution of a 'Solution` in a `Release`.
+
+`Deployment project` represents an execution of a 'Project` in a `Solution`.
 
 ![Deployment example](https://github.com/dband-drm/drm-cli/blob/main/Images/DeploymentFlow.png)
 
