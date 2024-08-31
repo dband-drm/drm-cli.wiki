@@ -115,12 +115,11 @@ VALUES (100, 'My new solution', 10, 1, 1, '/mssql/my-solution');
 </details>
 
 ## Add a connection string to the solution
-**Note!!!** If the drm-cli is encrypted, the connection string you add must be encrypted using the encryption key.\
-See example [Encrypt not encrypted drm-cli](https://github.com/dband-drm/drm-cli/wiki/secure#encrypt-clear-text-connection-string) in [Securing sensitive data](https://github.com/dband-drm/drm-cli/wiki/secure).
-
 See fields properties in of table `connections` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).\
 **Note!!!** `solution` supports multiple `connections`.
 
+**Note!!!** If the drm-cli is encrypted, the connection string you add must be encrypted using the encryption key.\
+See example [Encrypt not encrypted drm-cli](https://github.com/dband-drm/drm-cli/wiki/secure#encrypt-clear-text-connection-string) in [Securing sensitive data](https://github.com/dband-drm/drm-cli/wiki/secure).
 
 <details>
 <summary>JSON style</summary>
