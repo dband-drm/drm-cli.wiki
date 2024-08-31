@@ -64,6 +64,29 @@
   </tbody>
 </table>
 
+## Logs & tracing
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>drm-cli v1.0</th>
+      <th>drm-cli v1.1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Basic tracing</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>Enable specific trace flags</td>
+      <td>❌</td>
+      <td>N/A</td>
+    </tr>
+  </tbody>
+</table>
+
 ## drm-cli features list
 <table>
   <thead>
