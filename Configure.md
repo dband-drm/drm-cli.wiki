@@ -10,15 +10,18 @@ The `drm-cli` has two types of databases styles, decided when running the `insta
 Both do not require any installation of any 3rd' party software.
 **Note!!!** for SQLite UI experience, you can install & use any client you whish.
 
+To see full configuration fields properties, see [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).
+
 ## Content
-- [Connecting to the `drm-cli` database](#connecting-to-the-drm-cli-database)
+- [Connecting to the drm-cli database](#connecting-to-the-drm-cli-database)
+- [Create a release](#create-a-release)
 - [Next steps](#next-steps)
 
-## Connecting to the `drm-cli` database
+## Connecting to the drm-cli database
 <details>
 <summary>JSON style</summary>
 
-* Browse to the drm-cli installed folder.
+* Browse to the `drm-cli` installed folder.
 * Browse into `db` folder.
 * Using any editor you wish, open file `drm_db.json`.
 
@@ -26,8 +29,40 @@ Both do not require any installation of any 3rd' party software.
 
 <details>
 <summary>SQLite style</summary>
-## Tab 1
-Content for Tab 1 goes here.
+
+* Browse to the `drm-cli` installed folder.
+* Browse into `db` folder.
+* Using any SQLite client, open file `drm_db.db`.
+
+</details>
+
+## Create a release
+<details>
+<summary>JSON style</summary>
+
+* Seek for `releases` object within the JSON file.
+* Add new object to the `releases` array.
+
+Example:
+> {}
+* Add release fields & values.
+
+Example:
+> {\
+>    "id": 10,\
+>    "name": "My new release",\
+> }
+
+
+</details>
+
+<details>
+<summary>SQLite style</summary>
+
+* Browse to the `drm-cli` installed folder.
+* Browse into `db` folder.
+* Using any SQLite client, open file `drm_db.db`.
+
 </details>
 
 ## Next steps
