@@ -35,26 +35,22 @@ Each utility's trace flags are configured within its configuration file.
 Such as `install.py` & `uninstall.py`, which share `install.config`.\
 Also, `drm_deploy.py` & `drm_crypto.py` are sharing `drm_deploy.conig`.
 
-To enable specific trace flag, add the following section to the utility trace file:
+To enable specific trace flag, add the following section to the utility trace file, under the root:
 > "trace_flags": []
 
 ## Examples
-### Run utility with basic trace turned on
+### Run `drm_crypto.py` with basic trace turned on
 ```bash
-python3 ./install.py
+python3 ./drm_crypto.py --encrypt -t "Hello" --trace
 ```
-In the following example, no optional parameter option is provided.
+In the following example, the **--trace** flag option is turned on.
 
-### Inline JSON installation type, not secured, installed in the user default home directory
-```bash
-python3 ./install.py -d json -p none
-```
-In the following example, a JSON installation type is selected, while "none" encryption key represents not encrypted.\
-Since installation directory (-f) is not provided, implicitly the user default home directory is selected.
+### Add specific trace flags 123 & 456 to the configuration file
+> "trace_flags": [123, 456]
 
 
 ## Next steps
-- [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
+- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
 - [Configure release](https://github.com/dband-drm/drm-cli/wiki/configure)
 - [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
 - [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/uninstall)
