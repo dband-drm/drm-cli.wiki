@@ -257,7 +257,7 @@ VALUES (10000, 'my_var', 100, 'My Value');
 
 ## Add a target databases list SQL script to the solution
 When defining multiple targets deployments for the same project, it's often preferred to use SQL query that extracts a list of target database to deploy into, instead of an explicit list of target database.\
-This is often used when the list is too long or dynamically changes.
+This is often used when the list of the target databases is too long or dynamically changes.
 
 See fields properties in of table [sql_scripts](https://github.com/dband-drm/drm-cli/wiki/tables#sql_scripts).\
 **Note!!!** `solution` supports multiple `sql_scripts`.
