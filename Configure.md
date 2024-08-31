@@ -17,6 +17,7 @@ See full configuration fields properties in [releases tables](https://github.com
 - [Create a release](#create-a-release)
 - [Add a solution to the release](#add-a-solution-to-the-release)
 - [Add a connection string to the solution](#add-a-connection-string-to-the-solution)
+- [Add a SQL script variable to the solution](#add-a-sql-script-variable-to-the-solution)
 - [Next steps](#next-steps)
 
 ## Connecting to the drm-cli database
@@ -125,7 +126,6 @@ See example [Encrypt not encrypted drm-cli](https://github.com/dband-drm/drm-cli
 <summary>JSON style</summary>
 
 * Inside your new solution, add new key `connections` that is an array of objects.\
-**Note!!!** in JSON style, no need to define field `id`.
 
 Example:
 ```json
@@ -143,6 +143,7 @@ Example:
 }
 ```
 * Inside your `connections` array, add new connection object.
+**Note!!!** in JSON style, no need to define field `id`.
 
 Example:
 ```json
@@ -175,6 +176,81 @@ Example:
 ```sql
 INSERT INTO connections (id, name, solution_id, connection_type_id, connection_string)
 VALUES (1000, 'My new connection', 100, 1, 'Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;');
+```
+</details>
+
+## Add a SQL script variable to the solution
+See fields properties in of table `sql_scripts_variables` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).\
+**Note!!!** `solution` supports multiple `sql_scripts_variables`.
+
+<details>
+<summary>JSON style</summary>
+
+* Inside your new solution, add new key `sql_scripts_variables` that is an array of objects.\
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 1,
+	 "path": "/mssql/my-solution",
+         "connections": [
+            {
+		"name": "My new connection",
+		"connection_type_id": 1,
+		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
+            }
+         ],
+         "sql_scripts_variables": []
+      }
+   ]
+}
+```
+* Inside your `connections` array, add new connection object.
+**Note!!!** in JSON style, no need to define field `id`.
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 1,
+	 "path": "/mssql/my-solution",
+         "connections": [
+            {
+		"name": "My new connection",
+		"connection_type_id": 1,
+		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
+            }
+         ],
+         "sql_scripts_variables": 
+         [
+            {
+		"name": "my_var",
+		"value": "My Value"
+            }
+         ]
+      }
+   ]
+}
+```
+</details>
+
+<details>
+<summary>SQLite style</summary>
+
+* Insert using SQL command a new record to `solutions` table.
+Example:
+```sql
+INSERT INTO sql_scripts_variables (id, name, solution_id, value)
+VALUES (10000, 'my_var', 100, 'My Value');
 ```
 </details>
 
