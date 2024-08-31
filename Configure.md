@@ -8,7 +8,7 @@ The `drm-cli` has two types of databases styles, decided when running the `insta
 * SQLite style
 
 Both do not require any installation of any 3rd' party software.
-**Note!!!** for SQLite UI experience, you can install & use any client you whish.
+**Note!!!** for SQLite UI experience, you can install & use any client you wish.
 
 See full configuration fields properties in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).
 
@@ -67,7 +67,8 @@ VALUES (10, 'My new release');
 </details>
 
 ## Add a solution to the release
-See fields properties in of table `solutions` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).
+See fields properties in of table `solutions` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).\
+**Note!!!** `release` supports multiple `solutions`.
 
 <details>
 <summary>JSON style</summary>
