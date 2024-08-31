@@ -3,7 +3,12 @@
 # Tracing drm-cli
 
 Sometimes deep support insights are needed to investigate issues.\
-For this reason, the `drm-cli` has tracing extension that provides dipper information of the `drm-cli` execution.
+For this reason, the `drm-cli` has tracing extension that provides dipper information of the `drm-cli` execution.\
+The tracing information includes technical info, such as call stuck, for the supported team to get dipper information on what's going on.
+
+**Note!!!** tracing enabling can lead to performance issues on the host & the execution itself.\
+Hence, it is best advised to enable it when requested by the support team.
+
 
 ## Content
 - [Enable basic tracing](#elable-basic-tracing)
