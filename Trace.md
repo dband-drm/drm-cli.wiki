@@ -46,7 +46,10 @@ python3 ./drm_crypto.py --encrypt -t "Hello" --trace
 In the following example, the **--trace** flag option is turned on.
 
 ### Add specific trace flags 123 & 456 to the configuration file
-> "trace_flags": [123, 456]
+> {\
+> "trace_flags": [123, 456]\
+> }
+
 
 
 ## Next steps
