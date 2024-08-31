@@ -256,7 +256,7 @@ VALUES (10000, 'my_var', 100, 'My Value');
 </details>
 
 ## Add a target databases list SQL script to the solution
-**Note!!!** This table is used only in `SQLite style`.
+**Note!!!** This table is used only in `SQLite style`.\
 In `JSON style`, it is explicitly configured inside the `project` object.
 
 When defining multiple targets deployments for the same project, it's often preferred to use SQL query that extracts a list of target database to deploy into, instead of an explicit list of target database.\
