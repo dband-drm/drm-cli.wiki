@@ -14,82 +14,20 @@ For this reason, the `drm-cli` has tracing extension that provides dipper inform
 
 ## Enable specific trace flags
 In this version, the specific tracing flags feature is not yet developed.
-To see the full list of version features, See [drm-cli repository](https://github.com/dband-drm/drm-cli/wiki/Features-list
+To see the full list of version features, See [Features list](https://github.com/dband-drm/drm-cli/wiki/features-list).
 
+Adding trace flag is very easy.\
+Each utility's trace flags are configured within its configuration file.
 
+**Note!!!** some entities share the configuration with other utilities.\
+Such as `install.py` & `uninstall.py`, which share `install.config`.\
+Also, `drm_deploy.py` & `drm_crypto.py` are sharing `drm_deploy.conig`.
 
-## Download
-To download, clone the latest version of the [drm-cli repository](https://github.com/dband-drm/drm-cli/)
-```bash
-git clone https://github.com/dband-drm/drm-cli.git
-```
-
-## Install
-To run the installer, run script `install.py`
-```bash
-python3 ./install.py
-```
-The installer supports a full interactive mode, guiding you step by step how & where to install it.\
-Nevertheless, the installer comes with parameters option, allowing you to avoid interactive mode and run as a single command.\
-This provides you the ability to automate the installation, if it's desired.\
-For instance, inline options are used in pipeline executions.
-
-### install parameters options
-To see all optional parameters, use the `-help` option.
-```bash
-python3 ./install.py -help
-```
-* **Installation type** (-d, -install_type)\
-The `drm-cli` supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
-In interactive mode, a request message is prompted:
-> Enter DRM installation type([JSON]/SQLite):
-
-* **Encryption key** (-p, -encryption_key)\
-Sensitive data, such as connection strings can be securely encrypted.\
-Left empty in interactive mode or `none` in parameter option means not encrypted.\
-In interactive mode, a request message is prompted:
-> Enter encryption key (Default, empty is not encrypted):
-
-**Note!!!** Not encrypted installation will require verification as it exposes security risks of sensitive data.\
-In interactive mode, a request message is prompted:
-> Are you sure you want to keep sensitive Data as clear text? Enter [Y]/N to keep unsecured Data:
-
-_Encryption policy:_
-- [x] Minimum 8 characters.
-- [x] The alphabet must be between [a-z].
-- [x] At least one alphabet should be of Upper Case [A-Z].
-- [x] At least 1 number or digit between [0-9].
-- [x] At least 1 special character such as !@#...
-
-* **Installation path** (-f, -install_path)\
-The directory, where the `drm-cli` is going to be installed in.\
-Left empty in interactive mode will implicitly select the user default home directory.
-In interactive mode, a request message is prompted:
-> Enter path to install the DRM on:
-
-**Note!!!** The `drm-cli` itself is not encrypted, except sensitive data.\
-Hence, if multiple user account can access the `drm-cli` host, it's best advise not to install it in a shared location.
-
-
-
-<br/><br/>
-**Installation verification**
-> INFO - ==================================\
-> INFO - Installing DRM...\
-> INFO - Copying DRM content...\
-> INFO - Content copied successfully!!!\
-> INFO - Creating DRM database...\
-> INFO - DRM database created successfully!!!\
-> INFO - Creating drm.config...\
-> INFO - drm.config created successfully!!!\
-> INFO - DRM installation finished successfully!!!\
-> INFO - ==================================
-
-That's it! it's simple as that :)
-
+To enable specific trace flag, add the following section to the utility trace file:
+> "trace_flags": []
 
 ## Examples
-### Full interactive mode installation
+### Run utility with basic trace turned on
 ```bash
 python3 ./install.py
 ```
