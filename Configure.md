@@ -18,6 +18,7 @@ See full configuration fields properties in [releases tables](https://github.com
 - [Add a solution to the release](#add-a-solution-to-the-release)
 - [Add a connection string to the solution](#add-a-connection-string-to-the-solution)
 - [Add a SQL script variable to the solution](#add-a-sql-script-variable-to-the-solution)
+- [Add a target databases list SQL script to the solution](#add-a-target-databases-list-sql-script-to-the-solution) (SQLite only)
 - [Add a target databases list SQL script to the solution](#add-a-target-databases-list-sql-script-to-the-solution)
 - [Next steps](#next-steps)
 
