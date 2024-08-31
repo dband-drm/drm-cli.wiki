@@ -10,7 +10,7 @@ The `drm-cli` has two types of databases styles, decided when running the `insta
 Both do not require any installation of any 3rd' party software.
 **Note!!!** for SQLite UI experience, you can install & use any client you whish.
 
-To see full configuration fields properties, see [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).
+See full configuration fields properties in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).
 
 ## Content
 - [Connecting to the drm-cli database](#connecting-to-the-drm-cli-database)
@@ -37,31 +37,31 @@ To see full configuration fields properties, see [releases tables](https://githu
 </details>
 
 ## Create a release
+See fields properties in of table `releases` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).
+
 <details>
 <summary>JSON style</summary>
 
 * Seek for `releases` object within the JSON file.
-* Add new object to the `releases` array.
+* Add new `release` object to the `releases` array.
 
 Example:
-> {}
-* Add release fields & values.
-
-Example:
-> {\
->    "id": 10,\
->    "name": "My new release",\
-> }
-
-
+```json
+{
+   "id": 10,
+   "name": "My new release"
+}
+```
 </details>
 
 <details>
 <summary>SQLite style</summary>
 
-* Browse to the `drm-cli` installed folder.
-* Browse into `db` folder.
-* Using any SQLite client, open file `drm_db.db`.
+* Insert using SQL command a new record to `releases` table.
+Example:
+```sql
+INSERT INTO releases (id, name) VALUES (10, My new release);
+```
 
 </details>
 
