@@ -15,7 +15,8 @@ See full configuration fields properties in [releases tables](https://github.com
 ## Content
 - [Connecting to the drm-cli database](#connecting-to-the-drm-cli-database)
 - [Create a release](#create-a-release)
-- [Add a solution to the release](#add_a-solution_to_the_release)
+- [Add a solution to the release](#add-a-solution-to-the-release)
+- [Add a connection string to the solution](#add-a-connection-string-to-the-solution)
 - [Next steps](#next-steps)
 
 ## Connecting to the drm-cli database
@@ -79,17 +80,18 @@ Example:
 ```json
 {
    "id": 10,
-   "name": "My new release"
+   "name": "My new release",
    "solutions": []
 }
 ```
 * Inside your `solutions` array, add new solution object.
+**Note!!!** in JSON style, no need to define fields `id` or `ordinal`.
 
 Example:
 ```json
 {
    "id": 10,
-   "name": "My new release"
+   "name": "My new release",
    "solutions": [
       {
          "name": "My new solution",
@@ -109,6 +111,67 @@ Example:
 ```sql
 INSERT INTO solutions (id, name, release_id, ordinal, solution_type_id, path)
 VALUES (100, 'My new solution', 10, 1, 1, '/mssql/my-solution');
+```
+</details>
+
+## Add a connection string to the solution
+See fields properties in of table `connections` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).\
+**Note!!!** `solution` supports multiple `connections`.
+
+<details>
+<summary>JSON style</summary>
+
+* Inside your new solution, add new key `connections` that is an array of objects.\
+**Note!!!** in JSON style, no need to define field `id`.
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 1,
+	 "path": "/mssql/my-solution",
+         "connections": []
+      }
+   ]
+}
+```
+* Inside your `connections` array, add new connection object.
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 1,
+	 "path": "/mssql/my-solution",
+         "connections": [
+            {
+		"name": "My new connection",
+		"connection_type_id": 1,
+		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
+            }
+         ]
+      }
+   ]
+}
+```
+</details>
+
+<details>
+<summary>SQLite style</summary>
+
+* Insert using SQL command a new record to `solutions` table.
+Example:
+```sql
+INSERT INTO connections (id, name, solution_id, connection_type_id, connection_string)
+VALUES (1000, 'My new connection', 100, 1, 'Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;');
 ```
 </details>
 
