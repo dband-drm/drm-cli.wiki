@@ -14,9 +14,8 @@ For this reason, the `drm-cli` has tracing extension that provides dipper inform
 
 ## Enable specific trace flags
 In this version, the specific tracing flags feature is not yet developed.
-All of the `drm-cli` utilities (`install.py`, `drm_deploy.py`, `drm_crypto.py`, `uninstall.py`) have a built-in optional flag **"--trace"** in them.\
-This way, no need to configure anything for basic tracing, just to run the utility with additional **"--trace"** flag option.\
-To see all optional parameters, use the `-help` option.
+To see the full list of version features, See [drm-cli repository](https://github.com/dband-drm/drm-cli/wiki/Features-list
+
 
 
 ## Download
