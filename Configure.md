@@ -279,13 +279,13 @@ VALUES (100000, 'All user databases', 100, 'SELECT name from sys.databases WHERE
 
 
 ## Add a project to the solution
-See fields properties in of table [sql_scripts_variables](https://github.com/dband-drm/drm-cli/wiki/tables#sql_scripts_variables).\
-**Note!!!** `solution` supports multiple `sql_scripts_variables`.
+See fields properties in of table [project](https://github.com/dband-drm/drm-cli/wiki/tables#projects).\
+**Note!!!** `solution` supports multiple `projects`.
 
 <details>
 <summary>JSON style</summary>
 
-* Inside your new solution, add new key `sql_scripts_variables` that is an array of objects.\
+* Inside your new solution, add new key `projects` that is an array of objects.\
 
 Example:
 ```json
@@ -304,7 +304,14 @@ Example:
 		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
             }
          ],
-         "sql_scripts_variables": []
+         "sql_scripts_variables": 
+         [
+            {
+		"name": "my_var",
+		"value": "My Value"
+            }
+         ],
+         "projects": []
       }
    ]
 }
@@ -335,6 +342,31 @@ Example:
 		"name": "my_var",
 		"value": "My Value"
             }
+         ],
+         "projects": 
+         [
+	    {
+	        "name": "Project_B",
+		"targets_compare_db": "DB_B1",
+		"targets_type_id": 1,
+		"deployment_properties": "[\"CreateNewDatabase=False\", \"ScriptDatabaseOptions=False\", \"CommentOutSetVarDeclarations=True\"]",
+		"targets_list": "[\"DB_B1\", \"DB_B2\", \"DB_B3\", \"DB_B4\"]",
+		"max_degree_in_parallel": 2,
+		"timeout_in_min": 10,
+		"sleep_time_in_sec": 2,
+		"fail_on_error": false
+	    },
+	    {
+		"name": "Project_C",
+		"targets_compare_db": "DB_C1",
+		"targets_type_id": 2,
+		"deployment_properties": "[\"CreateNewDatabase=False\", \"ScriptDatabaseOptions=False\", \"CommentOutSetVarDeclarations=True\"]",
+		"targets_sql_text": "select name from sys.databases where name like 'DB_C%' order by name",
+		"max_degree_in_parallel": 5,
+		"timeout_in_min": 30,
+		"sleep_time_in_sec": 2,
+		"fail_on_error": true
+	    }
          ]
       }
    ]
