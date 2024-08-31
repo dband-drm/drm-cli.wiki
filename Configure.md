@@ -256,6 +256,9 @@ VALUES (10000, 'my_var', 100, 'My Value');
 </details>
 
 ## Add a target databases list SQL script to the solution
+**Note!!!** This table is used only in `SQLite style`.
+In `JSON style`, it is explicitly configured inside the `project` object.
+
 When defining multiple targets deployments for the same project, it's often preferred to use SQL query that extracts a list of target database to deploy into, instead of an explicit list of target database.\
 This is often used when the list of the target databases is too long or dynamically changes.
 
@@ -263,73 +266,13 @@ See fields properties in of table [sql_scripts](https://github.com/dband-drm/drm
 **Note!!!** `solution` supports multiple `sql_scripts`.
 
 <details>
-<summary>JSON style</summary>
-
-* Inside your new solution, add new key `sql_scripts_variables` that is an array of objects.\
-
-Example:
-```json
-{
-   "id": 10,
-   "name": "My new release",
-   "solutions": [
-      {
-         "name": "My new solution",
-	 "solution_type_id": 1,
-	 "path": "/mssql/my-solution",
-         "connections": [
-            {
-		"name": "My new connection",
-		"connection_type_id": 1,
-		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
-            }
-         ],
-         "sql_scripts_variables": []
-      }
-   ]
-}
-```
-* Inside your `connections` array, add new connection object.
-**Note!!!** in JSON style, no need to define field `id`.
-
-Example:
-```json
-{
-   "id": 10,
-   "name": "My new release",
-   "solutions": [
-      {
-         "name": "My new solution",
-	 "solution_type_id": 1,
-	 "path": "/mssql/my-solution",
-         "connections": [
-            {
-		"name": "My new connection",
-		"connection_type_id": 1,
-		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
-            }
-         ],
-         "sql_scripts_variables": 
-         [
-            {
-		"name": "my_var",
-		"value": "My Value"
-            }
-         ]
-      }
-   ]
-}
-```
-</details>
-
-<details>
 <summary>SQLite style</summary>
 
 * Insert using SQL command a new record to `solutions` table.
 Example:
 ```sql
-INSERT INTO sql_scripts_variables (id, name, solution_id, value)
-VALUES (10000, 'my_var', 100, 'My Value');
+INSERT INTO sql_scripts (id, name, solution_id, sql_text)
+VALUES (100000, 'All user databases', 100, 'SELECT name from sys.databases WHERE database_id > 5 ORDER BY name');
 ```
 </details>
 
