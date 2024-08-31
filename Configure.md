@@ -37,7 +37,7 @@ See full configuration fields properties in [releases tables](https://github.com
 
 * Browse to the `drm-cli` installed folder.
 * Browse into `db` folder.
-* Using any SQLite client, open file `drm_db.db`.
+* Using any SQLite client, open file `drm_db.sqlite`.
 
 </details>
 
@@ -273,7 +273,7 @@ See fields properties in of table [sql_scripts](https://github.com/dband-drm/drm
 Example:
 ```sql
 INSERT INTO sql_scripts (id, name, solution_id, sql_text)
-VALUES (100000, 'All user databases', 100, 'SELECT name from sys.databases WHERE database_id > 5 ORDER BY name');
+VALUES (100000, 'All user databases', 100, 'select name from sys.databases where name like 'DB_C%' order by name');
 ```
 </details>
 
@@ -317,7 +317,7 @@ Example:
 }
 ```
 * Inside your `connections` array, add new connection object.
-**Note!!!** in JSON style, no need to define field `id`.
+**Note!!!** in JSON style, no need to define fields `id` or ordinal.
 
 Example:
 ```json
@@ -380,8 +380,8 @@ Example:
 * Insert using SQL command a new record to `solutions` table.
 Example:
 ```sql
-INSERT INTO sql_scripts_variables (id, name, solution_id, value)
-VALUES (10000, 'my_var', 100, 'My Value');
+INSERT INTO projects (id, name, solution_id, ordinal, targets_compare_db, targets_type_id, targets_list, targets_sql_script_id, max_degree_in_parallel, timeout_in_min, sleep_time_in_sec, deployment_properties, fail_on_error)
+VALUES (1000001, 'Project_B', 100, 1, 'DB_B1', 1, '["DB_B1", "DB_B2", "DB_B3", "DB_B4"]');
 ```
 </details>
 
