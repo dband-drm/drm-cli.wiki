@@ -11,7 +11,7 @@ Hence, it is best advised to enable it when requested by the support team.
 
 
 ## Content
-- [Enable basic tracing](#elable-basic-tracing)
+- [Enable basic tracing](#enable-basic-tracing)
 - [Enable specific trace flags](#enable-specific-trace-flags)
 - [Examples](#examples)
 - [Next steps](#next-steps)
