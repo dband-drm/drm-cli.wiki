@@ -18,6 +18,7 @@ See full configuration fields properties in [releases tables](https://github.com
 - [Add a solution to the release](#add-a-solution-to-the-release)
 - [Add a connection string to the solution](#add-a-connection-string-to-the-solution)
 - [Add a SQL script variable to the solution](#add-a-sql-script-variable-to-the-solution)
+- [Add a target databases list SQL script to the solution](#add-a-target-databases-list-sql-script-to-the-solution)
 - [Next steps](#next-steps)
 
 ## Connecting to the drm-cli database
@@ -40,7 +41,7 @@ See full configuration fields properties in [releases tables](https://github.com
 </details>
 
 ## Create a release
-See fields properties in of table `releases` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).
+See fields properties in of table [releases](https://github.com/dband-drm/drm-cli/wiki/tables#releases).
 
 <details>
 <summary>JSON style</summary>
@@ -69,7 +70,7 @@ VALUES (10, 'My new release');
 </details>
 
 ## Add a solution to the release
-See fields properties in of table `solutions` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).\
+See fields properties in of table [solution](https://github.com/dband-drm/drm-cli/wiki/tables#solutions).
 **Note!!!** `release` supports multiple `solutions`.
 
 <details>
@@ -116,7 +117,7 @@ VALUES (100, 'My new solution', 10, 1, 1, '/mssql/my-solution');
 </details>
 
 ## Add a connection string to the solution
-See fields properties in of table `connections` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).\
+See fields properties in of table [connection](https://github.com/dband-drm/drm-cli/wiki/tables#connections).
 **Note!!!** `solution` supports multiple `connections`.
 
 **Note!!!** If the drm-cli is encrypted, the connection string you add must be encrypted using the encryption key.\
@@ -180,8 +181,86 @@ VALUES (1000, 'My new connection', 100, 1, 'Server=127.0.0.1;User Id=MyUser;Pass
 </details>
 
 ## Add a SQL script variable to the solution
-See fields properties in of table `sql_scripts_variables` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).\
+See fields properties in of table [sql_scripts_variables](https://github.com/dband-drm/drm-cli/wiki/tables#sql_scripts_variables).\
 **Note!!!** `solution` supports multiple `sql_scripts_variables`.
+
+<details>
+<summary>JSON style</summary>
+
+* Inside your new solution, add new key `sql_scripts_variables` that is an array of objects.\
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 1,
+	 "path": "/mssql/my-solution",
+         "connections": [
+            {
+		"name": "My new connection",
+		"connection_type_id": 1,
+		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
+            }
+         ],
+         "sql_scripts_variables": []
+      }
+   ]
+}
+```
+* Inside your `connections` array, add new connection object.
+**Note!!!** in JSON style, no need to define field `id`.
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 1,
+	 "path": "/mssql/my-solution",
+         "connections": [
+            {
+		"name": "My new connection",
+		"connection_type_id": 1,
+		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
+            }
+         ],
+         "sql_scripts_variables": 
+         [
+            {
+		"name": "my_var",
+		"value": "My Value"
+            }
+         ]
+      }
+   ]
+}
+```
+</details>
+
+<details>
+<summary>SQLite style</summary>
+
+* Insert using SQL command a new record to `solutions` table.
+Example:
+```sql
+INSERT INTO sql_scripts_variables (id, name, solution_id, value)
+VALUES (10000, 'my_var', 100, 'My Value');
+```
+</details>
+
+## Add a target databases list SQL script to the solution
+When defining multiple targets deployments for the same project, it's often proffered to use SQL query that extracts a list of target database to deploy into, instead of an explicit list of target database.
+This is often used when the list is too long or dynamically changes.
+
+See fields properties in of table [sql_scripts](https://github.com/dband-drm/drm-cli/wiki/tables#sql_scripts).\
+**Note!!!** `solution` supports multiple `sql_scripts`.
 
 <details>
 <summary>JSON style</summary>
