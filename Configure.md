@@ -106,7 +106,7 @@ Example:
 * Insert using SQL command a new record to `solutions` table.
 Example:
 ```sql
-INSERT INTO solution(id, name, release_id, ordinal, solution_type_id, path)
+INSERT INTO solutions (id, name, release_id, ordinal, solution_type_id, path)
 VALUES (100, 'My new solution', 10, 1, 1, '/mssql/my-solution');
 ```
 </details>
