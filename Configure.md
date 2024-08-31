@@ -15,6 +15,7 @@ See full configuration fields properties in [releases tables](https://github.com
 ## Content
 - [Connecting to the drm-cli database](#connecting-to-the-drm-cli-database)
 - [Create a release](#create-a-release)
+- [Add a solution to the release](#add_a-solution_to_the_release)
 - [Next steps](#next-steps)
 
 ## Connecting to the drm-cli database
@@ -43,7 +44,7 @@ See fields properties in of table `releases` in [releases tables](https://github
 <summary>JSON style</summary>
 
 * Seek for `releases` object within the JSON file.
-* Add new `release` object to the `releases` array.
+* Add new release object to the `releases` array.
 
 Example:
 ```json
@@ -60,9 +61,54 @@ Example:
 * Insert using SQL command a new record to `releases` table.
 Example:
 ```sql
-INSERT INTO releases (id, name) VALUES (10, My new release);
+INSERT INTO releases (id, name)
+VALUES (10, 'My new release');
 ```
+</details>
 
+## Add a solution to the release
+See fields properties in of table `solutions` in [releases tables](https://github.com/dband-drm/drm-cli/wiki/tables#release-tables).
+
+<details>
+<summary>JSON style</summary>
+
+* Inside your new release, add new key `solutions` that is an array of objects.
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release"
+   "solutions": []
+}
+```
+* Inside your `solutions` array, add new solution object.
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release"
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 1,
+	 "path": "/mssql/my-solution"
+      }
+   ]
+}
+```
+</details>
+
+<details>
+<summary>SQLite style</summary>
+
+* Insert using SQL command a new record to `solutions` table.
+Example:
+```sql
+INSERT INTO solution(id, name, release_id, ordinal, solution_type_id, path)
+VALUES (100, 'My new solution', 10, 1, 1, '/mssql/my-solution');
+```
 </details>
 
 ## Next steps
