@@ -18,8 +18,8 @@ See full configuration fields properties in [releases tables](https://github.com
 - [Add a solution to the release](#add-a-solution-to-the-release)
 - [Add a connection string to the solution](#add-a-connection-string-to-the-solution)
 - [Add a SQL script variable to the solution](#add-a-sql-script-variable-to-the-solution)
-- [Add a target databases list SQL script to the solution](#add-a-target-databases-list-sql-script-to-the-solution) (SQLite only)
 - [Add a target databases list SQL script to the solution](#add-a-target-databases-list-sql-script-to-the-solution)
+- [Add a project to the solution](#add-a-project-to-the-solution)
 - [Next steps](#next-steps)
 
 ## Connecting to the drm-cli database
@@ -274,6 +274,82 @@ Example:
 ```sql
 INSERT INTO sql_scripts (id, name, solution_id, sql_text)
 VALUES (100000, 'All user databases', 100, 'SELECT name from sys.databases WHERE database_id > 5 ORDER BY name');
+```
+</details>
+
+
+## Add a project to the solution
+See fields properties in of table [sql_scripts_variables](https://github.com/dband-drm/drm-cli/wiki/tables#sql_scripts_variables).\
+**Note!!!** `solution` supports multiple `sql_scripts_variables`.
+
+<details>
+<summary>JSON style</summary>
+
+* Inside your new solution, add new key `sql_scripts_variables` that is an array of objects.\
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 1,
+	 "path": "/mssql/my-solution",
+         "connections": [
+            {
+		"name": "My new connection",
+		"connection_type_id": 1,
+		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
+            }
+         ],
+         "sql_scripts_variables": []
+      }
+   ]
+}
+```
+* Inside your `connections` array, add new connection object.
+**Note!!!** in JSON style, no need to define field `id`.
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 1,
+	 "path": "/mssql/my-solution",
+         "connections": [
+            {
+		"name": "My new connection",
+		"connection_type_id": 1,
+		"connection_string": "Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;"
+            }
+         ],
+         "sql_scripts_variables": 
+         [
+            {
+		"name": "my_var",
+		"value": "My Value"
+            }
+         ]
+      }
+   ]
+}
+```
+</details>
+
+<details>
+<summary>SQLite style</summary>
+
+* Insert using SQL command a new record to `solutions` table.
+Example:
+```sql
+INSERT INTO sql_scripts_variables (id, name, solution_id, value)
+VALUES (10000, 'my_var', 100, 'My Value');
 ```
 </details>
 
