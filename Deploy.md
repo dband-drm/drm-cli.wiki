@@ -11,7 +11,7 @@ The `drm-cli` deployment has two types of deployment logs styles, decided when r
 
 ## Content
 - [Storing encryption key in memory](#storing-encryption-key-in-memory)
-- [Deploy a release](##deploy-a-release)
+- [Deploy a release](#deploy-a-release)
 - [View deployment logs](#view-deployment-logs)
 - [Exception handling](#exception-handling)
 - [Next steps](#next-steps)
