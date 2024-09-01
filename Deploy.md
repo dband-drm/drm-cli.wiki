@@ -74,29 +74,21 @@ Specifies the encryption key.
 Nevertheless, If you wish to bypass the encryption key defined in the memory, you can use define it explicitly.\
 This is often used when installed more than one `drm-cli` on the host.
 
-* **Dryrun mode flag** (--dryrun)\
+* **Dryrun execution mode flag** (--dryrun)\
 This is an optional flag that generates upgrade scripts only and does not actually runs them against the target databases.
 
-* **Deploy mode flag** (--deploy)\
+* **Deploy execution mode flag** (--deploy)\
 This is an optional flag that generates upgrade scripts but also runs them against the target databases.
 
-* **Database alignment mode flag** (--align)\
+* **Database alignment execution mode flag** (--align)\
 This is an optional flag that generates upgrade script for each target database & runs it against the target database.
 
 * **Trace mode flag** (--trace)\
 This is an optional flag that generates trace file for deep technical information of the execution.
 
 <br/><br/>
-**Installation verification**
-> INFO - ==================================\
-> INFO - Installing DRM...\
-> INFO - Copying DRM content...\
-> INFO - Content copied successfully!!!\
-> INFO - Creating DRM database...\
-> INFO - DRM database created successfully!!!\
-> INFO - Creating drm.config...\
-> INFO - drm.config created successfully!!!\
-> INFO - DRM installation finished successfully!!!\
+**Deployment succeeded verification**
+> INFO - DRM {execution_mode} finished successfully!!!\
 > INFO - ==================================
 
 That's it! it's simple as that :)
