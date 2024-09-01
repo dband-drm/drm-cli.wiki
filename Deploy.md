@@ -23,20 +23,26 @@ This way, only the user can executed the `drm_deploy.py` without the need to exp
 
 To store the encryption key in a user account memory follow these steps:
 <details>
-<summary>Windows</summary>
+<summary>PowerShell</summary>
 
-* connect using the user account into the `drm-cli` host machine.
-* Add **user** environment variable:
-* Open the **control panel**.
-* Select **System**.
-* Select **Advanced system settings**.
-* Press on **Environment variables...** button.
-* Press on **Environment variables...** button.
-* Press on **New...** button in the User variables (not the System variables).
-* In the **Variable name** enter the text "DRM_SECRET".
-* Press on the **OK** button to save the new environment variable.
+```PowerShell
+[System.Environment]::SetEnvironmentVariable("DRM_SECRET", "{enter the encryption key}", "User")
+```
 
-That's it, the encryption key is stored and secured inside the user environment variables.
+Example:
+> [System.Environment]::SetEnvironmentVariable("DRM_SECRET", "MySecret123!", "User")
+
+</details>
+
+<details>
+<summary>Linux</summary>
+
+```bash
+export DRM_SECRET={enter the encryption key}
+```
+
+Example:
+> export DRM_SECRET=MySecret123!
 
 </details>
 
