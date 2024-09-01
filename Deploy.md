@@ -86,9 +86,25 @@ This is an optional flag that generates upgrade script for each target database 
 * **Trace mode flag** (--trace)\
 This is an optional flag that generates trace file for deep technical information of the execution.
 
+<br/><br/>
+**Installation verification**
+> INFO - ==================================\
+> INFO - Installing DRM...\
+> INFO - Copying DRM content...\
+> INFO - Content copied successfully!!!\
+> INFO - Creating DRM database...\
+> INFO - DRM database created successfully!!!\
+> INFO - Creating drm.config...\
+> INFO - drm.config created successfully!!!\
+> INFO - DRM installation finished successfully!!!\
+> INFO - ==================================
+
+That's it! it's simple as that :)
+
+## View deployment logs
+
+
 ## Next steps
-- [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
-- [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
 - [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/uninstall)
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
