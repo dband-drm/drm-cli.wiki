@@ -17,7 +17,30 @@ The `drm-cli` deployment has two types of deployment logs styles, decided when r
 - [Next steps](#next-steps)
 
 ## Storing encryption key in memory
-The `drm_deploy.py` utility 
+In case the `drm-cli` was installed using encryption key, the `drm_deploy.py` utility can be executed only if the exact encryption key is provided.\
+The Encryption key can be inline provided, but can also be stored in the user account environment variables.\
+This way, only the user can executed the `drm_deploy.py` without the need to explicitly provide it inline.
+
+To store the encryption key in a user account memory follow these steps:
+<details>
+<summary>Windows</summary>
+
+* connect using the user account into the `drm-cli` host machine.
+* Add **user** environment variable:
+* Open the **control panel**.
+* Select **System**.
+* Select **Advanced system settings**.
+* Press on **Environment variables...** button.
+* Press on **Environment variables...** button.
+* Press on **New...** button in the User variables (not the System variables).
+* In the **Variable name** enter the text "DRM_SECRET".
+* Press on the **OK** button to save the new environment variable.
+
+That's it, the encryption key is stored and secured inside the user environment variables.
+
+</details>
+
+
 ## Create a release
 See fields properties in of table [releases](https://github.com/dband-drm/drm-cli/wiki/tables#releases).
 
