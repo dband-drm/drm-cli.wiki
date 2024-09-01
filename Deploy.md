@@ -68,22 +68,23 @@ Specifies the connection name that directs to the target instance.
 * **Release ID** (-r, -release)\
 Specifies the Release ID you want to deploy.
 
-**Note!!!** Not encrypted installation will require verification as it exposes security risks of sensitive data.\
-In interactive mode, a request message is prompted:
-> Are you sure you want to keep sensitive Data as clear text? Enter [Y]/N to keep unsecured Data:
+* **Encryption key** (-p, -encryption_key)\
+Specifies the encryption key.
+**Note!!!** If the encryption key is stored in the memory, or the `drm-cli` is not encrypted, no need to use this parameter option.\
+Nevertheless, If you wish to bypass the encryption key defined in the memory, you can use define it explicitly.\
+This is often used when installed more than one `drm-cli` on the host.
 
-_Encryption policy:_
-- [x] Minimum 8 characters.
-- [x] The alphabet must be between [a-z].
-- [x] At least one alphabet should be of Upper Case [A-Z].
-- [x] At least 1 number or digit between [0-9].
-- [x] At least 1 special character such as !@#...
+* **Dryrun mode flag** (--dryrun)\
+This is an optional flag that generates upgrade scripts only and does not actually runs them against the target databases.
 
-* **Installation path** (-f, -install_path)\
-The directory, where the `drm-cli` is going to be installed in.\
-Left empty in interactive mode will implicitly select the user default home directory.
-In interactive mode, a request message is prompted:
-> Enter path to install the DRM on:
+* **Deploy mode flag** (--deploy)\
+This is an optional flag that generates upgrade scripts but also runs them against the target databases.
+
+* **Database alignment mode flag** (--align)\
+This is an optional flag that generates upgrade script for each target database & runs it against the target database.
+
+* **Trace mode flag** (--trace)\
+This is an optional flag that generates trace file for deep technical information of the execution.
 
 ## Next steps
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
