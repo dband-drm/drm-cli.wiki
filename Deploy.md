@@ -100,11 +100,12 @@ That's it! it's simple as that :)
 * In the `drm-cli` directory, browse into **"deployments"** folder
 * Identify & open the deployment log file.\
 The deployment log file naming convention is:\
-**{Action type}_{Deployment GUID}_C{Connection name}_R{Release ID}.json**.
-* In the Root level, See the deployment final status in value of key "deployment_status_name".
-* Drilldown & investigate each step to understand the deployment actions.
-
+**{Action type}_{Deployment GUID}_C{Connection name}_R{Release ID}.json**.\
+* In the Root level, See the deployment final status in value of key "deployment_status_name".\
+* Drilldown & investigate each step to understand the deployment actions.\
 **Note!!!** The order of "start_time" & "end_time" in the json in each level represent the exact order of the deployment execution.
+
+![d-band](https://github.com/dband-drm/drm-cli/blob/main/Images/DeploymentLogExample.PNG)
 
 
 
