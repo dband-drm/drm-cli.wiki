@@ -97,6 +97,7 @@ That's it! it's simple as that :)
 <details>
 <summary>JSON style</summary>
 
+### Review deployment execution
 * In the `drm-cli` directory, browse into **"deployments"** folder
 * Identify & open the deployment log file.\
 The deployment log file naming convention is:\
@@ -105,9 +106,10 @@ The deployment log file naming convention is:\
 * Drilldown & investigate each step to understand the deployment actions.\
 **Note!!!** The order of "start_time" & "end_time" in the json in each level represent the exact order of the deployment execution.
 
-![d-band](https://github.com/dband-drm/drm-cli/blob/main/Images/DeploymentLogExample.PNG)
+![deployment-log](https://github.com/dband-drm/drm-cli/blob/main/Images/DeploymentLogExample.PNG)
 
-
+### Deployment log structure
+To get more details on deployment fields & hierarchy, see [deployment tables structure](https://github.com/dband-drm/drm-cli/wiki/tables#deployment-tables).
 
 </details>
 
