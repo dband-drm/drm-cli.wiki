@@ -193,6 +193,7 @@ In case the system crashes of log some technical info:
 
 
 ## Next steps
+- [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
 - [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/uninstall)
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
