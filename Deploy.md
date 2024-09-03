@@ -101,7 +101,7 @@ That's it! it's simple as that :)
 * In the `drm-cli` directory, browse into **"deployments"** folder
 * Identify & open the deployment log file.\
 The deployment log file naming convention is:\
-**{Action type}_{Deployment GUID}_C{Connection name}_R{Release ID}.json**.\
+**{Execution mode}_{Deployment GUID}_C{Connection name}_R{Release ID}.json**.\
 * In the Root level, See the deployment final status in value of key "deployment_status_name".\
 * Drilldown & investigate each step to understand the deployment actions.
 
@@ -143,9 +143,58 @@ To get more details on deployment fields & hierarchy, see [deployment tables str
 </details>
 
 ## Exception handling
+
 In case the deployment finished with an error, the `drm-cli` prompts a deployment failure massage.
 > INFO - DRM {execution_mode} failed!!!\
 > INFO - ==================================
+
+<details>
+<summary>JSON style</summary>
+
+### Environmental level errors
+Most of the time, the failure occurs due local environmental reasons, such as wrong configuration, connectivity issues to targets, etc.\
+In such cases, the reason can be found when investigating the `drm-cli` deployment logs.
+
+* In the deployment log file, see the deployment final status in value of key "deployment_status_name".\
+* Also, see the value of key "error_message".\
+* Drilldown & investigate, in which step the error occurred.
+
+**Note!!!** The error messaged is recursively sent back from target deployment in project level, up to solution level, up to deployment try level, up to deployment.
+This way you can know, where is the root cause for the failure & what caused it.
+
+### System level errors
+In case the system crashes of log some technical info:
+* Contact the [support](https://github.com/dband-drm/drm-cli/wiki#support).
+* Follow its instructions.
+
+</details>
+
+<details>
+<summary>SQLite style</summary>
+
+### Review deployment execution
+* Browse to the `drm-cli` installed folder.
+* Browse into `db` folder.
+* Using any SQLite client, open file `drm_db.sqlite`.
+* Query to see the deployment final status.
+```sql
+
+SELECT d.*, ds.name
+FROM deployments AS d
+INNER JOIN deployment_statuses AS ds
+	ON ds.id = d.deployment_status_id
+ORDER BY d.start_time DESC
+LIMIT 1;
+```
+* Drilldown & investigate deployment table to understand the deployment actions.
+
+**Note!!!** The order of "start_time" & "end_time" in the json in each level represent the exact order of the deployment execution.
+This is important to understand since some of the actions are running asynchronously (in parallel). 
+
+### Deployment log structure
+To get more details on deployment fields & hierarchy, see [deployment tables structure](https://github.com/dband-drm/drm-cli/wiki/tables#deployment-tables).
+
+</details>
 
 
 
