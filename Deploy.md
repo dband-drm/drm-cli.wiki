@@ -132,8 +132,7 @@ INNER JOIN deployment_statuses AS ds
 ```
 * Drilldown & investigate deployment table to understand the deployment actions.\
 **Note!!!** The order of "start_time" & "end_time" in the json in each level represent the exact order of the deployment execution.
-
-![deployment-log](https://github.com/dband-drm/drm-cli/blob/main/Images/DeploymentLogExample.PNG)
+This is important to understand since some of the actions are running asynchronously (in parallel). 
 
 ### Deployment log structure
 To get more details on deployment fields & hierarchy, see [deployment tables structure](https://github.com/dband-drm/drm-cli/wiki/tables#deployment-tables).
