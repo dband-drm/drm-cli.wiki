@@ -122,7 +122,7 @@ See fields properties in of table [connection](https://github.com/dband-drm/drm-
 **Note!!!** `solution` supports multiple `connections`.
 
 **Note!!!** If the drm-cli is encrypted, the connection string you add must be encrypted using the encryption key.\
-See example [Encrypt not encrypted drm-cli](https://github.com/dband-drm/drm-cli/wiki/secure#encrypt-clear-text-connection-string) in [Securing sensitive data](https://github.com/dband-drm/drm-cli/wiki/secure).
+See example [Encrypt clear text connection string](https://github.com/dband-drm/drm-cli/wiki/secure#encrypt-clear-text-connection-string) in [Securing sensitive data](https://github.com/dband-drm/drm-cli/wiki/secure).
 
 <details>
 <summary>JSON style</summary>
