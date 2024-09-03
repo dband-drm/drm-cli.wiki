@@ -20,7 +20,7 @@ Hence, it is best advised to enable it when requested by the support team.
 Enabling basic tracing is very easy to do, since all of the drm-cli utilities (`install.py`, `drm_deploy.py`, `drm_crypto.py` & `uninstall.py`) come with a built-in **"--trace"** option flag.\
 To see all optional parameters, use the `-help` option.
 
-When the tracing option flag is used, a trace file is created, in **trace** folder inside the utility's **log** folder.
+When the tracing option flag is used, a trace file is created, in **trace** folder inside the utility's **log** folder.\
 The trace log file naming convention is:\
 **{yyyy}_{MM}_{dd}_{HH}_{mm}_{ss}{utility name}.log**.
 
