@@ -20,6 +20,7 @@ See full configuration fields properties in [releases tables](https://github.com
 - [Add a SQL script variable to the solution](#add-a-sql-script-variable-to-the-solution)
 - [Add a target databases list SQL script to the solution](#add-a-target-databases-list-sql-script-to-the-solution)
 - [Add a project to the solution](#add-a-project-to-the-solution)
+- [Change a connection string of a solution](#change-a-connection-string-of-a-solution)
 - [Next steps](#next-steps)
 
 ## Connecting to the drm-cli database
@@ -146,6 +147,8 @@ Example:
 ```
 * Inside your `connections` array, add new connection object.
 **Note!!!** in JSON style, no need to define field `id`.
+
+**Note!!!** In case the `drm-cli` is encrypted, use the [`drm_crypto.py`](https://github.com/dband-drm/drm-cli/wiki/Secure#encrypt-clear-text-connection-string) utility to convert your clear text connection string to encrypted.
 
 Example:
 ```json
