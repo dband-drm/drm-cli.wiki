@@ -84,7 +84,7 @@ The `drm_crypto` is the `drm-cli` cryptographic utility that allows you to do th
 - [x] Encrypt not encrypted `drm-cli`.
 - [x] Decrypt an encrypted `drm-cli`.
 - [x] Change `drm-cli` encryption key.
-- [x] Encrypt text using the encryption key.
+- [x] Encrypt text using the encryption key (When we want to change connection string manually in an encrypted `drm-cli`).
 
 
 ## Examples
