@@ -104,7 +104,9 @@ The deployment log file naming convention is:\
 **{Action type}_{Deployment GUID}_C{Connection name}_R{Release ID}.json**.\
 * In the Root level, See the deployment final status in value of key "deployment_status_name".\
 * Drilldown & investigate each step to understand the deployment actions.\
+
 **Note!!!** The order of "start_time" & "end_time" in the json in each level represent the exact order of the deployment execution.
+This is important to understand since some of the actions are running asynchronously (in parallel). 
 
 ![deployment-log](https://github.com/dband-drm/drm-cli/blob/main/Images/DeploymentLogExample.PNG)
 
@@ -115,6 +117,26 @@ To get more details on deployment fields & hierarchy, see [deployment tables str
 
 <details>
 <summary>SQLite style</summary>
+
+### Review deployment execution
+* Browse to the `drm-cli` installed folder.
+* Browse into `db` folder.
+* Using any SQLite client, open file `drm_db.sqlite`.
+* Query to see the deployment final status.
+```sql
+
+SELECT d.*, ds.name
+FROM deployments AS d
+INNER JOIN deployment_statuses AS ds
+	ON ds.id = d.deployment_status_id
+```
+* Drilldown & investigate deployment table to understand the deployment actions.\
+**Note!!!** The order of "start_time" & "end_time" in the json in each level represent the exact order of the deployment execution.
+
+![deployment-log](https://github.com/dband-drm/drm-cli/blob/main/Images/DeploymentLogExample.PNG)
+
+### Deployment log structure
+To get more details on deployment fields & hierarchy, see [deployment tables structure](https://github.com/dband-drm/drm-cli/wiki/tables#deployment-tables).
 
 </details>
 
