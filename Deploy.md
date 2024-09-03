@@ -162,6 +162,31 @@ In such cases, the reason can be found when investigating the `drm-cli` deployme
 **Note!!!** The error messaged is recursively sent back from target deployment in project level, up to solution level, up to deployment try level, up to deployment.
 This way you can know, where is the root cause for the failure & what caused it.
 
+### 3rd' party utilities wrong mapping
+When the `drm_deploy.py` utility is executed for the first time, its `drm_deploy.config` has no mapping in object "locations".
+```json
+    "locations": []
+```
+
+This object stores paths of 3rd' party utilities, such as "sqlcmd.exe" & "sqlpackage.exe" that the `drm-cli` utility uses under your own existing licenses.\
+Sometimes, the `drm-cli` host can have more that one version of those utilities installed.
+If the `drm_deploy.config` has no mapping in object "locations", it runs an auto-detection of those utilities on the host recursively from root (/).\
+If it won't find one of them or won't have privileges, it will throw a failure message, that claims that the 3rd' party utility was not found and the deployment will not run.
+Similar case, can occur, when the auto-detection detects a 3rd' party utility mismatching target instance version.
+
+In those cases, you can manually configure the correct paths directly in the `drm_deploy.config` file.
+To do so, replace the "locations" objects with the following JSON:
+```json
+    "locations": [
+        {
+            "sqlpackage_path": "{enter path}/sqlpackage.exe"
+        },
+        {
+            "sqlcmd_path": "{enter path}/sqlcmd"
+        }
+    ]
+```
+
 ### System level errors
 In case the system crashes of log some technical info:
 * Contact the [support](https://github.com/dband-drm/drm-cli/wiki#support).
@@ -182,6 +207,31 @@ In such cases, the reason can be found when investigating the `drm-cli` deployme
 
 **Note!!!** The error messaged is recursively sent back from target deployment in project level, up to solution level, up to deployment try level, up to deployment.
 This way you can know, where is the root cause for the failure & what caused it.
+
+### 3rd' party utilities wrong mapping
+When the `drm_deploy.py` utility is executed for the first time, its `drm_deploy.config` has no mapping in object "locations".
+```json
+    "locations": []
+```
+
+This object stores paths of 3rd' party utilities, such as "sqlcmd.exe" & "sqlpackage.exe" that the `drm-cli` utility uses under your own existing licenses.\
+Sometimes, the `drm-cli` host can have more that one version of those utilities installed.
+If the `drm_deploy.config` has no mapping in object "locations", it runs an auto-detection of those utilities on the host recursively from root (/).\
+If it won't find one of them or won't have privileges, it will throw a failure message, that claims that the 3rd' party utility was not found and the deployment will not run.
+Similar case, can occur, when the auto-detection detects a 3rd' party utility mismatching target instance version.
+
+In those cases, you can manually configure the correct paths directly in the `drm_deploy.config` file.
+To do so, replace the "locations" objects with the following JSON:
+```json
+    "locations": [
+        {
+            "sqlpackage_path": "{enter path}/sqlpackage.exe"
+        },
+        {
+            "sqlcmd_path": "{enter path}/sqlcmd"
+        }
+    ]
+```
 
 ### System level errors
 In case the system crashes of log some technical info:
