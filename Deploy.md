@@ -101,7 +101,7 @@ That's it! it's simple as that :)
 * In the `drm-cli` directory, browse into **"deployments"** folder
 * Identify & open the deployment log file.\
 The deployment log file naming convention is:\
-**{Execution mode}_{Deployment GUID}_C{Connection name}_R{Release ID}.json**.\
+**{Execution mode}_{Deployment GUID}_C{Connection name}_R{Release ID}.json**
 * In the Root level, See the deployment final status in value of key "deployment_status_name".
 * Drilldown & investigate each step to understand the deployment actions.
 
