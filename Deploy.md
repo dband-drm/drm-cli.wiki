@@ -103,7 +103,7 @@ That's it! it's simple as that :)
 The deployment log file naming convention is:\
 **{Action type}_{Deployment GUID}_C{Connection name}_R{Release ID}.json**.\
 * In the Root level, See the deployment final status in value of key "deployment_status_name".\
-* Drilldown & investigate each step to understand the deployment actions.\
+* Drilldown & investigate each step to understand the deployment actions.
 
 **Note!!!** The order of "start_time" & "end_time" in the json in each level represent the exact order of the deployment execution.
 This is important to understand since some of the actions are running asynchronously (in parallel). 
@@ -129,8 +129,11 @@ SELECT d.*, ds.name
 FROM deployments AS d
 INNER JOIN deployment_statuses AS ds
 	ON ds.id = d.deployment_status_id
+ORDER BY d.start_time DESC
+LIMIT 1;
 ```
-* Drilldown & investigate deployment table to understand the deployment actions.\
+* Drilldown & investigate deployment table to understand the deployment actions.
+
 **Note!!!** The order of "start_time" & "end_time" in the json in each level represent the exact order of the deployment execution.
 This is important to understand since some of the actions are running asynchronously (in parallel). 
 
@@ -138,6 +141,11 @@ This is important to understand since some of the actions are running asynchrono
 To get more details on deployment fields & hierarchy, see [deployment tables structure](https://github.com/dband-drm/drm-cli/wiki/tables#deployment-tables).
 
 </details>
+
+## Exception handling
+In case the deployment finished with an error, the `drm-cli` prompts a deployment failure massage.
+> INFO - DRM {execution_mode} failed!!!\
+> INFO - ==================================
 
 
 
