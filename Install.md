@@ -10,6 +10,7 @@ No compilation is required.
 - [Download](#download)
 - [Install](#install)
 - [Examples](#examples)
+- [Videos](#videos)
 - [Next steps](#next-steps)
 
 
@@ -101,12 +102,13 @@ python3 ./install.py -d json -p none
 In the following example, a JSON installation type is selected, while "none" encryption key represents not encrypted.\
 Since installation directory (-f) is not provided, implicitly the user default home directory is selected.
 
+## Videos
+- [drm-cli interactive installation](https://youtu.be/QHTnaE3HIyI)
 
 ## Next steps
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
 - [Configure release](https://github.com/dband-drm/drm-cli/wiki/configure)
 - [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
 - [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/uninstall)
-
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
