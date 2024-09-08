@@ -103,7 +103,8 @@ In the following example, a JSON installation type is selected, while "none" enc
 Since installation directory (-f) is not provided, implicitly the user default home directory is selected.
 
 ## Videos
-- [drm-cli interactive installation](https://youtu.be/QHTnaE3HIyI)
+- [drm-cli interactive installation](https://youtu.be/kqQnZqfBvxM)
+- [drm-cli inline installation](https://youtu.be/VAnFYnDeVIg)
 
 ## Next steps
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
