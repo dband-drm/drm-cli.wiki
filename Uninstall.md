@@ -8,6 +8,7 @@ As the `drm-cli` installing, uninstall is very simple to run.\
 - [Prerequisites](#prerequisites)
 - [Uninstall](#install)
 - [Examples](#examples)
+- [Videos](#examples)
 - [Next steps](#next-steps)
 
 
@@ -64,6 +65,10 @@ In the following example, the encryption key option is not use (implicitly handl
 python3 ./uninstall.py -f "C:\Temp\drm" -p "my-secret" --Force
 ```
 In the following example, we explicitly use the encryption key `my-secret`, preventing verification message from being prompted, using the `--Force` flag.
+
+
+## Videos
+- [drm-cli inline uninstall](https://youtu.be/HrPpmrDK5GM)
 
 
 ## Next steps
