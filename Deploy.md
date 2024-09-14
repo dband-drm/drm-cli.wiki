@@ -42,13 +42,17 @@ Open bashrc for edit.
 nano ~/.bashrc
 ```
 
-Add thefollowing line as save
+Add the following line, save & close the file
 ```bash
 export DRM_SECRET={enter the encryption key}
 ```
-
 Example:
 > export DRM_SECRET=MySecret123!
+
+Apply the changes
+```bash
+source ~/.bashrc
+```
 
 </details>
 
