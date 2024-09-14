@@ -37,6 +37,12 @@ Example:
 <details>
 <summary>bash</summary>
 
+Open bashrc for edit.
+```bash
+nano ~/.bashrc
+```
+
+Add thefollowing line as save
 ```bash
 export DRM_SECRET={enter the encryption key}
 ```
