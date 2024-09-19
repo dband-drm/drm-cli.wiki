@@ -70,6 +70,8 @@ In the following example, we explicitly use the encryption key `my-secret`, prev
 ## Videos
 - [drm-cli inline uninstall](https://youtu.be/HrPpmrDK5GM)
 
+[All videos](https://github.com/dband-drm/drm-cli/wiki/Videos)
+
 
 ## Next steps
 - [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
