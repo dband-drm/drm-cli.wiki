@@ -250,6 +250,10 @@ In case the system crashes of log some technical info:
 
 </details>
 
+## Videos
+- [Storing encryption key in memory](https://youtu.be/HrPpmrDK5GM)
+
+[All videos](https://github.com/dband-drm/drm-cli/wiki/Videos)
 
 
 ## Next steps
