@@ -63,7 +63,7 @@ Any suggestion will be investigated & considered by [d-band](https://dbanddrm.wi
 In some cases the support team will request dipper technical information about your issue using the `drm-cli` [tracing](https://github.com/dband-drm/drm-cli/wiki/trace).
 
 ## Videos
-- [d-band introduction](https://youtu.be/D8rE5XIIblw)
+- [d-band introduction](https://youtu.be/D8rE5XIIblw) ([documentation](https://github.com/dband-drm/drm-cli/wiki/install))
 - [drm-cli interactive installation](https://youtu.be/kqQnZqfBvxM)
 - [drm-cli inline uninstall](https://youtu.be/HrPpmrDK5GM)
 
