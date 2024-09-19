@@ -106,6 +106,8 @@ Since installation directory (-f) is not provided, implicitly the user default h
 - [drm-cli interactive installation](https://youtu.be/kqQnZqfBvxM)
 - [drm-cli inline installation](https://youtu.be/VAnFYnDeVIg)
 
+[All videos](https://github.com/dband-drm/drm-cli/wiki/Videos)
+
 ## Next steps
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
 - [Configure release](https://github.com/dband-drm/drm-cli/wiki/configure)
