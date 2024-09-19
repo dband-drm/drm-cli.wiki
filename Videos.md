@@ -8,6 +8,7 @@
 - [drm_deploy](https://youtu.be/D8rE5XIIblw)
 - [drm_crypto](https://youtu.be/D8rE5XIIblw)
 - [Storing encryption key in memory](https://youtu.be/bwTPN4FRUUk)
+- [drm-deploy not encrypted](https://youtu.be/iKseG2kXAc8)
 
 
 
