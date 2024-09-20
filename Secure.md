@@ -16,6 +16,7 @@ This means that if multiple instances of the `drm-cli` are installed, each will 
 - [drm_crypto](#drm_crypto)
 - [Common usage](#common-usage)
 - [Examples](#examples)
+- [Videos](#videos)
 - [Next steps](#next-steps)
 
 
@@ -112,6 +113,10 @@ In the following example, we use `none` as the new encryption key, while providi
 python3 ./drm_crypto.py --changepassword -p "my-old-encryption-key" -n "my-new-encryption-key"
 ```
 In the following example, we use the old encryption key for decryption the `drm-cli`, while using the new one to re-encrypt it.
+
+
+## Videos
+- [drm-crypto change encryption key](https://youtu.be/qOcw6Q-8S0s)
 
 
 ## Next steps
