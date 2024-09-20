@@ -15,6 +15,9 @@
 - [drm-deploy not encrypted](https://youtu.be/Kx9YHA9KxDY)
 - [drm-deploy encrypted](https://youtu.be/_Su-5mYHLGg)
 
+## Security
+- [drm-crypto change encryption key](https://youtu.be/qOcw6Q-8S0s)
+
 
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
