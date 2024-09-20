@@ -254,6 +254,8 @@ In case the system crashes of log some technical info:
 ## Videos
 - [Storing encryption key in memory](https://youtu.be/bwTPN4FRUUk)
 - [drm-deploy not encrypted](https://youtu.be/Kx9YHA9KxDY)
+- [drm-deploy encrypted](https://youtu.be/_Su-5mYHLGg)
+
 
 [All videos](https://github.com/dband-drm/drm-cli/wiki/Videos)
 
