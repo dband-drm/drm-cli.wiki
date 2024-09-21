@@ -17,6 +17,7 @@
 
 ## Security
 - [drm-crypto change encryption key](https://youtu.be/qOcw6Q-8S0s)
+- [drm-crypto encrypt text](https://youtu.be/u98-9EYkLbk)
 
 
 
