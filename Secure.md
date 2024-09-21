@@ -117,6 +117,7 @@ In the following example, we use the old encryption key for decryption the `drm-
 
 ## Videos
 - [drm-crypto change encryption key](https://youtu.be/qOcw6Q-8S0s)
+- [drm-crypto encrypt text](https://youtu.be/u98-9EYkLbk)
 
 
 ## Next steps
