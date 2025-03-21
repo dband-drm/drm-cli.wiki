@@ -285,8 +285,8 @@
 
 **Legend**:
 - ✔️: Supported
+- ✔️(): Partially supported, see notes
 - ❌: Not Supported
-- (): Limited, see notes
 - N/A: Not decided yet
 
 **Notes**:\
