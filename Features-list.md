@@ -224,7 +224,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Smart Upgrade (compare based)</td>
+      <td>Intelligent Upgrade (comparison-based)</td>
       <td>✅</td>
       <td>✅(2)</td>
       <td>✅(N/A)</td>
