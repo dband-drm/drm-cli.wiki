@@ -206,14 +206,14 @@
       <td>Deploy single project to a list of multiple targets (Driven from a SQL query</td>
       <td>✅</td>
       <td>✅(1)</td>
-      <td>✅</td>
+      <td>✅(N/A)</td>
     </tr>
     <tr>
       <td></td>
       <td>Parallel deployment</td>
       <td>✅</td>
       <td>✅(1)</td>
-      <td>✅</td>
+      <td>✅(N/A)</td>
     </tr>
     <tr>
       <td></td>
@@ -240,8 +240,8 @@
       <td></td>
       <td>Release failure recovery</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>✅</td>
+      <td>✅(2)</td>
+      <td>✅(N/A)</td>
     </tr>
     <tr>
       <td><strong>Targets alignment mode</strong></td>
@@ -283,5 +283,6 @@
 **Notes**:
 
 (1): Supported only in Microsoft SQL Server source control
+(N/A): Not decided yet
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
