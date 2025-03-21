@@ -8,7 +8,7 @@ No compilation is required.
 ## Content
 - [Prerequisites](#prerequisites)
 - [Download](#download)
-- [Install/Upgrade](#install)
+- [Install/Upgrade](#install/upgrade)
 - [Examples](#examples)
 - [Videos](#videos)
 - [Next steps](#next-steps)
@@ -24,7 +24,7 @@ To download, clone the latest version of the [drm-cli repository](https://github
 git clone https://github.com/dband-drm/drm-cli.git
 ```
 
-## Install
+## Install/Upgrade
 To run the installer, run script `install.py`
 ```bash
 python3 ./install.py
