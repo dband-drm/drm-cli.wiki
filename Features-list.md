@@ -240,22 +240,22 @@
       <td></td>
       <td>Release failure recovery</td>
       <td>✅</td>
-      <td>✅(2)</td>
+      <td>✅(1)</td>
       <td>✅(N/A)</td>
     </tr>
     <tr>
       <td><strong>Targets alignment mode</strong></td>
       <td>Align each of the listed targets</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>✅</td>
+      <td>✅(1)</td>
+      <td>✅(N/A)</td>
     </tr>
     <tr>
       <td></td>
       <td>Parallel targets alignment</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>✅</td>
+      <td>✅(1)</td>
+      <td>✅(N/A)</td>
     </tr>
     <tr>
       <td><strong>Notifications & Alerts</strong></td>
