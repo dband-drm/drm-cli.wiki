@@ -223,6 +223,13 @@
       <td>N/A</td>
     </tr>
     <tr>
+      <td></td>
+      <td>Smart Upgrade (compare based)</td>
+      <td>✅</td>
+      <td>✅(2)</td>
+      <td>✅(N/A)</td>
+    </tr>
+    <tr>
       <td><strong>Deployment exception handling</strong></td>
       <td>Exception logging</td>
       <td>✅</td>
@@ -280,9 +287,8 @@
 - ✅: Supported
 - ❌: Not Supported
 
-**Notes**:
-
-(1): Supported only in Microsoft SQL Server source control
+**Notes**:\
+(1): Supported only in Microsoft SQL Server source control\
 (N/A): Not decided yet
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
