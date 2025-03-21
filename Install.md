@@ -39,10 +39,11 @@ To see all optional parameters, use the `-help` option.
 ```bash
 python3 ./install.py -help
 ```
-* **Installation type** (-d, -install_type)\
-The `drm-cli` supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
+* **Installation path** (-f, -install_path)\
+The directory, where the `drm-cli` is going to be installed in.\
+Left empty in interactive mode will implicitly select the user default home directory.
 In interactive mode, a request message is prompted:
-> Enter DRM installation type([JSON]/SQLite):
+> Enter path to install the DRM on:
 
 * **Encryption key** (-p, -encryption_key)\
 Sensitive data, such as connection strings can be securely encrypted.\
@@ -61,14 +62,14 @@ _Encryption policy:_
 - [x] At least 1 number or digit between [0-9].
 - [x] At least 1 special character such as !@#...
 
-* **Installation path** (-f, -install_path)\
-The directory, where the `drm-cli` is going to be installed in.\
-Left empty in interactive mode will implicitly select the user default home directory.
-In interactive mode, a request message is prompted:
-> Enter path to install the DRM on:
-
 **Note!!!** The `drm-cli` itself is not encrypted, except sensitive data.\
 Hence, if multiple user account can access the `drm-cli` host, it's best advise not to install it in a shared location.
+
+* **Installation type (Relevant only to scratch installation)** (-d, -install_type)\
+The `drm-cli` supports two types of installation kinds: [JSON]/SQLite (not case sensitive).\
+In interactive mode, a request message is prompted:
+> Enter DRM installation type([JSON]/SQLite):
+
 
 
 
