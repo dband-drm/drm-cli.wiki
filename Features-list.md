@@ -289,7 +289,7 @@
 - ❌: Not Supported
 - N/A: Not decided yet
 
-**Notes**:\
+#### **Notes**:\
 (1): Supported only in Microsoft SQL Server source control\
 (2): Supported only in Microsoft SQL Server data storage platform\
 (N/A): Not decided yet
