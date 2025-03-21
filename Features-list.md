@@ -281,6 +281,7 @@
 - ❌: Not Supported
 
 **Notes**:
+
 (1): Supported only in Microsoft SQL Server source control
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
