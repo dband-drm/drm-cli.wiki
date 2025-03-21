@@ -8,7 +8,7 @@ No compilation is required.
 ## Content
 - [Prerequisites](#prerequisites)
 - [Download](#download)
-- [Install](#install)
+- [Install/Upgrade](#install)
 - [Examples](#examples)
 - [Videos](#videos)
 - [Next steps](#next-steps)
