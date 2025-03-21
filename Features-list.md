@@ -19,13 +19,13 @@
     </tr>
     <tr>
       <td>Liquibase</td>
+      <td>❌</td>
       <td>✅</td>
-      <td>N/A</td>
     </tr>
     <tr>
       <td>Redgate Flyway</td>
+      <td>❌</td>
       <td>✅</td>
-      <td>N/A</td>
     </tr>
   </tbody>
 </table>
