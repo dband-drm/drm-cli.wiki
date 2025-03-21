@@ -289,6 +289,7 @@
 
 **Notes**:\
 (1): Supported only in Microsoft SQL Server source control\
+(2): Supported only in Microsoft SQL Server data storage platform\
 (N/A): Not decided yet
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
