@@ -205,7 +205,7 @@
       <td></td>
       <td>Deploy single project to a list of multiple targets (Driven from a SQL query</td>
       <td>✔️</td>
-      <td>✔️([1](#notes))</td>
+      <td>✔️ ( [1](#notes))</td>
       <td>✔️(N/A)</td>
     </tr>
     <tr>
