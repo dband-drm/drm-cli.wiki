@@ -205,14 +205,14 @@
       <td></td>
       <td>Deploy single project to a list of multiple targets (Driven from a SQL query</td>
       <td>✔️</td>
-      <td>✔️(1)</td>
+      <td>✔️([1](#notes))</td>
       <td>✔️(N/A)</td>
     </tr>
     <tr>
       <td></td>
       <td>Parallel deployment</td>
       <td>✔️</td>
-      <td>✔️(1)</td>
+      <td>✔️([1](#notes))</td>
       <td>✔️(N/A)</td>
     </tr>
     <tr>
@@ -247,21 +247,21 @@
       <td></td>
       <td>Release failure recovery</td>
       <td>✔️</td>
-      <td>✔️(1)</td>
+      <td>✔️([1](#notes))</td>
       <td>✔️(N/A)</td>
     </tr>
     <tr>
       <td><strong>Targets alignment mode</strong></td>
       <td>Align each of the listed targets</td>
       <td>✔️</td>
-      <td>✔️(1)</td>
+      <td>✔️([1](#notes))</td>
       <td>✔️(N/A)</td>
     </tr>
     <tr>
       <td></td>
       <td>Parallel targets alignment</td>
       <td>✔️</td>
-      <td>✔️(1)</td>
+      <td>✔️([1](#notes))</td>
       <td>✔️(N/A)</td>
     </tr>
     <tr>
