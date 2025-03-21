@@ -284,8 +284,10 @@
 
 
 **Legend**:
-- ✅: Supported
+- ✔️: Supported
 - ❌: Not Supported
+- (): Limited, see notes
+- N/A: Not decided yet
 
 **Notes**:\
 (1): Supported only in Microsoft SQL Server source control\
