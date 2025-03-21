@@ -9,6 +9,7 @@
       <th>Feature</th>
       <th>drm-cli v1.0</th>
       <th>drm-cli v1.1</th>
+      <th>drm-cli v1.2</th>
     </tr>
   </thead>
   <tbody>
@@ -16,15 +17,18 @@
       <td>Visual Studio (Microsoft SQL Server projects)</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td>Liquibase</td>
       <td>❌</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td>Redgate Flyway</td>
       <td>❌</td>
+      <td>✅</td>
       <td>✅</td>
     </tr>
   </tbody>
@@ -38,6 +42,7 @@
       <th>Feature</th>
       <th>drm-cli v1.0</th>
       <th>drm-cli v1.1</th>
+      <th>drm-cli v1.2</th>
     </tr>
   </thead>
   <tbody>
@@ -45,24 +50,29 @@
       <td>Microsoft SQL Server</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td>Oracle</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td>PostgreSQL</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td>MySQL</td>
+      <td>❌</td>
       <td>❌</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td>Google BigQuery</td>
+      <td>❌</td>
       <td>❌</td>
       <td>N/A</td>
     </tr>
@@ -76,6 +86,7 @@
       <th>Feature</th>
       <th>drm-cli v1.0</th>
       <th>drm-cli v1.1</th>
+      <th>drm-cli v1.2</th>
     </tr>
   </thead>
   <tbody>
@@ -83,9 +94,11 @@
       <td>Basic tracing</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td>Enable specific trace flags</td>
+      <td>❌</td>
       <td>❌</td>
       <td>N/A</td>
     </tr>
@@ -100,6 +113,7 @@
       <th>Feature</th>
       <th>drm-cli v1.0</th>
       <th>drm-cli v1.1</th>
+      <th>drm-cli v1.2</th>
     </tr>
   </thead>
   <tbody>
@@ -107,11 +121,13 @@
       <td><strong>Authentication & Security</strong></td>
       <td>User authentication</td>
       <td>❌</td>
+      <td>❌</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td><strong></strong></td>
       <td>User access management</td>
+      <td>❌</td>
       <td>❌</td>
       <td>N/A</td>
     </tr>
@@ -120,10 +136,12 @@
       <td>Sensitive data encryption</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td></td>
       <td>Secured deployment</td>
+      <td>✅</td>
       <td>✅</td>
       <td>✅</td>
     </tr>
@@ -132,10 +150,12 @@
       <td>Multi-Threading parallelism</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td></td>
       <td>Parallelism suggestion, based on existing resources</td>
+      <td>❌</td>
       <td>❌</td>
       <td>N/A</td>
     </tr>
@@ -144,10 +164,12 @@
       <td>Multiple solutions in a single release</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td></td>
       <td>Configured constant runtime variables</td>
+      <td>✅</td>
       <td>✅</td>
       <td>✅</td>
     </tr>
@@ -155,11 +177,13 @@
       <td></td>
       <td>Configured dynamic runtime variables</td>
       <td>❌</td>
+      <td>❌</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td></td>
       <td>drm-cli external one-time scripts</td>
+      <td>❌</td>
       <td>❌</td>
       <td>N/A</td>
     </tr>
@@ -167,11 +191,13 @@
       <td></td>
       <td>drm-cli external repeatable scripts</td>
       <td>❌</td>
+      <td>✅</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td></td>
       <td>Deploy single project to a list of multiple targets (Specified list)</td>
+      <td>✅</td>
       <td>✅</td>
       <td>✅</td>
     </tr>
@@ -180,16 +206,19 @@
       <td>Deploy single project to a list of multiple targets (Driven from a SQL query</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td></td>
       <td>Parallel deployment</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td></td>
       <td>Scheduled deployments</td>
+      <td>❌</td>
       <td>❌</td>
       <td>N/A</td>
     </tr>
@@ -198,10 +227,12 @@
       <td>Exception logging</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td></td>
       <td>Automated retries</td>
+      <td>✅</td>
       <td>✅</td>
       <td>✅</td>
     </tr>
@@ -210,10 +241,12 @@
       <td>Release failure recovery</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td><strong>Targets alignment mode</strong></td>
       <td>Align each of the listed targets</td>
+      <td>✅</td>
       <td>✅</td>
       <td>✅</td>
     </tr>
@@ -222,15 +255,18 @@
       <td>Parallel targets alignment</td>
       <td>✅</td>
       <td>✅</td>
+      <td>✅</td>
     </tr>
     <tr>
       <td><strong>Notifications & Alerts</strong></td>
       <td>Notification configuration</td>
       <td>❌</td>
+      <td>❌</td>
       <td>N/A</td>
     <tr>
       <td></td>
       <td>Exception notifications</td>
+      <td>❌</td>
       <td>❌</td>
       <td>N/A</td>
     </tr>
