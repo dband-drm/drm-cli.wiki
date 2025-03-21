@@ -1,6 +1,6 @@
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
 
-# Install drm-cli
+# Install/Upgrade drm-cli
 
 The `drm-cli` is very simple to install by cloning it and run.\
 No compilation is required.
