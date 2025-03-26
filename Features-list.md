@@ -168,6 +168,13 @@
     </tr>
     <tr>
       <td></td>
+      <td>Different solution types in a single release</td>
+      <td>❌</td>
+      <td>✔️</td>
+      <td>✔️</td>
+    </tr>
+    <tr>
+      <td></td>
       <td>Configured constant runtime variables</td>
       <td>✔️</td>
       <td>✔️</td>
