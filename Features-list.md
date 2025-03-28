@@ -68,13 +68,13 @@
       <td>MySQL</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
     <tr>
       <td>Google BigQuery</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
   </tbody>
 </table>
@@ -100,7 +100,7 @@
       <td>Enable specific trace flags</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
   </tbody>
 </table>
@@ -122,14 +122,14 @@
       <td>User authentication</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
     <tr>
       <td><strong></strong></td>
       <td>User access management</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
     <tr>
       <td></td>
@@ -157,7 +157,7 @@
       <td>Parallelism suggestion, based on existing resources</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
     <tr>
       <td><strong>Deployment</strong></td>
@@ -185,14 +185,14 @@
       <td>Configured dynamic runtime variables</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
     <tr>
       <td></td>
       <td>drm-cli external one-time scripts</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
     <tr>
       <td></td>
@@ -227,7 +227,7 @@
       <td>Scheduled deployments</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
     <tr>
       <td></td>
@@ -276,13 +276,13 @@
       <td>Notification configuration</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     <tr>
       <td></td>
       <td>Exception notifications</td>
       <td>❌</td>
       <td>❌</td>
-      <td>N/A</td>
+      <td>T.B.D</td>
     </tr>
     </tr>
   </tbody>
@@ -294,7 +294,7 @@
 - ✔️: Supported
 - ✔️(): Partially supported, see [Notes](#notes)
 - ❌: Not Supported
-- N/A: Not decided yet
+- T.B.D: To be decided
 
 #### **Notes**:
 (1): Supported only in Microsoft SQL Server source control\
