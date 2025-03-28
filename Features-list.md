@@ -213,14 +213,14 @@
       <td>Deploy single project to a list of multiple targets (Driven from a SQL query</td>
       <td>✔️</td>
       <td>✔️(1)</td>
-      <td>✔️(N/A)</td>
+      <td>✔️(T.B.D)</td>
     </tr>
     <tr>
       <td></td>
       <td>Parallel deployment</td>
       <td>✔️</td>
       <td>✔️(1)</td>
-      <td>✔️(N/A)</td>
+      <td>✔️(T.B.D)</td>
     </tr>
     <tr>
       <td></td>
@@ -234,7 +234,7 @@
       <td>Intelligent Upgrade (comparison-based)</td>
       <td>✔️</td>
       <td>✔️(2)</td>
-      <td>✔️(N/A)</td>
+      <td>✔️(T.B.D)</td>
     </tr>
     <tr>
       <td><strong>Deployment exception handling</strong></td>
@@ -255,21 +255,21 @@
       <td>Release failure recovery</td>
       <td>✔️</td>
       <td>✔️(1)</td>
-      <td>✔️(N/A)</td>
+      <td>✔️(T.B.D)</td>
     </tr>
     <tr>
       <td><strong>Targets alignment mode</strong></td>
       <td>Align each of the listed targets</td>
       <td>✔️</td>
       <td>✔️(1)</td>
-      <td>✔️(N/A)</td>
+      <td>✔️(T.B.D)</td>
     </tr>
     <tr>
       <td></td>
       <td>Parallel targets alignment</td>
       <td>✔️</td>
       <td>✔️(1)</td>
-      <td>✔️(N/A)</td>
+      <td>✔️(T.B.D)</td>
     </tr>
     <tr>
       <td><strong>Notifications & Alerts</strong></td>
@@ -299,6 +299,6 @@
 #### **Notes**:
 (1): Supported only in Microsoft SQL Server source control\
 (2): Supported only in Microsoft SQL Server data storage platform\
-(N/A): Not decided yet
+(T.B.D): To be decided
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
