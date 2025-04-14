@@ -19,7 +19,7 @@ The `drm-cli` installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
 
 Each database deployment includes:
-> - **"Database Changes Manager"**: Manages database changes.
+> - **"Database Changes Manager"**: Manages database changes - **Solution type**
 > - **"Utility"**: Executes database changes.
 >
 
