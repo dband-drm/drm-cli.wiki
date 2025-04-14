@@ -145,6 +145,7 @@ See fields properties in of table [connection](https://github.com/dband-drm/drm-
 **Note!!!** If the drm-cli is encrypted, the connection string you add must be encrypted using the encryption key.\
 See example [Encrypt clear text connection string](https://github.com/dband-drm/drm-cli/wiki/secure#encrypt-clear-text-connection-string) in [Securing sensitive data](https://github.com/dband-drm/drm-cli/wiki/secure).
 
+## SQL Server **[#drm-cli v1.0]**
 <details>
 <summary>JSON style</summary>
 
@@ -169,7 +170,6 @@ Example:
 **Note!!!** in JSON style, no need to define field `id`.
 
 **Note!!!** In case the `drm-cli` is encrypted, use the [`drm_crypto.py`](https://github.com/dband-drm/drm-cli/wiki/Secure#encrypt-clear-text-connection-string) utility to convert your clear text connection string to encrypted.
-
 Example:
 ```json
 {
@@ -206,6 +206,97 @@ INSERT INTO connections (id, name, solution_id, connection_type_id, connection_s
 VALUES (1000, 'My new connection', 100, 1, 'Server=127.0.0.1;User Id=MyUser;Password=MyPassword;Encrypt=False;');
 ```
 </details>
+
+## PostgreSQL **[#drm-cli v1.1]**
+<details>
+<summary>Connection Types</summary>
+ 
+Options for connection_type:
+```
+{
+	"id": "1",
+	"name": "Microsoft SQL Server"
+},
+{
+	"id": "2",
+	"name": "Oracle"
+},
+{
+	"id": "3",
+	"name": "PostgreSQL"
+},
+{
+	"id": "4",
+	"name": "MySql"
+},
+{
+	"id": "5",
+	"name": "Google BigQuery"
+}
+```
+</details>
+ 
+<details>
+<summary>JSON style</summary>
+
+* Inside your new solution, add new key `connections` that is an array of objects.\
+
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 2,
+	 "path": "../liquibase"
+         "connections": []
+      }
+   ]
+}
+```
+* Inside your `connections` array, add new connection object.
+**Note!!!** in JSON style, no need to define field `id`.
+
+**Note!!!** In case the `drm-cli` is encrypted, use the [`drm_crypto.py`](https://github.com/dband-drm/drm-cli/wiki/Secure#encrypt-clear-text-connection-string) utility to convert your clear text connection string to encrypted.
+Example:
+```json
+{
+   "id": 10,
+   "name": "My new release",
+   "solutions": [
+      {
+         "name": "My new solution",
+	 "solution_type_id": 2,
+	 "path": "../liquibase",
+         "connections": [
+            {
+		"name": "My new connection",
+		"connection_type_id": 3,
+		"connection_string": "url=jdbc:postgresql://127.0.0.1:5432/postgres;username=drm;password=drm;"
+            }
+         ]
+      }
+   ]
+}
+```
+</details>
+
+<details>
+<summary>SQLite style</summary>
+
+* Insert using SQL command a new record to `solutions` table.
+
+**Note!!!** In case the `drm-cli` is encrypted, use the [`drm_crypto.py`](https://github.com/dband-drm/drm-cli/wiki/Secure#encrypt-clear-text-connection-string) utility to convert your clear text connection string to encrypted.
+
+Example:
+```sql
+INSERT INTO connections (id, name, solution_id, connection_type_id, connection_string)
+VALUES (1000, 'My new connection', 100, 3, 'url=jdbc:postgresql://127.0.0.1:5432/postgres;username=drm;password=drm;');
+```
+</details>
+ 
 
 ## Add a SQL script variable to the solution
 See fields properties in of table [sql_scripts_variables](https://github.com/dband-drm/drm-cli/wiki/tables#sql_scripts_variables).\
