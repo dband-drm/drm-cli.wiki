@@ -17,6 +17,68 @@ No compilation is required.
 ## Prerequisites
 The `drm-cli` installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
+> ## Each database deployment includes:
+> - **"Database Changes Manager"**: Manages database changes.
+> - **"Utility"**: Executes database changes.
+>
+
+#### **SQL Server**
+
+- **Database Changes Manager**
+  - **SqlPackage**
+    - To check the version of SqlPackage, run:
+      ```bash
+      SqlPackage.exe /Version
+      dotnet sqlpackage --version
+      ```
+    - Available from version: **16.x**
+    - 📦 **Download**: Latest version of SqlPackage
+      - [Download link](https://learn.microsoft.com/en-us/sql/tools/sqlpackage-download)
+
+- **Utility**
+  - **sqlcmd**
+    - To check the version of sqlcmd, run:
+      ```bash
+      sqlcmd -v
+      ```
+    - Available from version: **15.x**
+    - 📦 **Download**: Latest version of sqlcmd
+      - [Download link](https://learn.microsoft.com/en-us/sql/tools/sqlpackage/sqlpackage?view=sql-server-ver16)
+
+##
+
+#### **PostgreSQL**
+
+- **Database Changes Manager**
+  - **Liquibase**
+    - To check the version of Liquibase, run:
+      ```bash
+      liquibase --version
+      ```
+    - Available from version: **4.13.x**
+    - 📦 **Download**: Latest version of Liquibase
+      - [Download link](https://www.liquibase.com/download)
+
+  - **Flyway**
+    - To check the version of Flyway, run:
+      ```bash
+      flyway --version
+      ```
+    - Available from version: **Flyway Teams Edition 11.x** by Redgate
+    - 📦 **Download**: Latest version of Flyway
+      - [Download link](https://flywaydb.org/download/teams)
+
+- **Utility**
+  - **psql**
+    - To check the version of psql, run:
+      ```bash
+      psql --version
+      ```
+    - Available from version: **psql 14.x**
+    - 📦 **Download**: Latest version of psql
+      - [Download link](https://www.postgresql.org/download/)
+
+##
 
 ## Download
 To download, clone the latest version of the [drm-cli repository](https://github.com/dband-drm/drm-cli/)
