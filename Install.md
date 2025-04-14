@@ -22,7 +22,7 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the `d
 > - **"Utility"**: Executes database changes.
 >
 
-#### **SQL Server**
+#### **SQL Server** *[#drm-cli v1.0]*
 
 - **Database Changes Manager**
   - **SqlPackage**
@@ -47,7 +47,7 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the `d
 
 ##
 
-#### **PostgreSQL**
+#### **PostgreSQL**  *[#drm-cli v1.1]*
 
 - **Database Changes Manager**
   - **Liquibase**
