@@ -17,7 +17,8 @@ No compilation is required.
 ## Prerequisites
 The `drm-cli` installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
-> ## Each database deployment includes:
+
+Each database deployment includes:
 > - **"Database Changes Manager"**: Manages database changes.
 > - **"Utility"**: Executes database changes.
 >
@@ -31,7 +32,7 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the `d
       SqlPackage.exe /Version
       dotnet sqlpackage --version
       ```
-    - Available from version: **16.x**
+    - Supported from version: **16.x**
     - 📦 **Download**: Latest version of SqlPackage
       - [Download link](https://learn.microsoft.com/en-us/sql/tools/sqlpackage-download)
 
@@ -41,7 +42,7 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the `d
       ```bash
       sqlcmd -v
       ```
-    - Available from version: **15.x**
+    - Supported from version: **15.x**
     - 📦 **Download**: Latest version of sqlcmd
       - [Download link](https://learn.microsoft.com/en-us/sql/tools/sqlpackage/sqlpackage?view=sql-server-ver16)
 
@@ -55,7 +56,7 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the `d
       ```bash
       liquibase --version
       ```
-    - Available from version: **4.13.x**
+    - Supported from version: **4.13.x**
     - 📦 **Download**: Latest version of Liquibase
       - [Download link](https://www.liquibase.com/download)
 
@@ -64,7 +65,7 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the `d
       ```bash
       flyway --version
       ```
-    - Available from version: **Flyway Teams Edition 11.x** by Redgate
+    - Supported from version: **Flyway Teams Edition 11.x** by Redgate
     - 📦 **Download**: Latest version of Flyway
       - [Download link](https://flywaydb.org/download/teams)
 
@@ -74,7 +75,7 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the `d
       ```bash
       psql --version
       ```
-    - Available from version: **psql 14.x**
+    - Supported from version: **psql 14.x**
     - 📦 **Download**: Latest version of psql
       - [Download link](https://www.postgresql.org/download/)
 
