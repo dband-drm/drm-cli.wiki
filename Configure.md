@@ -117,6 +117,27 @@ VALUES (100, 'My new solution', 10, 1, 1, '/mssql/my-solution');
 ```
 </details>
 
+**[#drm-cli v1.1]**
+<details>
+<summary>Solution Types</summary>
+ 
+Options for solution_type_id:
+```
+{
+	"id": "1",
+	"name": "Microsoft SQL Server"
+},
+{
+	"id": "2",
+	"name": "Liquibase"
+},
+{
+	"id": "3",
+	"name": "Flyway"
+}
+```
+</details>
+
 ## Add a connection string to the solution
 See fields properties in of table [connection](https://github.com/dband-drm/drm-cli/wiki/tables#connections).
 **Note!!!** `solution` supports multiple `connections`.
