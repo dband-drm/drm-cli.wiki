@@ -81,15 +81,15 @@ Options for solution_type_id:
 ```
 {
 	"id": "1",
-	"name": "Microsoft SQL Server" (** drm-cli v1.0 **)
+	"name": "Microsoft SQL Server" (drm-cli v1.0)
 },
 {
 	"id": "2",
-	"name": "Liquibase" (**drm-cli v1.1**)
+	"name": "Liquibase" (drm-cli v1.1)
 },
 {
 	"id": "3",
-	"name": "Flyway" (**drm-cli v1.1**)
+	"name": "Flyway" (drm-cli v1.1)
 }
 ```
 </details>
@@ -144,6 +144,34 @@ See fields properties in of table [connection](https://github.com/dband-drm/drm-
 
 **Note!!!** If the drm-cli is encrypted, the connection string you add must be encrypted using the encryption key.\
 See example [Encrypt clear text connection string](https://github.com/dband-drm/drm-cli/wiki/secure#encrypt-clear-text-connection-string) in [Securing sensitive data](https://github.com/dband-drm/drm-cli/wiki/secure).
+
+<details>
+<summary>Connection Types</summary>
+ 
+Options for connection_type:
+```
+{
+	"id": "1",
+	"name": "Microsoft SQL Server"
+},
+{
+	"id": "2",
+	"name": "Oracle"
+},
+{
+	"id": "3",
+	"name": "PostgreSQL"
+},
+{
+	"id": "4",
+	"name": "MySql"
+},
+{
+	"id": "5",
+	"name": "Google BigQuery"
+}
+```
+</details>
 
 ## SQL Server **[#drm-cli v1.0]**
 <details>
@@ -208,33 +236,6 @@ VALUES (1000, 'My new connection', 100, 1, 'Server=127.0.0.1;User Id=MyUser;Pass
 </details>
 
 ## PostgreSQL **[#drm-cli v1.1]**
-<details>
-<summary>Connection Types</summary>
- 
-Options for connection_type:
-```
-{
-	"id": "1",
-	"name": "Microsoft SQL Server"
-},
-{
-	"id": "2",
-	"name": "Oracle"
-},
-{
-	"id": "3",
-	"name": "PostgreSQL"
-},
-{
-	"id": "4",
-	"name": "MySql"
-},
-{
-	"id": "5",
-	"name": "Google BigQuery"
-}
-```
-</details>
  
 <details>
 <summary>JSON style</summary>
