@@ -81,7 +81,7 @@ Options for solution_type_id:
 ```
 {
 	"id": "1",
-	"name": "Microsoft SQL Server" (**drm-cli v1.0**)
+	"name": "Microsoft SQL Server" (** drm-cli v1.0 **)
 },
 {
 	"id": "2",
