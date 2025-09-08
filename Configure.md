@@ -75,6 +75,26 @@ See fields properties in of table [solution](https://github.com/dband-drm/drm-cl
 **Note!!!** `release` supports multiple `solutions`.
 
 <details>
+<summary>Solution Types</summary>
+ 
+Options for solution_type_id:
+```
+{
+	"id": "1",
+	"name": "Microsoft SQL Server"
+},
+{
+	"id": "2",
+	"name": "Liquibase"
+},
+{
+	"id": "3",
+	"name": "Flyway"
+}
+```
+</details>
+
+<details>
 <summary>JSON style</summary>
 
 * Inside your new release, add new key `solutions` that is an array of objects.
@@ -118,25 +138,6 @@ VALUES (100, 'My new solution', 10, 1, 1, '/mssql/my-solution');
 </details>
 
 **[#drm-cli v1.1]**
-<details>
-<summary>Solution Types</summary>
- 
-Options for solution_type_id:
-```
-{
-	"id": "1",
-	"name": "Microsoft SQL Server"
-},
-{
-	"id": "2",
-	"name": "Liquibase"
-},
-{
-	"id": "3",
-	"name": "Flyway"
-}
-```
-</details>
 
 ## Add a connection string to the solution
 See fields properties in of table [connection](https://github.com/dband-drm/drm-cli/wiki/tables#connections).
