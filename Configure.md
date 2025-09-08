@@ -283,7 +283,9 @@ Example:
 }
 ```
 
-**Note!!!** In case the `drm-cli` is encrypted, use the [`drm_crypto.py`](https://github.com/dband-drm/drm-cli/wiki/Secure#encrypt-clear-text-connection-string) utility to convert your clear text connection string to encrypted.
+**Note!!!** Legal connection strings formats:
+* "url=jdbc:oracle:thin:@//{server}:{port}/{service name};username={username};password={password};"
+* "url=jdbc:oracle:thin:{username}@{password}//{server}:{port}/{service name};"
 
 </details>
 
