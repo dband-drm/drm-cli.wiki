@@ -301,6 +301,9 @@ Example:
 INSERT INTO connections (id, name, solution_id, connection_type_id, connection_string)
 VALUES (1000, 'My new connection', 100, 2, 'url=jdbc:oracle:thin:@//127.0.0.1:1521/XEPDB1;username=drm;password=drm;');
 ```
+**Note!!!** Legal connection strings formats:
+* "url=jdbc:oracle:thin:@//{server}:{port}/{service name};username={username};password={password};"
+* "url=jdbc:oracle:thin:{username}@{password}//{server}:{port}/{service name};"
 </details>
  
 ## PostgreSQL [drm-cli v1.1]
