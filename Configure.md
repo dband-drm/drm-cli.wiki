@@ -173,7 +173,7 @@ Options for connection_type:
 ```
 </details>
 
-## SQL Server **[#drm-cli v1.0]**
+## SQL Server [drm-cli v1.0]
 <details>
 <summary>JSON style</summary>
 
@@ -235,7 +235,7 @@ VALUES (1000, 'My new connection', 100, 1, 'Server=127.0.0.1;User Id=MyUser;Pass
 ```
 </details>
 
-## PostgreSQL **[#drm-cli v1.1]**
+## PostgreSQL [drm-cli v1.1]
  
 <details>
 <summary>JSON style</summary>
