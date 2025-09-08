@@ -235,7 +235,7 @@ VALUES (1000, 'My new connection', 100, 1, 'Server=127.0.0.1;User Id=MyUser;Pass
 ```
 </details>
 
-## PostgreSQL [drm-cli v1.1]
+## Oracle [drm-cli v1.1]
  
 <details>
 <summary>JSON style</summary>
@@ -250,8 +250,8 @@ Example:
    "solutions": [
       {
          "name": "My new solution",
-	 "solution_type_id": 2,
-	 "path": "../liquibase"
+	 "solution_type_id": 3,
+	 "path": "../flyway"
          "connections": []
       }
    ]
@@ -269,19 +269,22 @@ Example:
    "solutions": [
       {
          "name": "My new solution",
-	 "solution_type_id": 2,
-	 "path": "../liquibase",
+	 "solution_type_id": 3,
+	 "path": "../flyway",
          "connections": [
             {
 		"name": "My new connection",
-		"connection_type_id": 3,
-		"connection_string": "url=jdbc:postgresql://127.0.0.1:5432/postgres;username=drm;password=drm;"
+		"connection_type_id": 2,
+		"connection_string": "url=jdbc:oracle:thin:@//127.0.0.1:1521/XEPDB1;username=drm;password=drm;"
             }
          ]
       }
    ]
 }
 ```
+
+**Note!!!** In case the `drm-cli` is encrypted, use the [`drm_crypto.py`](https://github.com/dband-drm/drm-cli/wiki/Secure#encrypt-clear-text-connection-string) utility to convert your clear text connection string to encrypted.
+
 </details>
 
 <details>
@@ -294,7 +297,7 @@ Example:
 Example:
 ```sql
 INSERT INTO connections (id, name, solution_id, connection_type_id, connection_string)
-VALUES (1000, 'My new connection', 100, 3, 'url=jdbc:postgresql://127.0.0.1:5432/postgres;username=drm;password=drm;');
+VALUES (1000, 'My new connection', 100, 2, 'url=jdbc:oracle:thin:@//127.0.0.1:1521/XEPDB1;username=drm;password=drm;');
 ```
 </details>
  
