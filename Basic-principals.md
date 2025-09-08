@@ -17,7 +17,7 @@ The `drm-cli` is built on a variety of entities types
 `Release` is the basic container that defines how & where it is going to be deployed.
 
 `Solution` is a pointer to a specific Source Control, where you develop & maintain your code base of your data.\
-`Release` can contain one or more `Solution/s` that can point to different types of source control types (e.g. Microsoft Visual Studio, Liquibase, etc.).
+`Release` can contain one or more `Solution/s` that can point to different types of source control types (e.g. Microsoft Visual Studio, Liquibase, Flyway(Redgate), etc.).
 
 `Project` is a pointer to a specific `Project` within a `Solution`.\
 The `Project` usually contains database level objects (e.g. Tables, Functions, Stored Procedures, etc.).\
