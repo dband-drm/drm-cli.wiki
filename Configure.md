@@ -81,15 +81,15 @@ Options for solution_type_id:
 ```
 {
 	"id": "1",
-	"name": "Microsoft SQL Server"
+	"name": "Microsoft SQL Server" (**drm-cli v1.0**)
 },
 {
 	"id": "2",
-	"name": "Liquibase"
+	"name": "Liquibase" (**drm-cli v1.1**)
 },
 {
 	"id": "3",
-	"name": "Flyway"
+	"name": "Flyway" (**drm-cli v1.1**)
 }
 ```
 </details>
@@ -137,7 +137,6 @@ VALUES (100, 'My new solution', 10, 1, 1, '/mssql/my-solution');
 ```
 </details>
 
-**[#drm-cli v1.1]**
 
 ## Add a connection string to the solution
 See fields properties in of table [connection](https://github.com/dband-drm/drm-cli/wiki/tables#connections).
