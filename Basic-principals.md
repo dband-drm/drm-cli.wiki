@@ -40,7 +40,7 @@ The values are set at runtime.
 ## Dictionary entities
 The `drm-cli` has several dictionary entities that the user can use & configure the `Release` with.
 
-`Solution types` represent types of the source control solution platform (e.g. Microsoft Visual Studio, Liquibase, etc.).
+`Solution types` represent types of the source control solution platform (e.g. Microsoft Visual Studio, Liquibase, Flyway(Redgate), etc.).
 
 `Connection types` represent types of the `Target` instances (e.g. Microsoft SQL Server, Oracle, PostgreSQL, MySQL, etc.).
 
