@@ -207,6 +207,13 @@
     </tr>
     <tr>
       <td></td>
+      <td>Pre & post deployment scripts (Always run)</td>
+      <td>✔️</td>
+      <td>✔️</td>
+      <td>✔️</td>
+    </tr>
+    <tr>
+      <td></td>
       <td>Deploy single project to a list of multiple targets (Specified list)</td>
       <td>✔️</td>
       <td>✔️</td>

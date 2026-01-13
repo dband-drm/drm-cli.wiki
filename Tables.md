@@ -186,6 +186,41 @@ This page, describes the drm-cli tables structure
 **Indices**
 * pk_deployment_statuses - Primary Key (id)
 
+### pre_post_script_types
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>name</td>
+      <td>string</td>
+      <td>50</td>
+      <td></td>
+      <td></td>
+      <td>Name</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_pre_post_script_types - Primary Key (id)
+
 ## Release tables
 ### releases
 <table>
@@ -503,6 +538,8 @@ This page, describes the drm-cli tables structure
 **Constraints**
 * fk_sql_scripts__solution_id - Foreign Key (solution_id) references solutions(id)
 
+
+
 ### projects
 <table>
   <thead>
@@ -639,6 +676,70 @@ This page, describes the drm-cli tables structure
 * fk_projects__solution_id - Foreign Key (solution_id) references solutions(id)
 * fk_projects__targets_type_id - Foreign Key (targets_type_id) references target_types(id)
 * fk_projects__targets_sql_script_id - Foreign Key (targets_sql_script_id) references sql_scripts(id)
+
+
+### pre_post_deployment_projects_scripts
+<table>
+  <thead>
+    <tr>
+      <th>Column name</th>
+      <th>Data type</th>
+      <th>Length</th>
+      <th>Nullable?</th>
+      <th>Default value</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>guid</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Identification number</td>
+    </tr>
+    <tr>
+      <td>project_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Project id</td>
+    </tr>
+    <tr>
+      <td>path</td>
+      <td>string</td>
+      <td>255</td>
+      <td></td>
+      <td></td>
+      <td>Script path</td>
+    </tr>
+    <tr>
+      <td>script_type_id</td>
+      <td>integer</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Script type id</td>
+    </tr>
+     <tr>
+      <td>is_active</td>
+      <td>boolean</td>
+      <td></td>
+      <td></td>
+      <td>true</td>
+      <td>Is active?</td>
+    </tr>
+  </tbody>
+</table>
+
+**Indices**
+* pk_pre_post_deployment_projects_scripts - Primary Key (id)
+
+**Constraints**
+* fk_pre_post_deployment_projects_scripts__project_id - Foreign Key (project_id) references projects(id)
+* fk_pre_post_deployment_projects_scripts__script_type_id - Foreign Key (script_type_id) references pre_post_script_types(id)
 
 
 ## Deployment tables

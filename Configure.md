@@ -20,6 +20,7 @@ See full configuration fields properties in [releases tables](https://github.com
 - [Add a SQL script variable to the solution](#add-a-sql-script-variable-to-the-solution)
 - [Add a target databases list SQL script to the solution](#add-a-target-databases-list-sql-script-to-the-solution)
 - [Add a project to the solution](#add-a-project-to-the-solution)
+- [Add a pre & post deployment script to the project](#add-a-pre--post-deployment-script-to-the-project)
 - [Next steps](#next-steps)
 
 ## Connecting to the drm-cli database
@@ -582,5 +583,61 @@ VALUES (1000002, 'Project_C', 100, 2, 'DB_C1', 2, 100000, 5, 30, 2, '["CreateNew
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)
 - [Deploy release](https://github.com/dband-drm/drm-cli/wiki/deploy)
 - [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/uninstall)
+
+## Add a pre & post deployment script to the project
+The `drm-cli` supports running scripts before and after each project deployment against the component database. These scripts will always run as part of the deployment process for the project.
+
+See fields properties in of table [pre_post_deployment_projects_scripts](https://github.com/dband-drm/drm-cli/wiki/tables#pre_post_deployment_projects_scripts).
+**Note!!!** `project` supports multiple `pre_post_deployment_projects_scripts`.
+
+<details>
+<summary>Script Types</summary>
+ 
+Options for script_type_id:
+```
+{
+	"id": "1",
+	"name": "Pre-Deployment"
+},
+{
+	"id": "2",
+	"name": "Post-Deployment"
+}
+```
+</details>
+
+<details>
+<summary>JSON style</summary>
+
+* Inside your project object, add a new key `pre_post_deployment_scripts` which is an array of objects.
+
+Example:
+```json
+"pre_post_deployment_scripts": [
+    {
+        "path": "/path/to/pre_script.sql",
+        "script_type_id": 1
+    },
+    {
+        "path": "/path/to/post_script.sql",
+        "script_type_id": 2
+    }
+]
+```
+</details>
+
+<details>
+<summary>SQLite style</summary>
+
+* Insert new records into the `pre_post_deployment_projects_scripts` table.
+Example:
+```sql
+INSERT INTO pre_post_deployment_projects_scripts (project_id, path, script_type_id)
+VALUES (1000001, '/path/to/pre_script.sql', 1);
+
+INSERT INTO pre_post_deployment_projects_scripts (project_id, path, script_type_id)
+VALUES (1000001, '/path/to/post_script.sql', 2);
+```
+</details>
 
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
