@@ -596,12 +596,16 @@ See fields properties in of table [pre_post_deployment_projects_scripts](https:/
 Options for script_type_id:
 ```
 {
+	"id": "0",
+	"name": "Pre-deploy"
+},
+{
 	"id": "1",
-	"name": "Pre-Deployment"
+	"name": "Post-deploy"
 },
 {
 	"id": "2",
-	"name": "Post-Deployment"
+	"name": "All"
 }
 ```
 </details>
