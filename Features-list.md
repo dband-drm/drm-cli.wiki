@@ -228,6 +228,13 @@
     </tr>
     <tr>
       <td></td>
+      <td>Exclude targets from deployment</td>
+      <td>❌</td>
+      <td>✔️</td>
+      <td>✔️</td>
+    </tr>
+    <tr>
+      <td></td>
       <td>Parallel deployment</td>
       <td>✔️</td>
       <td>✔️(1)</td>

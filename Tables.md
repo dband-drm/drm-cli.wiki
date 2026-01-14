@@ -619,6 +619,14 @@ This page, describes the drm-cli tables structure
       <td>Targets SQL script is</td>
     </tr>
     <tr>
+      <td>targets_exclude</td>
+      <td>text</td>
+      <td>2000</td>
+      <td>✅</td>
+      <td></td>
+      <td>JSON array, contains list of target databases to exclude from deployment</td>
+    </tr>
+    <tr>
       <td>max_degree_in_parallel</td>
       <td>ineteger</td>
       <td></td>
