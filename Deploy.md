@@ -179,9 +179,16 @@ When the `drm_deploy.py` utility is executed for the first time, its `drm_deploy
     "locations": []
 ```
 
-This object stores paths of 3rd' party utilities, such as "sqlcmd.exe" & "sqlpackage.exe" that the `drm-cli` utility uses under your own existing licenses.\
+This object stores paths of 3rd' party utilities that the `drm-cli` utility uses under your own existing licenses.
+* For **Microsoft SQL Server**:
+    * `sqlpackage.exe`: Used for generating upgrade scripts (comparison-based).
+    * `sqlcmd.exe`: Used for running generated scripts.
+* For **PostgreSQL**:
+    * `Liquibase` or `Redgate Flyway`: Used for generating upgrade scripts.
+    * `psql.exe`: Used for running generated scripts.
+
 Sometimes, the `drm-cli` host can have more that one version of those utilities installed.
-If the `drm_deploy.config` has no mapping in object "locations", it runs an auto-detection of those utilities on the host recursively from root (/).\
+If the `drm_deploy.config` has no mapping in object "locations", it runs an auto-detection of those utilities on the host recursively from root (/).
 If it won't find one of them or won't have privileges, it will throw a failure message, that claims that the 3rd' party utility was not found and the deployment will not run.
 Similar case, can occur, when the auto-detection detects a 3rd' party utility mismatching target instance version.
 
@@ -194,6 +201,15 @@ To do so, replace the "locations" objects with the following JSON:
         },
         {
             "sqlcmd_path": "{enter path}/sqlcmd"
+        },
+        {
+            "liquibase_path": "{enter path}/liquibase.bat"
+        },
+        {
+            "flyway_path": "{enter path}/flyway.cmd"
+        },
+        {
+            "psql_path": "{enter path}/psql.exe"
         }
     ]
 ```
@@ -225,9 +241,16 @@ When the `drm_deploy.py` utility is executed for the first time, its `drm_deploy
     "locations": []
 ```
 
-This object stores paths of 3rd' party utilities, such as "sqlcmd.exe" & "sqlpackage.exe" that the `drm-cli` utility uses under your own existing licenses.\
+This object stores paths of 3rd' party utilities that the `drm-cli` utility uses under your own existing licenses.
+* For **Microsoft SQL Server**:
+    * `sqlpackage.exe`: Used for generating upgrade scripts (comparison-based).
+    * `sqlcmd.exe`: Used for running generated scripts.
+* For **PostgreSQL**:
+    * `Liquibase` or `Redgate Flyway`: Used for generating upgrade scripts.
+    * `psql.exe`: Used for running generated scripts.
+
 Sometimes, the `drm-cli` host can have more that one version of those utilities installed.
-If the `drm_deploy.config` has no mapping in object "locations", it runs an auto-detection of those utilities on the host recursively from root (/).\
+If the `drm_deploy.config` has no mapping in object "locations", it runs an auto-detection of those utilities on the host recursively from root (/).
 If it won't find one of them or won't have privileges, it will throw a failure message, that claims that the 3rd' party utility was not found and the deployment will not run.
 Similar case, can occur, when the auto-detection detects a 3rd' party utility mismatching target instance version.
 
@@ -240,6 +263,15 @@ To do so, replace the "locations" objects with the following JSON:
         },
         {
             "sqlcmd_path": "{enter path}/sqlcmd"
+        },
+        {
+            "liquibase_path": "{enter path}/liquibase.bat"
+        },
+        {
+            "flyway_path": "{enter path}/flyway.cmd"
+        },
+        {
+            "psql_path": "{enter path}/psql.exe"
         }
     ]
 ```
@@ -254,7 +286,7 @@ In case the system crashes of log some technical info:
 ## Videos
 - [Storing encryption key in memory](https://youtu.be/bwTPN4FRUUk)
 - [drm-deploy not encrypted](https://youtu.be/Kx9YHA9KxDY)
-- [drm-deploy encrypted](https://youtu.be/_Su-5mYHLGg)
+- [drm-deploy encrypted](https://youtu.be/_Su-5mYHLG)
 
 
 [All videos](https://github.com/dband-drm/drm-cli/wiki/Videos)
