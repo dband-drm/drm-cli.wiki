@@ -237,13 +237,19 @@ VALUES (1000, 'My new connection', 100, 1, 'Server=127.0.0.1;User Id=MyUser;Pass
 </details>
 
 ## Oracle [drm-cli v1.1]
- 
+**Note!!!** This feature is relevant only starting `drm-cli` 1.1.0.
+
 <details>
 <summary>JSON style</summary>
 
-* Inside your new solution, add new key `connections` that is an array of objects.\
+* Inside your new solution, add new key `connections` that is an array of objects.
 
-Example:
+* Inside your `connections` array, add new connection object.
+**Note!!!** in JSON style, no need to define field `id`.
+
+**Note!!!** In case the `drm-cli` is encrypted, use the [`drm_crypto.py`](https://github.com/dband-drm/drm-cli/wiki/Secure#encrypt-clear-text-connection-string) utility to convert your clear text connection string to encrypted.
+
+Example for Liquibase:
 ```json
 {
    "id": 10,
@@ -251,18 +257,21 @@ Example:
    "solutions": [
       {
          "name": "My new solution",
-	 "solution_type_id": 3,
-	 "path": "../flyway"
-         "connections": []
+	 "solution_type_id": 2,
+	 "path": "../liquibase",
+         "connections": [
+            {
+		"name": "My new connection",
+		"connection_type_id": 2,
+		"connection_string": "url=jdbc:oracle:thin:@//127.0.0.1:1521/ORCL;username=drm;password=drm;"
+            }
+         ]
       }
    ]
 }
 ```
-* Inside your `connections` array, add new connection object.
-**Note!!!** in JSON style, no need to define field `id`.
 
-**Note!!!** In case the `drm-cli` is encrypted, use the [`drm_crypto.py`](https://github.com/dband-drm/drm-cli/wiki/Secure#encrypt-clear-text-connection-string) utility to convert your clear text connection string to encrypted.
-Example:
+Example for Flyway:
 ```json
 {
    "id": 10,
@@ -276,37 +285,29 @@ Example:
             {
 		"name": "My new connection",
 		"connection_type_id": 2,
-		"connection_string": "url=jdbc:oracle:thin:@//127.0.0.1:1521/XEPDB1;username=drm;password=drm;"
+		"connection_string": "url=jdbc:oracle:thin:@//127.0.0.1:1521/ORCL;username=drm;password=drm;"
             }
          ]
       }
    ]
 }
 ```
-
-**Note!!!** Legal connection strings formats:
-* "url=jdbc:oracle:thin:@//{server}:{port}/{service name};username={username};password={password};"
-* "url=jdbc:oracle:thin:{username}@{password}//{server}:{port}/{service name};"
-
 </details>
 
 <details>
 <summary>SQLite style</summary>
 
-* Insert using SQL command a new record to `solutions` table.
+* Insert using SQL command a new record to `connections` table.
 
 **Note!!!** In case the `drm-cli` is encrypted, use the [`drm_crypto.py`](https://github.com/dband-drm/drm-cli/wiki/Secure#encrypt-clear-text-connection-string) utility to convert your clear text connection string to encrypted.
 
 Example:
 ```sql
 INSERT INTO connections (id, name, solution_id, connection_type_id, connection_string)
-VALUES (1000, 'My new connection', 100, 2, 'url=jdbc:oracle:thin:@//127.0.0.1:1521/XEPDB1;username=drm;password=drm;');
+VALUES (1001, 'My new Oracle connection', 100, 2, 'url=jdbc:oracle:thin:@//127.0.0.1:1521/ORCL;username=drm;password=drm;');
 ```
-**Note!!!** Legal connection strings formats:
-* "url=jdbc:oracle:thin:@//{server}:{port}/{service name};username={username};password={password};"
-* "url=jdbc:oracle:thin:{username}@{password}//{server}:{port}/{service name};"
 </details>
- 
+
 ## PostgreSQL [drm-cli v1.1]
 **Note!!!** This feature is relevant only starting `drm-cli` 1.1.0.
  

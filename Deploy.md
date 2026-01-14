@@ -183,6 +183,9 @@ This object stores paths of 3rd' party utilities that the `drm-cli` utility uses
 * For **Microsoft SQL Server**:
     * `sqlpackage.exe`: Used for generating upgrade scripts (comparison-based).
     * `sqlcmd.exe`: Used for running generated scripts.
+* For **Oracle**:
+    * `Liquibase` or `Redgate Flyway`: Used for generating upgrade scripts.
+    * `sqlplus.exe`: Used for running generated scripts.
 * For **PostgreSQL**:
     * `Liquibase` or `Redgate Flyway`: Used for generating upgrade scripts.
     * `psql.exe`: Used for running generated scripts.
@@ -210,6 +213,9 @@ To do so, replace the "locations" objects with the following JSON:
         },
         {
             "psql_path": "{enter path}/psql.exe"
+        },
+        {
+            "sqlplus_path": "{enter path}/sqlplus.exe"
         }
     ]
 ```
@@ -245,6 +251,9 @@ This object stores paths of 3rd' party utilities that the `drm-cli` utility uses
 * For **Microsoft SQL Server**:
     * `sqlpackage.exe`: Used for generating upgrade scripts (comparison-based).
     * `sqlcmd.exe`: Used for running generated scripts.
+* For **Oracle**:
+    * `Liquibase` or `Redgate Flyway`: Used for generating upgrade scripts.
+    * `sqlplus.exe`: Used for running generated scripts.
 * For **PostgreSQL**:
     * `Liquibase` or `Redgate Flyway`: Used for generating upgrade scripts.
     * `psql.exe`: Used for running generated scripts.
@@ -272,6 +281,9 @@ To do so, replace the "locations" objects with the following JSON:
         },
         {
             "psql_path": "{enter path}/psql.exe"
+        },
+        {
+            "sqlplus_path": "{enter path}/sqlplus.exe"
         }
     ]
 ```
