@@ -585,6 +585,8 @@ VALUES (1000002, 'Project_C', 100, 2, 'DB_C1', 2, 100000, 5, 30, 2, '["CreateNew
 - [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/uninstall)
 
 ## Add a pre & post deployment script to the project
+**Note!!!** This feature is relevant only starting `drm-cli` 1.1.0.
+
 The `drm-cli` supports running scripts before and after each project deployment against the component database. These scripts will always run as part of the deployment process for the project.
 
 See fields properties in of table [pre_post_deployment_projects_scripts](https://github.com/dband-drm/drm-cli/wiki/tables#pre_post_deployment_projects_scripts).

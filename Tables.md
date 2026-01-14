@@ -187,6 +187,7 @@ This page, describes the drm-cli tables structure
 * pk_deployment_statuses - Primary Key (id)
 
 ### pre_post_script_types
+**Note!!!** This feature is relevant only starting `drm-cli` 1.1.0.
 <table>
   <thead>
     <tr>
@@ -679,6 +680,7 @@ This page, describes the drm-cli tables structure
 
 
 ### pre_post_deployment_projects_scripts
+**Note!!!** This feature is relevant only starting `drm-cli` 1.1.0.
 <table>
   <thead>
     <tr>

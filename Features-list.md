@@ -208,7 +208,7 @@
     <tr>
       <td></td>
       <td>Pre & post deployment scripts (Always run)</td>
-      <td>✔️</td>
+      <td>❌</td>
       <td>✔️</td>
       <td>✔️</td>
     </tr>
