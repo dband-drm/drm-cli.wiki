@@ -235,6 +235,13 @@
     </tr>
     <tr>
       <td></td>
+      <td>Prioritize target deployment</td>
+      <td>❌</td>
+      <td>✔️</td>
+      <td>✔️</td>
+    </tr>
+    <tr>
+      <td></td>
       <td>Parallel deployment</td>
       <td>✔️</td>
       <td>✔️(1)</td>

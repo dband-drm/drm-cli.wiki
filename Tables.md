@@ -616,7 +616,15 @@ This page, describes the drm-cli tables structure
       <td></td>
       <td>✅</td>
       <td></td>
-      <td>Targets SQL script is</td>
+      <td>SQL script id for getting targets list</td>
+    </tr>
+    <tr>
+      <td>targets_priority</td>
+      <td>text</td>
+      <td>2000</td>
+      <td>✅</td>
+      <td></td>
+      <td>JSON of a list of databases to deploy first</td>
     </tr>
     <tr>
       <td>targets_exclude</td>
