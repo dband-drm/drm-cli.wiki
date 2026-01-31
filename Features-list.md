@@ -1,8 +1,8 @@
 [Home](https://github.com/dband-drm/drm-cli/wiki/home)
 
-- [[#drm-cli v1.0]](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.0) (_release date: Sep 2024_)
-- [#drm-cli v1.1](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.1.0) (_release date: Feb 2026_)
-- [#drm-cli v1.2] (_release date: N/A_)
+- [drm-cli v1.0](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.0) (_release date: Sep 2024_)
+- [drm-cli v1.1](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.1.0) (_release date: Feb 2026_)
+- [drm-cli v1.2] (_release date: N/A_)
 
 # drm-cli features table
 
