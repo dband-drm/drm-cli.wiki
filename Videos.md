@@ -8,6 +8,7 @@
 ## Installation
 - [drm-cli interactive installation](https://youtu.be/kqQnZqfBvxM)
 - [drm-cli inline installation](https://youtu.be/VAnFYnDeVIg)
+- [drm-cli interactive upgrade](https://youtu.be/-zBVNB9n5SI)
 - [drm-cli inline uninstall](https://youtu.be/HrPpmrDK5GM)
 
 ## Deployment
