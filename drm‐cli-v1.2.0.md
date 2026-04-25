@@ -69,7 +69,7 @@ Four slash commands available inside any Claude Code session in this repository:
 `drm-cli` is now published on [npmjs.com](https://www.npmjs.com/package/drm-cli).
 
 ```bash
-npm install -g drm-cli
+npm install -g @dband/drm-cli
 drm-cli install -f /path/to/install -d sqlite -p mykey
 drm-cli deploy -c dev -r 11 --dryrun
 ```
