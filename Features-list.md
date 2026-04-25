@@ -2,7 +2,7 @@
 
 - [drm-cli v1.0](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.0) (_release date: Sep 2024_)
 - [drm-cli v1.1](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.1.0) (_release date: Feb 2026_)
-- [drm-cli v1.2] (_release date: N/A_)
+- [drm-cli v1.2](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.2.0) (_release date: Apr 2026_)
 
 # drm-cli features table
 
@@ -314,6 +314,58 @@
 </table>
 
 
+
+## AI Integration *[#drm-cli v1.2]*
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>drm-cli v1.0</th>
+      <th>drm-cli v1.1</th>
+      <th>drm-cli v1.2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>MCP Server (8 DRM tools for Claude)</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>✔️</td>
+    </tr>
+    <tr>
+      <td>AI Agent (natural language → DRM operations)</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>✔️</td>
+    </tr>
+    <tr>
+      <td>Claude Code skills (/drm-deploy, /drm-status, /drm-plan, /drm-release)</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>✔️</td>
+    </tr>
+  </tbody>
+</table>
+
+## Distribution *[#drm-cli v1.2]*
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>drm-cli v1.0</th>
+      <th>drm-cli v1.1</th>
+      <th>drm-cli v1.2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>npm package (npmjs.com)</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>✔️</td>
+    </tr>
+  </tbody>
+</table>
 
 #### **Legend**:
 - ✔️: Supported

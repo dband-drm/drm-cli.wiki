@@ -38,7 +38,7 @@ To get full features list, see features list in [releases versions](#releases-ve
 [Features list](https://github.com/dband-drm/drm-cli/wiki/features-list)
 - [drm-cli v1.0](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.0) (_release date: Sep 2024_)
 - [drm-cli v1.1](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.1.0) (_release date: Feb 2026_)
-- [drm-cli v1.2] (_release date: N/A_)
+- [drm-cli v1.2](https://github.com/dband-drm/drm-cli/wiki/drm%E2%80%90cli-v1.2.0) (_release date: Apr 2026_)
 
 ## Basic principles & architecture
 Learn the basic principals and architecture of the drm-cli. 
@@ -47,7 +47,7 @@ Learn the basic principals and architecture of the drm-cli.
 
 ## Getting started
 Use this quick start guide to master your skills in drm-cli. 
-- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
+- [Install drm-cli](https://github.com/dband-drm/drm-cli/wiki/install) (including npm install)
 - [Upgrade drm-cli](https://github.com/dband-drm/drm-cli/wiki/install)
 - [Uninstall drm-cli](https://github.com/dband-drm/drm-cli/wiki/uninstall)
 - [drm-cli architecture](https://github.com/dband-drm/drm-cli/wiki/architecture)

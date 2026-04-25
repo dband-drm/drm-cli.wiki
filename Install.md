@@ -2,11 +2,11 @@
 
 # Install/Upgrade drm-cli
 
-The `drm-cli` is very simple to install by cloning it and run.\
-No compilation is required.
+The `drm-cli` can be installed via npm (recommended) or by cloning the repository directly.
 
 ## Content
 - [Prerequisites](#prerequisites)
+- [npm install (recommended)](#npm-install-recommended)
 - [Download](#download)
 - [Install/Upgrade](#installupgrade)
 - [Examples](#examples)
@@ -17,6 +17,28 @@ No compilation is required.
 ## Prerequisites
 The `drm-cli` installer is a python script project.\
 Hence, [python](https://www.python.org/) must be installed in advanced on the `drm-cli` installer host.
+
+**For AI features (v1.2+):** Node.js >= 16 is also required.
+
+## npm install (recommended)
+
+Starting from v1.2.0, `drm-cli` is available as an npm package.
+
+```bash
+npm install -g drm-cli
+```
+
+Then run the setup to install DRM:
+```bash
+drm-cli install -f /path/to/install -d sqlite -p mykey
+```
+
+Or with the npm setup script:
+```bash
+npm run setup -- -f /path/to/install -d sqlite -p mykey
+```
+
+**Note:** Python >= 3.10 must be installed on the host before running `drm-cli install`.
 
 Each database deployment includes:
 > - **"Database Changes Manager"**: Manages database changes - **Solution type**
