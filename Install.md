@@ -25,7 +25,7 @@ Hence, [python](https://www.python.org/) must be installed in advanced on the `d
 Starting from v1.2.0, `drm-cli` is available as an npm package.
 
 ```bash
-npm install -g @dband/drm-cli
+npm install -g @d-band-drm/drm-cli
 ```
 
 Then run the setup to install DRM:
